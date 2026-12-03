@@ -28,10 +28,12 @@
 | [Cygwin exception to LGPL 3.0 or later](https://scancode-licensedb.aboutcode.org/cygwin-exception-lgpl-3.0-plus.html) | cygwin-exception-lgpl-3.0-plus | 2.9.2 |
 | [Kyoto Products FOSS License Exception v1.0.9](https://scancode-licensedb.aboutcode.org/dbmx-foss-exception-1.0.9.html) | dbmx-foss-exception-1.0.9 | 32.0.2 |
 | [Kyoto Products FOSS Library Linking Exception v1.0](https://scancode-licensedb.aboutcode.org/dbmx-linking-exception-1.0.html) | dbmx-linking-exception-1.0 | 32.0.2 |
+| [Dify Exception to Apache 2.0](https://scancode-licensedb.aboutcode.org/dify-exception-apache-2.0.html) | dify-exception-apache-2.0 | 33.0.0 |
 | [DRAKVUF Exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/drakvuf-exception-2.0.html) | drakvuf-exception-2.0 | 32.5.0 |
 | [DUNE exception to the GPL](https://scancode-licensedb.aboutcode.org/dune-exception.html) | dune-exception | 3.2.0rc1 |
 | [Ecma no patent notice](https://scancode-licensedb.aboutcode.org/ecma-no-patent.html) | ecma-no-patent | 3.0.0 |
 | [Ekiga exception to GPL 2.0 or later](https://scancode-licensedb.aboutcode.org/ekiga-exception-2.0-plus.html) | ekiga-exception-2.0-plus | 2.9.2 |
+| [EMQ Use Grant for BSL 1.1](https://scancode-licensedb.aboutcode.org/emq-use-grant-for-bsl-1.1.html) | emq-use-grant-for-bsl-1.1 | 33.0.0 |
 | [Errbot exception](https://scancode-licensedb.aboutcode.org/errbot-exception.html) | errbot-exception | 2.9.0b1 |
 | [Far Manager exception to BSD-3-Clause](https://scancode-licensedb.aboutcode.org/far-manager-exception.html) | far-manager-exception | 2.9.2 |
 | [Fujion Clinical Exception to Apache 2.0](https://scancode-licensedb.aboutcode.org/fujion-exception-to-apache-2.0.html) | fujion-exception-to-apache-2.0 | 32.0.0rc3 |
@@ -42,15 +44,18 @@
 | [Gigablast Exception to Apache 2.0](https://scancode-licensedb.aboutcode.org/gigablast-apache-2.0-exception.html) | gigablast-apache-2.0-exception | 32.4.1 |
 | [GStreamer exception to GPL 2.0 or later](https://scancode-licensedb.aboutcode.org/gstreamer-exception-2.0.html) | gstreamer-exception-2.0 | 2.9.8 |
 | [Ice exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/ice-exception-2.0.html) | ice-exception-2.0 | 2.9.2 |
+| [Inbox Zero Exception to AGPL 3.0](https://scancode-licensedb.aboutcode.org/inbox-zero-exception-3.0.html) | inbox-zero-exception-3.0 | 33.0.0 |
 | [Javascript exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/javascript-exception-2.0.html) | javascript-exception-2.0 | 2.9.2 |
+| [KatLang Patents Exception to MIT](https://scancode-licensedb.aboutcode.org/katlang-patents-exception-mit.html) | katlang-patents-exception-mit | 33.0.0 |
 | [KFQF Accepted GPL](https://scancode-licensedb.aboutcode.org/kfqf-accepted-gpl.html) | kfqf-accepted-gpl | 21.6.7 |
 | [Liberation Font Exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/liberation-font-exception.html) | liberation-font-exception | 3.1.0 |
+| [libroxml Exception to LGPL 2.1](https://scancode-licensedb.aboutcode.org/libroxml-exception-lgpl-2.1.html) | libroxml-exception-lgpl-2.1 | 33.0.0 |
 | [libticables2 exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/libticables2-exception-gpl-2.0.html) | libticables2-exception-gpl-2.0 | 32.4.1 |
 | [GNU Libtool exception to LGPL](https://scancode-licensedb.aboutcode.org/libtool-exception-lgpl.html) | libtool-exception-lgpl | 32.0.7 |
 | [libwebsockets exception to LGPL 2.1](https://scancode-licensedb.aboutcode.org/libwebsockets-exception.html) | libwebsockets-exception | 2.9.2 |
+| [Lightbend Use Grant for BSL 1.1](https://scancode-licensedb.aboutcode.org/lightbend-use-grant-bsl-1.1.html) | lightbend-use-grant-bsl-1.1 | 33.0.0 |
 | [Linking exception to GPL 2.0 or later](https://scancode-licensedb.aboutcode.org/linking-exception-2.0-plus.html) | linking-exception-2.0-plus | 2.9.2 |
 | [Linking exception to LGPL 2.1 or later](https://scancode-licensedb.aboutcode.org/linking-exception-2.1-plus.html) | linking-exception-2.1-plus | 2.9.2 |
-| [Linking exception to LGPL 2.0 or later](https://scancode-licensedb.aboutcode.org/linking-exception-lgpl-2.0-plus.html) | linking-exception-lgpl-2.0-plus | 2.9.8 |
 | [LMBench exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/lmbench-exception-2.0.html) | lmbench-exception-2.0 | 2.9.2 |
 | [LZMA SDK 2006 Exception](https://scancode-licensedb.aboutcode.org/lzma-sdk-2006-exception.html) | lzma-sdk-2006-exception | 1.4.0 |
 | [MAgPIE Exception to AGPL 3.0](https://scancode-licensedb.aboutcode.org/magpie-exception-1.0.html) | magpie-exception-1.0 | 3.2.0rc1 |
@@ -68,6 +73,7 @@
 | [Nmap NPSL Exception 0.93](https://scancode-licensedb.aboutcode.org/npsl-exception-0.93.html) | npsl-exception-0.93 | 21.2.25 |
 | [Nmap NPSL Exception 0.94](https://scancode-licensedb.aboutcode.org/npsl-exception-0.94.html) | npsl-exception-0.94 | 32.0.0rc1 |
 | [Nmap NPSL Exception 0.95](https://scancode-licensedb.aboutcode.org/npsl-exception-0.95.html) | npsl-exception-0.95 | 32.0.7 |
+| [ODB FLOSS Exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/odb-floss-exception-2.0.html) | odb-floss-exception-2.0 | 33.0.0 |
 | [OpenBD exception to GPL 3.0](https://scancode-licensedb.aboutcode.org/openbd-exception-3.0.html) | openbd-exception-3.0 | 2.9.2 |
 | [OpenJDK Classpath exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/openjdk-classpath-exception-2.0.html) | openjdk-classpath-exception-2.0 | 2.9.2 |
 | [OpenJDK Exception](https://scancode-licensedb.aboutcode.org/openjdk-exception.html) | openjdk-exception | 2.1.0 |

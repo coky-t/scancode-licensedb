@@ -2,7 +2,8 @@
 
 | Version | Date | Repo(toolkit Tree) | Repo(toolkit Release) |
 | ------- | ---- | ------------------ | --------------------- |
-| v33.0.0rc1 | 2026-05-20 | [v33.0.0rc1](https://github.com/aboutcode-org/scancode-toolkit/tree/v30.0.0rc1) | [v30.0.0rc1](https://github.com/aboutcode-org/scancode-toolkit/releases/tag/v30.0.0rc1) |
+| v33.0.0 | 2026-12-02 | [v33.0.0](https://github.com/aboutcode-org/scancode-toolkit/tree/v33.0.0) | [v33.0.0](https://github.com/aboutcode-org/scancode-toolkit/releases/tag/v33.0.0) |
+| v33.0.0rc1 | 2026-05-20 | [v33.0.0rc1](https://github.com/aboutcode-org/scancode-toolkit/tree/v33.0.0rc1) | [v30.0.0rc1](https://github.com/aboutcode-org/scancode-toolkit/releases/tag/v33.0.0rc1) |
 | v32.6.0rc8 | 2026-03-19 | [v32.6.0rc8](https://github.com/aboutcode-org/scancode-toolkit/tree/v32.6.0rc8) | [v32.6.0rc8](https://github.com/aboutcode-org/scancode-toolkit/releases/tag/v32.6.0rc8) |
 | v32.5.0 | 2026-01-16 | [v32.5.0](https://github.com/aboutcode-org/scancode-toolkit/tree/v32.5.0) | [v32.5.0](https://github.com/aboutcode-org/scancode-toolkit/releases/tag/v32.5.0) |
 | v32.4.1 | 2025-07-23 | [v32.4.1](https://github.com/aboutcode-org/scancode-toolkit/tree/v32.4.1) | [v32.4.1](https://github.com/aboutcode-org/scancode-toolkit/releases/tag/v32.4.1) |

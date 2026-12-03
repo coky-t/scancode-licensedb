@@ -23,6 +23,7 @@
 | [AGPL 1.0](https://scancode-licensedb.aboutcode.org/agpl-1.0.html) | agpl-1.0 | 1.0.0 | [AGPL-1.0-only](https://spdx.org/licenses/AGPL-1.0-only.html) |
 | [AGPL 3.0 or later](https://scancode-licensedb.aboutcode.org/agpl-3.0-plus.html) | agpl-3.0-plus | 2.0.0.rc3 | [AGPL-3.0-or-later](https://spdx.org/licenses/AGPL-3.0-or-later.html) |
 | [AGPL 3.0](https://scancode-licensedb.aboutcode.org/agpl-3.0.html) | agpl-3.0 | 1.0.0 | [AGPL-3.0-only](https://spdx.org/licenses/AGPL-3.0-only.html) |
+| [ALGLIB Documentation License](https://scancode-licensedb.aboutcode.org/alglib-documentation.html) | alglib-documentation | 33.0.0 | [ALGLIB-Documentation](https://spdx.org/licenses/ALGLIB-Documentation.html) |
 | [Allegro 4 License](https://scancode-licensedb.aboutcode.org/allegro-4.html) | allegro-4 | 1.0.0 | [Giftware](https://spdx.org/licenses/Giftware.html) |
 | [AMD Historical License](https://scancode-licensedb.aboutcode.org/amd-historical.html) | amd-historical | 2.9.3 | [AMD-newlib](https://spdx.org/licenses/AMD-newlib.html) |
 | [AMD PLPA License](https://scancode-licensedb.aboutcode.org/amdplpa.html) | amdplpa | 1.0.0 | [AMDPLPA](https://spdx.org/licenses/AMDPLPA.html) |
@@ -51,6 +52,7 @@
 | [Aspell Russian License](https://scancode-licensedb.aboutcode.org/aspell-ru.html) | aspell-ru | 32.4.1 | [Aspell-RU](https://spdx.org/licenses/Aspell-RU.html) |
 | [ASWF Digital Assets License v1.0](https://scancode-licensedb.aboutcode.org/aswf-digital-assets-1.0.html) | aswf-digital-assets-1.0 | 32.0.0rc1 | [ASWF-Digital-Assets-1.0](https://spdx.org/licenses/ASWF-Digital-Assets-1.0.html) |
 | [ASWF Digital Assets License v1.1](https://scancode-licensedb.aboutcode.org/aswf-digital-assets-1.1.html) | aswf-digital-assets-1.1 | 32.0.0rc1 | [ASWF-Digital-Assets-1.1](https://spdx.org/licenses/ASWF-Digital-Assets-1.1.html) |
+| [atc Game License](https://scancode-licensedb.aboutcode.org/atc-game.html) | atc-game | 33.0.0 | [atc-game](https://spdx.org/licenses/atc-game.html) |
 | [AAL](https://scancode-licensedb.aboutcode.org/attribution.html) | attribution | 1.0.0 | [AAL](https://spdx.org/licenses/AAL.html) |
 | [Baekmuk Fonts License](https://scancode-licensedb.aboutcode.org/baekmuk-fonts.html) | baekmuk-fonts | 1.0.0 | [Baekmuk](https://spdx.org/licenses/Baekmuk.html) |
 | [Bahyph License](https://scancode-licensedb.aboutcode.org/bahyph.html) | bahyph | 1.0.0 | [Bahyph](https://spdx.org/licenses/Bahyph.html) |
@@ -63,8 +65,10 @@
 | [BitTorrent 1.1](https://scancode-licensedb.aboutcode.org/bittorrent-1.1.html) | bittorrent-1.1 | 1.0.0 | [BitTorrent-1.1](https://spdx.org/licenses/BitTorrent-1.1.html) |
 | [SQLite Blessing](https://scancode-licensedb.aboutcode.org/blessing.html) | blessing | 3.1.0 | [blessing](https://spdx.org/licenses/blessing.html) |
 | [Blue Oak Model License 1.0.0](https://scancode-licensedb.aboutcode.org/blueoak-1.0.0.html) | blueoak-1.0.0 | 3.1.0 | [BlueOak-1.0.0](https://spdx.org/licenses/BlueOak-1.0.0.html) |
+| [BOLA - Buena Onda License Agreement (v1.1)](https://scancode-licensedb.aboutcode.org/bola11.html) | bola11 | 32.4.0 | [BOLA-1.1](https://spdx.org/licenses/BOLA-1.1.html) |
 | [Boost 1.0](https://scancode-licensedb.aboutcode.org/boost-1.0.html) | boost-1.0 | 1.0.0 | [BSL-1.0](https://spdx.org/licenses/BSL-1.0.html) |
 | [Borceux License](https://scancode-licensedb.aboutcode.org/borceux.html) | borceux | 1.0.0 | [Borceux](https://spdx.org/licenses/Borceux.html) |
+| [Brian Gladman 3-Clause License](https://scancode-licensedb.aboutcode.org/brian-gladman-3-clause.html) | brian-gladman-3-clause | 1.0.0 | [Brian-Gladman-3-Clause-no-conversion](https://spdx.org/licenses/Brian-Gladman-3-Clause-no-conversion.html) |
 | [Brian Gladman Dual BSD-GPL](https://scancode-licensedb.aboutcode.org/brian-gladman-dual.html) | brian-gladman-dual | 1.0.0 | [Brian-Gladman-3-Clause](https://spdx.org/licenses/Brian-Gladman-3-Clause.html) |
 | [Brian Gladman License](https://scancode-licensedb.aboutcode.org/brian-gladman.html) | brian-gladman | 1.0.0 | [Brian-Gladman-2-Clause](https://spdx.org/licenses/Brian-Gladman-2-Clause.html) |
 | [BSD-1-Clause](https://scancode-licensedb.aboutcode.org/bsd-1-clause.html) | bsd-1-clause | 2.9.0b1 | [BSD-1-Clause](https://spdx.org/licenses/BSD-1-Clause.html) |
@@ -75,12 +79,17 @@
 | [BSD-3-Clause-No-Military](https://scancode-licensedb.aboutcode.org/bsd-3-clause-no-military.html) | bsd-3-clause-no-military | 21.3.30 | [BSD-3-Clause-No-Military-License](https://spdx.org/licenses/BSD-3-Clause-No-Military-License.html) |
 | [BSD 3-Clause No Nuclear Warranty](https://scancode-licensedb.aboutcode.org/bsd-3-clause-no-nuclear-warranty.html) | bsd-3-clause-no-nuclear-warranty | 2.1.0 | [BSD-3-Clause-No-Nuclear-Warranty](https://spdx.org/licenses/BSD-3-Clause-No-Nuclear-Warranty.html) |
 | [BSD 3-Clause Open MPI variant](https://scancode-licensedb.aboutcode.org/bsd-3-clause-open-mpi.html) | bsd-3-clause-open-mpi | 3.1.0 | [BSD-3-Clause-Open-MPI](https://spdx.org/licenses/BSD-3-Clause-Open-MPI.html) |
+| [BSD 3-Clause - OpenWebUI variant](https://scancode-licensedb.aboutcode.org/bsd-3-clause-openwebui.html) | bsd-3-clause-openwebui | 33.0.0 | [BSD-3-Clause-OpenWebUI](https://spdx.org/licenses/BSD-3-Clause-OpenWebUI.html) |
 | [BSD 3-Clause Sun](https://scancode-licensedb.aboutcode.org/bsd-3-clause-sun.html) | bsd-3-clause-sun | 3.1.0 | [BSD-3-Clause-Sun](https://spdx.org/licenses/BSD-3-Clause-Sun.html) |
+| [BSD 3-Clause Tso variant](https://scancode-licensedb.aboutcode.org/bsd-3-clause-tso.html) | bsd-3-clause-tso | 33.0.0 | [BSD-3-Clause-Tso](https://spdx.org/licenses/BSD-3-Clause-Tso.html) |
 | [BSD-4-Clause-Shortened](https://scancode-licensedb.aboutcode.org/bsd-4-clause-shortened.html) | bsd-4-clause-shortened | 21.3.30 | [BSD-4-Clause-Shortened](https://spdx.org/licenses/BSD-4-Clause-Shortened.html) |
 | [BSD Acknowledgment License](https://scancode-licensedb.aboutcode.org/bsd-ack.html) | bsd-ack | 1.0.0 | [BSD-3-Clause-Attribution](https://spdx.org/licenses/BSD-3-Clause-Attribution.html) |
 | [BSD Advertising Acknowledgement License](https://scancode-licensedb.aboutcode.org/bsd-advertising-acknowledgement.html) | bsd-advertising-acknowledgement | 32.0.0rc3 | [BSD-Advertising-Acknowledgement](https://spdx.org/licenses/BSD-Advertising-Acknowledgement.html) |
+| [BSD ask to endorse](https://scancode-licensedb.aboutcode.org/bsd-ask-to-endorse.html) | bsd-ask-to-endorse | 33.0.0 | [BSD-ask-to-endorse](https://spdx.org/licenses/BSD-ask-to-endorse.html) |
 | [BSD-Inferno-Nettverk](https://scancode-licensedb.aboutcode.org/bsd-inferno-nettverk.html) | bsd-inferno-nettverk | 32.1.0 | [BSD-Inferno-Nettverk](https://spdx.org/licenses/BSD-Inferno-Nettverk.html) |
+| [BSD Mark Modifications License](https://scancode-licensedb.aboutcode.org/bsd-mark-modifications.html) | bsd-mark-modifications | 33.0.0 | [BSD-Mark-Modifications](https://spdx.org/licenses/BSD-Mark-Modifications.html) |
 | [BSD-3-Clause](https://scancode-licensedb.aboutcode.org/bsd-new.html) | bsd-new | 1.0.0 | [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html) |
+| [BSD-2-Clause no disclaimer Unmod](https://scancode-licensedb.aboutcode.org/bsd-no-disclaimer-unmodified.html) | bsd-no-disclaimer-unmodified | 3.1.0 | [BSD-Source-Code-no-disclaimer](https://spdx.org/licenses/BSD-Source-Code-no-disclaimer.html) |
 | [BSD-Original-UC-1986](https://scancode-licensedb.aboutcode.org/bsd-original-uc-1986.html) | bsd-original-uc-1986 | 1.0.0 | [BSD-4.3RENO](https://spdx.org/licenses/BSD-4.3RENO.html) |
 | [BSD-Original-UC](https://scancode-licensedb.aboutcode.org/bsd-original-uc.html) | bsd-original-uc | 1.0.0 | [BSD-4-Clause-UC](https://spdx.org/licenses/BSD-4-Clause-UC.html) |
 | [BSD-Original](https://scancode-licensedb.aboutcode.org/bsd-original.html) | bsd-original | 1.0.0 | [BSD-4-Clause](https://spdx.org/licenses/BSD-4-Clause.html) |
@@ -88,13 +97,17 @@
 | [BSD Protection License](https://scancode-licensedb.aboutcode.org/bsd-protection.html) | bsd-protection | 1.0.0 | [BSD-Protection](https://spdx.org/licenses/BSD-Protection.html) |
 | [BSD Simplified Darwin](https://scancode-licensedb.aboutcode.org/bsd-simplified-darwin.html) | bsd-simplified-darwin | 1.0.0 | [BSD-2-Clause-Darwin](https://spdx.org/licenses/BSD-2-Clause-Darwin.html) |
 | [BSD-2-Clause](https://scancode-licensedb.aboutcode.org/bsd-simplified.html) | bsd-simplified | 1.0.0 | [BSD-2-Clause](https://spdx.org/licenses/BSD-2-Clause.html) |
+| [BSD Source Code Attribution GPL alternative](https://scancode-licensedb.aboutcode.org/bsd-source-alt-gpl.html) | bsd-source-alt-gpl | 33.0.0 | [BSD-Source-alt-GPL](https://spdx.org/licenses/BSD-Source-alt-GPL.html) |
 | [BSD Source Code Attribution](https://scancode-licensedb.aboutcode.org/bsd-source-code.html) | bsd-source-code | 2.1.0 | [BSD-Source-Code](https://spdx.org/licenses/BSD-Source-Code.html) |
 | [Systemics W3Works License](https://scancode-licensedb.aboutcode.org/bsd-systemics-w3works.html) | bsd-systemics-w3works | 32.1.0 | [BSD-Systemics-W3Works](https://spdx.org/licenses/BSD-Systemics-W3Works.html) |
 | [Systemics BSD variant license](https://scancode-licensedb.aboutcode.org/bsd-systemics.html) | bsd-systemics | 32.1.0 | [BSD-Systemics](https://spdx.org/licenses/BSD-Systemics.html) |
 | [BSD-Top](https://scancode-licensedb.aboutcode.org/bsd-top.html) | bsd-top | 2.0.0.rc3 | [BSD-Source-beginning-file](https://spdx.org/licenses/BSD-Source-beginning-file.html) |
+| [BSD Unchanged](https://scancode-licensedb.aboutcode.org/bsd-unchanged.html) | bsd-unchanged | 1.4.0 | [BSD-2-Clause-pos-unchanged](https://spdx.org/licenses/BSD-2-Clause-pos-unchanged.html) |
 | [BSD Zero Clause License](https://scancode-licensedb.aboutcode.org/bsd-zero.html) | bsd-zero | 2.1.0 | [0BSD](https://spdx.org/licenses/0BSD.html) |
 | [Business Source License 1.1](https://scancode-licensedb.aboutcode.org/bsl-1.1.html) | bsl-1.1 | 2.9.3 | [BUSL-1.1](https://spdx.org/licenses/BUSL-1.1.html) |
 | [BSLA](https://scancode-licensedb.aboutcode.org/bsla.html) | bsla | 1.0.0 | [BSD-4.3TAHOE](https://spdx.org/licenses/BSD-4.3TAHOE.html) |
+| [Buddy License](https://scancode-licensedb.aboutcode.org/buddy.html) | buddy | 33.0.0 | [Buddy](https://spdx.org/licenses/Buddy.html) |
+| [Bugroff License](https://scancode-licensedb.aboutcode.org/bugroff.html) | bugroff | 33.0.0 | [Bugroff](https://spdx.org/licenses/Bugroff.html) |
 | [bzip2 License 2010](https://scancode-licensedb.aboutcode.org/bzip2-libbzip-2010.html) | bzip2-libbzip-2010 | 1.0.0 | [bzip2-1.0.6](https://spdx.org/licenses/bzip2-1.0.6.html) |
 | [Computational Use of Data Agreement v1.0](https://scancode-licensedb.aboutcode.org/c-uda-1.0.html) | c-uda-1.0 | 21.3.30 | [C-UDA-1.0](https://spdx.org/licenses/C-UDA-1.0.html) |
 | [CA Trusted Open Source License 1.1](https://scancode-licensedb.aboutcode.org/ca-tosl-1.1.html) | ca-tosl-1.1 | 1.0.0 | [CATOSL-1.1](https://spdx.org/licenses/CATOSL-1.1.html) |
@@ -103,6 +116,7 @@
 | [Caldera License (without preamble)](https://scancode-licensedb.aboutcode.org/caldera-no-preamble.html) | caldera-no-preamble | 32.1.0 | [Caldera-no-preamble](https://spdx.org/licenses/Caldera-no-preamble.html) |
 | [Caldera License](https://scancode-licensedb.aboutcode.org/caldera.html) | caldera | 1.0.0 | [Caldera](https://spdx.org/licenses/Caldera.html) |
 | [OGL Canada 2.0](https://scancode-licensedb.aboutcode.org/can-ogl-2.0-en.html) | can-ogl-2.0-en | 2.9.3 | [OGL-Canada-2.0](https://spdx.org/licenses/OGL-Canada-2.0.html) |
+| [CAPEC ToU](https://scancode-licensedb.aboutcode.org/capec-tou.html) | capec-tou | 32.1.0 | [CAPEC-tou](https://spdx.org/licenses/CAPEC-tou.html) |
 | [Carnegie Mellon Contributors](https://scancode-licensedb.aboutcode.org/carnegie-mellon-contributors.html) | carnegie-mellon-contributors | 1.0.0 | [CMU-Mach](https://spdx.org/licenses/CMU-Mach.html) |
 | [Catharon OSL](https://scancode-licensedb.aboutcode.org/catharon-osl.html) | catharon-osl | 32.1.0 | [Catharon](https://spdx.org/licenses/Catharon.html) |
 | [CC-BY-1.0](https://scancode-licensedb.aboutcode.org/cc-by-1.0.html) | cc-by-1.0 | 1.0.0 | [CC-BY-1.0](https://spdx.org/licenses/CC-BY-1.0.html) |
@@ -121,6 +135,7 @@
 | [CC-BY-NC-2.0](https://scancode-licensedb.aboutcode.org/cc-by-nc-2.0.html) | cc-by-nc-2.0 | 1.0.0 | [CC-BY-NC-2.0](https://spdx.org/licenses/CC-BY-NC-2.0.html) |
 | [CC-BY-NC-2.5](https://scancode-licensedb.aboutcode.org/cc-by-nc-2.5.html) | cc-by-nc-2.5 | 1.0.0 | [CC-BY-NC-2.5](https://spdx.org/licenses/CC-BY-NC-2.5.html) |
 | [CC-BY-NC-3.0-DE](https://scancode-licensedb.aboutcode.org/cc-by-nc-3.0-de.html) | cc-by-nc-3.0-de | 31.0.0b1 | [CC-BY-NC-3.0-DE](https://spdx.org/licenses/CC-BY-NC-3.0-DE.html) |
+| [cc-by-nc-3.0 IGO](https://scancode-licensedb.aboutcode.org/cc-by-nc-3.0-igo.html) | cc-by-nc-3.0-igo | 33.0.0 | [CC-BY-NC-3.0-IGO](https://spdx.org/licenses/CC-BY-NC-3.0-IGO.html) |
 | [CC-BY-NC-3.0](https://scancode-licensedb.aboutcode.org/cc-by-nc-3.0.html) | cc-by-nc-3.0 | 1.0.0 | [CC-BY-NC-3.0](https://spdx.org/licenses/CC-BY-NC-3.0.html) |
 | [CC-BY-NC-4.0](https://scancode-licensedb.aboutcode.org/cc-by-nc-4.0.html) | cc-by-nc-4.0 | 1.0.0 | [CC-BY-NC-4.0](https://spdx.org/licenses/CC-BY-NC-4.0.html) |
 | [CC-BY-NC-ND-1.0](https://scancode-licensedb.aboutcode.org/cc-by-nc-nd-1.0.html) | cc-by-nc-nd-1.0 | 1.0.0 | [CC-BY-NC-ND-1.0](https://spdx.org/licenses/CC-BY-NC-ND-1.0.html) |
@@ -235,6 +250,9 @@
 | [EPL 1.0](https://scancode-licensedb.aboutcode.org/epl-1.0.html) | epl-1.0 | 1.0.0 | [EPL-1.0](https://spdx.org/licenses/EPL-1.0.html) |
 | [EPL 2.0](https://scancode-licensedb.aboutcode.org/epl-2.0.html) | epl-2.0 | 2.9.2 | [EPL-2.0](https://spdx.org/licenses/EPL-2.0.html) |
 | [Erlang Public License 1.1](https://scancode-licensedb.aboutcode.org/erlangpl-1.1.html) | erlangpl-1.1 | 1.0.0 | [ErlPL-1.1](https://spdx.org/licenses/ErlPL-1.1.html) |
+| [ESA-PL – v2.4 – Permissive (Type 3)](https://scancode-licensedb.aboutcode.org/esa-pl-permissive-2.4.html) | esa-pl-permissive-2.4 | 33.0.0 | [ESA-PL-permissive-2.4](https://spdx.org/licenses/ESA-PL-permissive-2.4.html) |
+| [ESA-PL - V2.4 - Strong Copyleft (Type 1)](https://scancode-licensedb.aboutcode.org/esa-pl-strong-copyleft-2.4.html) | esa-pl-strong-copyleft-2.4 | 33.0.0 | [ESA-PL-strong-copyleft-2.4](https://spdx.org/licenses/ESA-PL-strong-copyleft-2.4.html) |
+| [ESA-PL – v2.4 – Weak Copyleft (Type 2)](https://scancode-licensedb.aboutcode.org/esa-pl-weak-copyleft-2.4.html) | esa-pl-weak-copyleft-2.4 | 33.0.0 | [ESA-PL-weak-copyleft-2.4](https://spdx.org/licenses/ESA-PL-weak-copyleft-2.4.html) |
 | [Etalab Open License 2.0](https://scancode-licensedb.aboutcode.org/etalab-2.0.html) | etalab-2.0 | 3.2.0rc1 | [etalab-2.0](https://spdx.org/licenses/etalab-2.0.html) |
 | [EU DataGrid Software License](https://scancode-licensedb.aboutcode.org/eu-datagrid.html) | eu-datagrid | 1.0.0 | [EUDatagrid](https://spdx.org/licenses/EUDatagrid.html) |
 | [EUPL 1.0](https://scancode-licensedb.aboutcode.org/eupl-1.0.html) | eupl-1.0 | 1.0.0 | [EUPL-1.0](https://spdx.org/licenses/EUPL-1.0.html) |
@@ -244,6 +262,7 @@
 | [Fair License](https://scancode-licensedb.aboutcode.org/fair.html) | fair | 1.0.0 | [Fair](https://spdx.org/licenses/Fair.html) |
 | [FastCGI DevKit](https://scancode-licensedb.aboutcode.org/fastcgi-devkit.html) | fastcgi-devkit | 1.0.0 | [OML](https://spdx.org/licenses/OML.html) |
 | [Fuzzy Bitmap License](https://scancode-licensedb.aboutcode.org/fbm.html) | fbm | 32.1.0 | [FBM](https://spdx.org/licenses/FBM.html) |
+| [Fraunhofer FDK MPEG-H Software](https://scancode-licensedb.aboutcode.org/fdk-mpeg-h.html) | fdk-mpeg-h | 33.0.0 | [FDK-MPEG-H](https://spdx.org/licenses/FDK-MPEG-H.html) |
 | [Ferguson Twofish License](https://scancode-licensedb.aboutcode.org/ferguson-twofish.html) | ferguson-twofish | 32.1.0 | [Ferguson-Twofish](https://spdx.org/licenses/Ferguson-Twofish.html) |
 | [FFTPACK License 2004](https://scancode-licensedb.aboutcode.org/fftpack-2004.html) | fftpack-2004 | 3.2.0rc1 | [NCL](https://spdx.org/licenses/NCL.html) |
 | [Flex 2.5](https://scancode-licensedb.aboutcode.org/flex-2.5.html) | flex-2.5 | 1.0.0 | [BSD-3-Clause-flex](https://spdx.org/licenses/BSD-3-Clause-flex.html) |
@@ -288,6 +307,7 @@
 | [Glulxe License](https://scancode-licensedb.aboutcode.org/glulxe.html) | glulxe | 1.0.0 | [Glulxe](https://spdx.org/licenses/Glulxe.html) |
 | [GLWTPL](https://scancode-licensedb.aboutcode.org/glwtpl.html) | glwtpl | 3.2.0rc1 | [GLWTPL](https://spdx.org/licenses/GLWTPL.html) |
 | [gnuplot License](https://scancode-licensedb.aboutcode.org/gnuplot.html) | gnuplot | 1.0.0 | [gnuplot](https://spdx.org/licenses/gnuplot.html) |
+| [Google Patent License for WebM](https://scancode-licensedb.aboutcode.org/google-patent-license-webm.html) | google-patent-license-webm | 2.0.0.rc3 | [Google-Patent-WebM](https://spdx.org/licenses/Google-Patent-WebM.html) |
 | [GPL 1.0 or later](https://scancode-licensedb.aboutcode.org/gpl-1.0-plus.html) | gpl-1.0-plus | 1.0.0 | [GPL-1.0-or-later](https://spdx.org/licenses/GPL-1.0-or-later.html) |
 | [GPL 1.0](https://scancode-licensedb.aboutcode.org/gpl-1.0.html) | gpl-1.0 | 1.0.0 | [GPL-1.0-only](https://spdx.org/licenses/GPL-1.0-only.html) |
 | [GPL 2.0 or later](https://scancode-licensedb.aboutcode.org/gpl-2.0-plus.html) | gpl-2.0-plus | 1.0.0 | [GPL-2.0-or-later](https://spdx.org/licenses/GPL-2.0-or-later.html) |
@@ -304,6 +324,7 @@
 | [Henry Spencer License 1999](https://scancode-licensedb.aboutcode.org/henry-spencer-1999.html) | henry-spencer-1999 | 1.0.0 | [Spencer-99](https://spdx.org/licenses/Spencer-99.html) |
 | [HIDAPI License](https://scancode-licensedb.aboutcode.org/hidapi.html) | hidapi | 1.0.0 | [HIDAPI](https://spdx.org/licenses/HIDAPI.html) |
 | [Hippocratic License v2.1](https://scancode-licensedb.aboutcode.org/hippocratic-2.1.html) | hippocratic-2.1 | 3.2.0rc1 | [Hippocratic-2.1](https://spdx.org/licenses/Hippocratic-2.1.html) |
+| [Hippocratic License 3.0](https://scancode-licensedb.aboutcode.org/hippocratic-3.0-core.html) | hippocratic-3.0-core | 33.0.0 | [Hippocratic-3.0-core](https://spdx.org/licenses/Hippocratic-3.0-core.html) |
 | [Historical Permission Notice and Disclaimer](https://scancode-licensedb.aboutcode.org/historical.html) | historical | 1.0.0 | [HPND](https://spdx.org/licenses/HPND.html) |
 | [HP 1986 License](https://scancode-licensedb.aboutcode.org/hp-1986.html) | hp-1986 | 32.1.0 | [HP-1986](https://spdx.org/licenses/HP-1986.html) |
 | [Historical documentation sell variant](https://scancode-licensedb.aboutcode.org/hpnd-doc-sell.html) | hpnd-doc-sell | 32.1.0 | [HPND-doc-sell](https://spdx.org/licenses/HPND-doc-sell.html) |
@@ -317,11 +338,14 @@
 | [Historical Pbmplus variant](https://scancode-licensedb.aboutcode.org/hpnd-pbmplus.html) | hpnd-pbmplus | 32.1.0 | [HPND-Pbmplus](https://spdx.org/licenses/HPND-Pbmplus.html) |
 | [Historical sell xserver variant](https://scancode-licensedb.aboutcode.org/hpnd-sell-mit-disclaimer-xserver.html) | hpnd-sell-mit-disclaimer-xserver | 32.1.0 | [HPND-sell-MIT-disclaimer-xserver](https://spdx.org/licenses/HPND-sell-MIT-disclaimer-xserver.html) |
 | [Historical sell regexpr variant](https://scancode-licensedb.aboutcode.org/hpnd-sell-regexpr.html) | hpnd-sell-regexpr | 32.1.0 | [HPND-sell-regexpr](https://spdx.org/licenses/HPND-sell-regexpr.html) |
+| [HPND-SV with safety critical systems clause](https://scancode-licensedb.aboutcode.org/hpnd-sell-variant-critical-systems.html) | hpnd-sell-variant-critical-systems | 33.0.0 | [HPND-sell-variant-critical-systems](https://spdx.org/licenses/HPND-sell-variant-critical-systems.html) |
 | [HPND sell variant with MIT disclaimer reverse](https://scancode-licensedb.aboutcode.org/hpnd-sell-variant-mit-disclaimer-rev.html) | hpnd-sell-variant-mit-disclaimer-rev | 32.2.0 | [HPND-sell-variant-MIT-disclaimer-rev](https://spdx.org/licenses/HPND-sell-variant-MIT-disclaimer-rev.html) |
 | [HPND sell variant with MIT disclaimer](https://scancode-licensedb.aboutcode.org/hpnd-sell-variant-mit-disclaimer.html) | hpnd-sell-variant-mit-disclaimer | 32.0.0rc3 | [HPND-sell-variant-MIT-disclaimer](https://spdx.org/licenses/HPND-sell-variant-MIT-disclaimer.html) |
+| [HPND - SMC variant](https://scancode-licensedb.aboutcode.org/hpnd-smc.html) | hpnd-smc | 33.0.0 | [HPND-SMC](https://spdx.org/licenses/HPND-SMC.html) |
 | [HPND UC US export warning](https://scancode-licensedb.aboutcode.org/hpnd-uc-export-us.html) | hpnd-uc-export-us | 32.2.0 | [HPND-UC-export-US](https://spdx.org/licenses/HPND-UC-export-US.html) |
 | [Historical UC variant](https://scancode-licensedb.aboutcode.org/hpnd-uc.html) | hpnd-uc | 32.1.0 | [HPND-UC](https://spdx.org/licenses/HPND-UC.html) |
 | [Henry Spencer Regexp License](https://scancode-licensedb.aboutcode.org/hs-regexp.html) | hs-regexp | 1.0.0 | [Spencer-94](https://spdx.org/licenses/Spencer-94.html) |
+| [hyphen-bulgarian License](https://scancode-licensedb.aboutcode.org/hyphen-bulgarian.html) | hyphen-bulgarian | 33.0.0 | [hyphen-bulgarian](https://spdx.org/licenses/hyphen-bulgarian.html) |
 | [IBM PowerPC Software](https://scancode-licensedb.aboutcode.org/ibm-pibs.html) | ibm-pibs | 1.0.0 | [IBM-pibs](https://spdx.org/licenses/IBM-pibs.html) |
 | [IPL 1.0](https://scancode-licensedb.aboutcode.org/ibmpl-1.0.html) | ibmpl-1.0 | 1.0.0 | [IPL-1.0](https://spdx.org/licenses/IPL-1.0.html) |
 | [IEC CC EULA](https://scancode-licensedb.aboutcode.org/iec-code-components-eula.html) | iec-code-components-eula | 32.0.0rc3 | [IEC-Code-Components-EULA](https://spdx.org/licenses/IEC-Code-Components-EULA.html) |
@@ -331,6 +355,7 @@
 | [Imlib2 License](https://scancode-licensedb.aboutcode.org/imlib2.html) | imlib2 | 1.0.0 | [Imlib2](https://spdx.org/licenses/Imlib2.html) |
 | [Indiana Extreme License 1.2](https://scancode-licensedb.aboutcode.org/indiana-extreme-1.2.html) | indiana-extreme-1.2 | 1.0.0 | [xpp](https://spdx.org/licenses/xpp.html) |
 | [Info-Zip License](https://scancode-licensedb.aboutcode.org/info-zip.html) | info-zip | 1.0.0 | [Info-ZIP](https://spdx.org/licenses/Info-ZIP.html) |
+| [Informatica License](https://scancode-licensedb.aboutcode.org/informatica.html) | informatica | 33.0.0 | [Informatica](https://spdx.org/licenses/Informatica.html) |
 | [Inner Net 2.0](https://scancode-licensedb.aboutcode.org/inner-net-2.0.html) | inner-net-2.0 | 1.0.0 | [Inner-Net-2.0](https://spdx.org/licenses/Inner-Net-2.0.html) |
 | [Inno Setup License](https://scancode-licensedb.aboutcode.org/inno-setup.html) | inno-setup | 1.0.0 | [InnoSetup](https://spdx.org/licenses/InnoSetup.html) |
 | [Intel ACPI SLA](https://scancode-licensedb.aboutcode.org/intel-acpi.html) | intel-acpi | 1.0.0 | [Intel-ACPI](https://spdx.org/licenses/Intel-ACPI.html) |
@@ -340,6 +365,7 @@
 | [Interbase Public License 1.0](https://scancode-licensedb.aboutcode.org/interbase-1.0.html) | interbase-1.0 | 1.0.0 | [Interbase-1.0](https://spdx.org/licenses/Interbase-1.0.html) |
 | [IPA Font License 1.0](https://scancode-licensedb.aboutcode.org/ipa-font.html) | ipa-font | 1.0.0 | [IPA](https://spdx.org/licenses/IPA.html) |
 | [ISC License](https://scancode-licensedb.aboutcode.org/isc.html) | isc | 1.0.0 | [ISC](https://spdx.org/licenses/ISC.html) |
+| [ISO 8879](https://scancode-licensedb.aboutcode.org/iso-8879.html) | iso-8879 | 1.0.0 | [ISO-permission](https://spdx.org/licenses/ISO-permission.html) |
 | [Jam License](https://scancode-licensedb.aboutcode.org/jam.html) | jam | 1.0.0 | [Jam](https://spdx.org/licenses/Jam.html) |
 | [JasPer 2.0](https://scancode-licensedb.aboutcode.org/jasper-2.0.html) | jasper-2.0 | 1.0.0 | [JasPer-2.0](https://spdx.org/licenses/JasPer-2.0.html) |
 | [Jove License](https://scancode-licensedb.aboutcode.org/jove.html) | jove | 32.4.1 | [jove](https://spdx.org/licenses/jove.html) |
@@ -396,6 +422,7 @@
 | [Martin Bergmeier License](https://scancode-licensedb.aboutcode.org/martin-birgmeier.html) | martin-birgmeier | 1.0.0 | [Martin-Birgmeier](https://spdx.org/licenses/Martin-Birgmeier.html) |
 | [McPhee Slideshow License](https://scancode-licensedb.aboutcode.org/mcphee-slideshow.html) | mcphee-slideshow | 32.1.0 | [McPhee-slideshow](https://spdx.org/licenses/McPhee-slideshow.html) |
 | [metamail License](https://scancode-licensedb.aboutcode.org/metamail.html) | metamail | 32.0.6 | [metamail](https://spdx.org/licenses/metamail.html) |
+| [Minecraft Mod License](https://scancode-licensedb.aboutcode.org/minecraft-mod.html) | minecraft-mod | 3.2.0rc1 | [MMPL-1.0.1](https://spdx.org/licenses/MMPL-1.0.1.html) |
 | [Minpack Copyright Notice](https://scancode-licensedb.aboutcode.org/minpack.html) | minpack | 1.0.0 | [Minpack](https://spdx.org/licenses/Minpack.html) |
 | [MIPS License](https://scancode-licensedb.aboutcode.org/mips.html) | mips | 32.3.2 | [MIPS](https://spdx.org/licenses/MIPS.html) |
 | [MirOS License](https://scancode-licensedb.aboutcode.org/mir-os.html) | mir-os | 1.0.0 | [MirOS](https://spdx.org/licenses/MirOS.html) |
@@ -408,6 +435,7 @@
 | [MIT no advertising with Export Control](https://scancode-licensedb.aboutcode.org/mit-no-advert-export-control.html) | mit-no-advert-export-control | 2.0.0.rc3 | [HPND-export2-US](https://spdx.org/licenses/HPND-export2-US.html) |
 | [MIT no false attribution License](https://scancode-licensedb.aboutcode.org/mit-no-false-attribs.html) | mit-no-false-attribs | 1.0.0 | [MITNFA](https://spdx.org/licenses/MITNFA.html) |
 | [MIT Old Style no advertising](https://scancode-licensedb.aboutcode.org/mit-old-style-no-advert.html) | mit-old-style-no-advert | 1.0.0 | [NTP](https://spdx.org/licenses/NTP.html) |
+| [MIT Old Style](https://scancode-licensedb.aboutcode.org/mit-old-style.html) | mit-old-style | 1.0.0 | [Advanced-Cryptics-Dictionary](https://spdx.org/licenses/Advanced-Cryptics-Dictionary.html) |
 | [MIT Taylor Variant](https://scancode-licensedb.aboutcode.org/mit-taylor-variant.html) | mit-taylor-variant | 1.0.0 | [pkgconf](https://spdx.org/licenses/pkgconf.html) |
 | [MIT testregex Variant](https://scancode-licensedb.aboutcode.org/mit-testregex.html) | mit-testregex | 32.1.0 | [MIT-testregex](https://spdx.org/licenses/MIT-testregex.html) |
 | [MIT Veillard Variant](https://scancode-licensedb.aboutcode.org/mit-veillard-variant.html) | mit-veillard-variant | 3.1.0 | [ISC-Veillard](https://spdx.org/licenses/ISC-Veillard.html) |
@@ -433,6 +461,7 @@
 | [Mulan PSL v2](https://scancode-licensedb.aboutcode.org/mulanpsl-2.0.html) | mulanpsl-2.0 | 3.2.0rc1 | [MulanPSL-2.0](https://spdx.org/licenses/MulanPSL-2.0.html) |
 | [Multics License](https://scancode-licensedb.aboutcode.org/multics.html) | multics | 1.0.0 | [Multics](https://spdx.org/licenses/Multics.html) |
 | [Mup License](https://scancode-licensedb.aboutcode.org/mup.html) | mup | 1.0.0 | [Mup](https://spdx.org/licenses/Mup.html) |
+| [MVT License 1.1](https://scancode-licensedb.aboutcode.org/mvt-1.1.html) | mvt-1.1 | 30.0.0 | [MVT-1.1](https://spdx.org/licenses/MVT-1.1.html) |
 | [Nara Institute License 2003](https://scancode-licensedb.aboutcode.org/naist-2003.html) | naist-2003 | 2.9.2 | [NAIST-2003](https://spdx.org/licenses/NAIST-2003.html) |
 | [NASA 1.3](https://scancode-licensedb.aboutcode.org/nasa-1.3.html) | nasa-1.3 | 1.0.0 | [NASA-1.3](https://spdx.org/licenses/NASA-1.3.html) |
 | [NAUMEN Public License](https://scancode-licensedb.aboutcode.org/naumen.html) | naumen | 1.0.0 | [Naumen](https://spdx.org/licenses/Naumen.html) |
@@ -445,6 +474,7 @@
 | [ngrep License](https://scancode-licensedb.aboutcode.org/ngrep.html) | ngrep | 32.4.1 | [ngrep](https://spdx.org/licenses/ngrep.html) |
 | [NICTA Public Software Licence 1.0](https://scancode-licensedb.aboutcode.org/nicta-psl.html) | nicta-psl | 1.0.0 | [NICTA-1.0](https://spdx.org/licenses/NICTA-1.0.html) |
 | [NIST Public Domain Notice with fallback](https://scancode-licensedb.aboutcode.org/nist-pd-fallback.html) | nist-pd-fallback | 3.2.0rc1 | [NIST-PD-fallback](https://spdx.org/licenses/NIST-PD-fallback.html) |
+| [NIST Public Domain Notice TNT variant](https://scancode-licensedb.aboutcode.org/nist-pd-tnt.html) | nist-pd-tnt | 33.0.0 | [NIST-PD-TNT](https://spdx.org/licenses/NIST-PD-TNT.html) |
 | [NIST Public Domain Notice](https://scancode-licensedb.aboutcode.org/nist-pd.html) | nist-pd | 1.0.0 | [NIST-PD](https://spdx.org/licenses/NIST-PD.html) |
 | [NIST Software License](https://scancode-licensedb.aboutcode.org/nist-software.html) | nist-software | 32.0.6 | [NIST-Software](https://spdx.org/licenses/NIST-Software.html) |
 | [NLOD-1.0](https://scancode-licensedb.aboutcode.org/nlod-1.0.html) | nlod-1.0 | 2.1.0 | [NLOD-1.0](https://spdx.org/licenses/NLOD-1.0.html) |
@@ -497,6 +527,7 @@
 | [OpenLDAP Public License 2.6](https://scancode-licensedb.aboutcode.org/openldap-2.6.html) | openldap-2.6 | 1.0.0 | [OLDAP-2.6](https://spdx.org/licenses/OLDAP-2.6.html) |
 | [OpenLDAP Public License 2.7](https://scancode-licensedb.aboutcode.org/openldap-2.7.html) | openldap-2.7 | 1.0.0 | [OLDAP-2.7](https://spdx.org/licenses/OLDAP-2.7.html) |
 | [OpenLDAP Public License 2.8](https://scancode-licensedb.aboutcode.org/openldap-2.8.html) | openldap-2.8 | 1.0.0 | [OLDAP-2.8](https://spdx.org/licenses/OLDAP-2.8.html) |
+| [OpenMDW-1.0](https://scancode-licensedb.aboutcode.org/openmdw-1.0.html) | openmdw-1.0 | 32.4.1 | [OpenMDW-1.0](https://spdx.org/licenses/OpenMDW-1.0.html) |
 | [OpenPBS 2.3](https://scancode-licensedb.aboutcode.org/openpbs-2.3.html) | openpbs-2.3 | 1.0.0 | [OpenPBS-2.3](https://spdx.org/licenses/OpenPBS-2.3.html) |
 | [Open Publication License 1.0](https://scancode-licensedb.aboutcode.org/openpub.html) | openpub | 1.0.0 | [OPUBL-1.0](https://spdx.org/licenses/OPUBL-1.0.html) |
 | [OpenSSH License](https://scancode-licensedb.aboutcode.org/openssh.html) | openssh | 1.0.0 | [SSH-OpenSSH](https://spdx.org/licenses/SSH-OpenSSH.html) |
@@ -505,6 +536,7 @@
 | [OpenVision License](https://scancode-licensedb.aboutcode.org/openvision.html) | openvision | 32.1.0 | [OpenVision](https://spdx.org/licenses/OpenVision.html) |
 | [United Kingdom Open Parliament Licence v3.0](https://scancode-licensedb.aboutcode.org/opl-uk-3.0.html) | opl-uk-3.0 | 32.0.6 | [OPL-UK-3.0](https://spdx.org/licenses/OPL-UK-3.0.html) |
 | [Oracle BSD-Style with Nuclear Restrictions](https://scancode-licensedb.aboutcode.org/oracle-bsd-no-nuclear.html) | oracle-bsd-no-nuclear | 2.9.2 | [BSD-3-Clause-No-Nuclear-License-2014](https://spdx.org/licenses/BSD-3-Clause-No-Nuclear-License-2014.html) |
+| [OSC License 1.0](https://scancode-licensedb.aboutcode.org/osc-1.0.html) | osc-1.0 | 33.0.0 | [OSC-1.0](https://spdx.org/licenses/OSC-1.0.html) |
 | [OSET-PL-2.1](https://scancode-licensedb.aboutcode.org/oset-pl-2.1.html) | oset-pl-2.1 | 2.1.0 | [OSET-PL-2.1](https://spdx.org/licenses/OSET-PL-2.1.html) |
 | [OSF 1990 License](https://scancode-licensedb.aboutcode.org/osf-1990.html) | osf-1990 | 1.0.0 | [HP-1989](https://spdx.org/licenses/HP-1989.html) |
 | [OSL 1.0](https://scancode-licensedb.aboutcode.org/osl-1.0.html) | osl-1.0 | 1.0.0 | [OSL-1.0](https://spdx.org/licenses/OSL-1.0.html) |
@@ -512,7 +544,9 @@
 | [OSL 2.0](https://scancode-licensedb.aboutcode.org/osl-2.0.html) | osl-2.0 | 1.0.0 | [OSL-2.0](https://spdx.org/licenses/OSL-2.0.html) |
 | [OSL 2.1](https://scancode-licensedb.aboutcode.org/osl-2.1.html) | osl-2.1 | 1.0.0 | [OSL-2.1](https://spdx.org/licenses/OSL-2.1.html) |
 | [OSL 3.0](https://scancode-licensedb.aboutcode.org/osl-3.0.html) | osl-3.0 | 1.0.0 | [OSL-3.0](https://spdx.org/licenses/OSL-3.0.html) |
+| [OSSP License](https://scancode-licensedb.aboutcode.org/ossp.html) | ossp | 33.0.0 | [OSSP](https://spdx.org/licenses/OSSP.html) |
 | [PADL License](https://scancode-licensedb.aboutcode.org/padl.html) | padl | 32.1.0 | [PADL](https://spdx.org/licenses/PADL.html) |
+| [ParaType Free Font Licensing Agreement v1.3](https://scancode-licensedb.aboutcode.org/paratype-free-font-1.3.html) | paratype-free-font-1.3 | 33.0.0 | [ParaType-Free-Font-1.3](https://spdx.org/licenses/ParaType-Free-Font-1.3.html) |
 | [The Parity Public License 6.0.0](https://scancode-licensedb.aboutcode.org/parity-6.0.0.html) | parity-6.0.0 | 3.1.0 | [Parity-6.0.0](https://spdx.org/licenses/Parity-6.0.0.html) |
 | [The Parity Public License 7.0.0](https://scancode-licensedb.aboutcode.org/parity-7.0.0.html) | parity-7.0.0 | 3.2.0rc1 | [Parity-7.0.0](https://spdx.org/licenses/Parity-7.0.0.html) |
 | [Paul Mackerras New License](https://scancode-licensedb.aboutcode.org/paul-mackerras-new.html) | paul-mackerras-new | 3.1.0 | [Mackerras-3-Clause](https://spdx.org/licenses/Mackerras-3-Clause.html) |
@@ -561,6 +595,7 @@
 | [SGI Free Software License B 1.1](https://scancode-licensedb.aboutcode.org/sgi-freeb-1.1.html) | sgi-freeb-1.1 | 1.0.0 | [SGI-B-1.1](https://spdx.org/licenses/SGI-B-1.1.html) |
 | [SGI Free Software License B 2.0](https://scancode-licensedb.aboutcode.org/sgi-freeb-2.0.html) | sgi-freeb-2.0 | 1.0.0 | [SGI-B-2.0](https://spdx.org/licenses/SGI-B-2.0.html) |
 | [SGI Free Software License B 1.0](https://scancode-licensedb.aboutcode.org/sgi-fslb-1.0.html) | sgi-fslb-1.0 | 1.0.0 | [SGI-B-1.0](https://spdx.org/licenses/SGI-B-1.0.html) |
+| [SGMLUG](https://scancode-licensedb.aboutcode.org/sgmlug.html) | sgmlug | 32.4.0 | [SGMLUG-PM](https://spdx.org/licenses/SGMLUG-PM.html) |
 | [SGP4 Permission Notice](https://scancode-licensedb.aboutcode.org/sgp4.html) | sgp4 | 32.0.6 | [SGP4](https://spdx.org/licenses/SGP4.html) |
 | [SolderPad Hardware License v0.5](https://scancode-licensedb.aboutcode.org/shl-0.5.html) | shl-0.5 | 3.1.0 | [SHL-0.5](https://spdx.org/licenses/SHL-0.5.html) |
 | [SolderPad Hardware License, Version 0.51](https://scancode-licensedb.aboutcode.org/shl-0.51.html) | shl-0.51 | 3.1.0 | [SHL-0.51](https://spdx.org/licenses/SHL-0.51.html) |
@@ -591,10 +626,12 @@
 | [swrule License](https://scancode-licensedb.aboutcode.org/swrule.html) | swrule | 32.1.0 | [swrule](https://spdx.org/licenses/swrule.html) |
 | [Open Watcom 1.0](https://scancode-licensedb.aboutcode.org/sybase.html) | sybase | 1.0.0 | [Watcom-1.0](https://spdx.org/licenses/Watcom-1.0.html) |
 | [Symlinks License](https://scancode-licensedb.aboutcode.org/symlinks.html) | symlinks | 32.0.0rc3 | [Symlinks](https://spdx.org/licenses/Symlinks.html) |
+| [Synthesis Toolkit License](https://scancode-licensedb.aboutcode.org/synthesis-toolkit.html) | synthesis-toolkit | 21.6.7 | [MIT-STK](https://spdx.org/licenses/MIT-STK.html) |
 | [TAPR Open Hardware License v1.0](https://scancode-licensedb.aboutcode.org/tapr-ohl-1.0.html) | tapr-ohl-1.0 | 3.1.0 | [TAPR-OHL-1.0](https://spdx.org/licenses/TAPR-OHL-1.0.html) |
 | [Tatu Ylonen License](https://scancode-licensedb.aboutcode.org/tatu-ylonen.html) | tatu-ylonen | 1.0.0 | [SSH-short](https://spdx.org/licenses/SSH-short.html) |
 | [TCL/TK License](https://scancode-licensedb.aboutcode.org/tcl.html) | tcl | 1.0.0 | [TCL](https://spdx.org/licenses/TCL.html) |
 | [TCP Wrappers License](https://scancode-licensedb.aboutcode.org/tcp-wrappers.html) | tcp-wrappers | 1.0.0 | [TCP-wrappers](https://spdx.org/licenses/TCP-wrappers.html) |
+| [TekHVC License](https://scancode-licensedb.aboutcode.org/tekhvc.html) | tekhvc | 30.0.0 | [TekHVC](https://spdx.org/licenses/TekHVC.html) |
 | [Term Readkey License](https://scancode-licensedb.aboutcode.org/term-readkey.html) | term-readkey | 1.0.0 | [TermReadKey](https://spdx.org/licenses/TermReadKey.html) |
 | [TGGPL 1.0](https://scancode-licensedb.aboutcode.org/tgppl-1.0.html) | tgppl-1.0 | 1.0.0 | [TGPPL-1.0](https://spdx.org/licenses/TGPPL-1.0.html) |
 | [ThirdEye License](https://scancode-licensedb.aboutcode.org/thirdeye.html) | thirdeye | 32.3.2 | [ThirdEye](https://spdx.org/licenses/ThirdEye.html) |
@@ -623,11 +660,13 @@
 | [Unlicense libtelnet variant](https://scancode-licensedb.aboutcode.org/unlicense-libtelnet.html) | unlicense-libtelnet | 32.4.1 | [Unlicense-libtelnet](https://spdx.org/licenses/Unlicense-libtelnet.html) |
 | [Unlicense - libwhirlpool variant](https://scancode-licensedb.aboutcode.org/unlicense-libwhirlpool.html) | unlicense-libwhirlpool | 32.4.1 | [Unlicense-libwhirlpool](https://spdx.org/licenses/Unlicense-libwhirlpool.html) |
 | [Unlicense](https://scancode-licensedb.aboutcode.org/unlicense.html) | unlicense | 1.0.0 | [Unlicense](https://spdx.org/licenses/Unlicense.html) |
+| [UnRar License](https://scancode-licensedb.aboutcode.org/unrar.html) | unrar | 1.0.0 | [UnRAR](https://spdx.org/licenses/UnRAR.html) |
 | [NCSA Open Source License](https://scancode-licensedb.aboutcode.org/uoi-ncsa.html) | uoi-ncsa | 1.0.0 | [NCSA](https://spdx.org/licenses/NCSA.html) |
 | [UPL 1.0](https://scancode-licensedb.aboutcode.org/upl-1.0.html) | upl-1.0 | 1.0.0 | [UPL-1.0](https://spdx.org/licenses/UPL-1.0.html) |
 | [Utah Raster Toolkit Run Length Encoded License](https://scancode-licensedb.aboutcode.org/urt-rle.html) | urt-rle | 32.1.0 | [URT-RLE](https://spdx.org/licenses/URT-RLE.html) |
 | [Verbatim Copies](https://scancode-licensedb.aboutcode.org/verbatim-manual.html) | verbatim-manual | 3.0.0 | [Linux-man-pages-copyleft](https://spdx.org/licenses/Linux-man-pages-copyleft.html) |
 | [VIM License](https://scancode-licensedb.aboutcode.org/vim.html) | vim | 1.0.0 | [Vim](https://spdx.org/licenses/Vim.html) |
+| [Vixie Cron License](https://scancode-licensedb.aboutcode.org/vixie-cron.html) | vixie-cron | 1.0.0 | [Vixie-Cron](https://spdx.org/licenses/Vixie-Cron.html) |
 | [VOSTROM Public License](https://scancode-licensedb.aboutcode.org/vostrom.html) | vostrom | 1.0.0 | [VOSTROM](https://spdx.org/licenses/VOSTROM.html) |
 | [Vovida Software License 1.0](https://scancode-licensedb.aboutcode.org/vsl-1.0.html) | vsl-1.0 | 1.0.0 | [VSL-1.0](https://spdx.org/licenses/VSL-1.0.html) |
 | [W3C-SOFTWARE-19980720](https://scancode-licensedb.aboutcode.org/w3c-software-19980720.html) | w3c-software-19980720 | 1.0.0 | [W3C-19980720](https://spdx.org/licenses/W3C-19980720.html) |
@@ -635,7 +674,9 @@
 | [W3C Software Notice and License](https://scancode-licensedb.aboutcode.org/w3c.html) | w3c | 1.0.0 | [W3C](https://spdx.org/licenses/W3C.html) |
 | [w3m License](https://scancode-licensedb.aboutcode.org/w3m.html) | w3m | 32.0.0rc3 | [w3m](https://spdx.org/licenses/w3m.html) |
 | [Widget Workshop License](https://scancode-licensedb.aboutcode.org/widget-workshop.html) | widget-workshop | 32.0.6 | [Widget-Workshop](https://spdx.org/licenses/Widget-Workshop.html) |
+| [Wordnet License](https://scancode-licensedb.aboutcode.org/wordnet.html) | wordnet | 3.1.0 | [WordNet](https://spdx.org/licenses/WordNet.html) |
 | [Wsuipa License](https://scancode-licensedb.aboutcode.org/wsuipa.html) | wsuipa | 1.0.0 | [Wsuipa](https://spdx.org/licenses/Wsuipa.html) |
+| [WTFNMFPL-1.0](https://scancode-licensedb.aboutcode.org/wtfnmfpl-1.0.html) | wtfnmfpl-1.0 | 1.4.0 | [WTFNMFPL](https://spdx.org/licenses/WTFNMFPL.html) |
 | [WTFPL 2.0](https://scancode-licensedb.aboutcode.org/wtfpl-2.0.html) | wtfpl-2.0 | 1.0.0 | [WTFPL](https://spdx.org/licenses/WTFPL.html) |
 | [WWL License](https://scancode-licensedb.aboutcode.org/wwl.html) | wwl | 32.3.2 | [wwl](https://spdx.org/licenses/wwl.html) |
 | [X11-Style (Adobe)](https://scancode-licensedb.aboutcode.org/x11-adobe.html) | x11-adobe | 1.0.0 | [Adobe-Display-PostScript](https://spdx.org/licenses/Adobe-Display-PostScript.html) |
@@ -644,6 +685,7 @@
 | [X11-Style (FSF)](https://scancode-licensedb.aboutcode.org/x11-fsf.html) | x11-fsf | 1.0.0 | [X11-distribute-modifications-variant](https://spdx.org/licenses/X11-distribute-modifications-variant.html) |
 | [X11-Style (Keith Packard)](https://scancode-licensedb.aboutcode.org/x11-keith-packard.html) | x11-keith-packard | 1.0.0 | [HPND-sell-variant](https://spdx.org/licenses/HPND-sell-variant.html) |
 | [X11-Style (Lucent)](https://scancode-licensedb.aboutcode.org/x11-lucent.html) | x11-lucent | 1.0.0 | [dtoa](https://spdx.org/licenses/dtoa.html) |
+| [X11 no permit persons clause](https://scancode-licensedb.aboutcode.org/x11-no-permit-persons.html) | x11-no-permit-persons | 33.0.0 | [X11-no-permit-persons](https://spdx.org/licenses/X11-no-permit-persons.html) |
 | [X11-Style (OAR)](https://scancode-licensedb.aboutcode.org/x11-oar.html) | x11-oar | 1.0.0 | [OAR](https://spdx.org/licenses/OAR.html) |
 | [X11-Style (OpenGL)](https://scancode-licensedb.aboutcode.org/x11-opengl.html) | x11-opengl | 1.0.0 | [SGI-OpenGL](https://spdx.org/licenses/SGI-OpenGL.html) |
 | [X11-Style (Open Group)](https://scancode-licensedb.aboutcode.org/x11-opengroup.html) | x11-opengroup | 1.0.0 | [MIT-open-group](https://spdx.org/licenses/MIT-open-group.html) |
@@ -688,9 +730,9 @@
 | [bzip2 License](https://scancode-licensedb.aboutcode.org/bzip2-libbzip-1.0.5.html) | bzip2-libbzip-1.0.5 | 1.0.0 | 3.1.0 | bzip2-libbzip-2010 | [bzip2-1.0.6](https://spdx.org/licenses/bzip2-1.0.6.html) |
 | [Common Cure Rights Commitment v1.0](https://scancode-licensedb.aboutcode.org/ccrc-1.0.html) | ccrc-1.0 | 2.9.3 | 2.9.8 | gplcc-1.0 | [GPL-CC-1.0](https://spdx.org/licenses/GPL-CC-1.0.html) |
 | [Classworlds License](https://scancode-licensedb.aboutcode.org/classworlds.html) | classworlds | 1.0.0 | 3.0.0 | dom4j | [Plexus](https://spdx.org/licenses/Plexus.html) |
-| [CMR License](https://scancode-licensedb.aboutcode.org/cmr-no.html) | cmr-no | 1.0.0 | 3.1.0 | mit-old-style | [(ScanCode) mit-old-style](https://scancode-licensedb.aboutcode.org/mit-old-style.html) |
+| [CMR License](https://scancode-licensedb.aboutcode.org/cmr-no.html) | cmr-no | 1.0.0 | 3.1.0 | mit-old-style | [Advanced-Cryptics-Dictionary](https://spdx.org/licenses/Advanced-Cryptics-Dictionary.html) |
 | [Doug Lea License](https://scancode-licensedb.aboutcode.org/doug-lea.html) | doug-lea | 1.0.0 | 3.1.0 | public-domain | [(ScanCode) public-domain](https://scancode-licensedb.aboutcode.org/public-domain.html) |
-| [Dr John Maddock License](https://scancode-licensedb.aboutcode.org/dr-john-maddock.html) | dr-john-maddock | 1.0.0 | 3.1.0 | mit-old-style | [(ScanCode) mit-old-style](https://scancode-licensedb.aboutcode.org/mit-old-style.html) |
+| [Dr John Maddock License](https://scancode-licensedb.aboutcode.org/dr-john-maddock.html) | dr-john-maddock | 1.0.0 | 3.1.0 | mit-old-style | [Advanced-Cryptics-Dictionary](https://spdx.org/licenses/Advanced-Cryptics-Dictionary.html) |
 | [Dual BSD-GPL](https://scancode-licensedb.aboutcode.org/dual-bsd-gpl.html) | dual-bsd-gpl | 1.0.0 | 2.9.3 | bsd-new OR gpl-2.0 | [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html) OR [GPL-2.0-only](https://spdx.org/licenses/GPL-2.0-only.html) |
 | [Ekioh License](https://scancode-licensedb.aboutcode.org/ekioh.html) | ekioh | 1.0.0 | 21.2.25 | mit-0 | [MIT-0](https://spdx.org/licenses/MIT-0.html) |
 | [Etalab Open License 2.0 French](https://scancode-licensedb.aboutcode.org/etalab-2.0-fr.html) | etalab-2.0-fr | 31.0.0b1 | 31.0.0rc2 | etalab-2.0 | [etalab-2.0](https://spdx.org/licenses/etalab-2.0.html) |

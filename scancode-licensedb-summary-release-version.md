@@ -50,6 +50,7 @@
 | [Adobe Glyph License](https://scancode-licensedb.aboutcode.org/adobe-glyph.html) | adobe-glyph | 1.0.0 | | | | Yes |
 | [Adobe InDesign SDK License](https://scancode-licensedb.aboutcode.org/adobe-indesign-sdk.html) | adobe-indesign-sdk | 2.1.0 | | | | |
 | [Adobe PostScript License](https://scancode-licensedb.aboutcode.org/adobe-postscript.html) | adobe-postscript | 1.0.0 | | | | |
+| [Adobe Research License 2026](https://scancode-licensedb.aboutcode.org/adobe-research-2026.html) | adobe-research-2026 | 33.0.0 | | | | |
 | [Adobe Source Code License 2006](https://scancode-licensedb.aboutcode.org/adobe-scl.html) | adobe-scl | 1.0.0 | | | | Yes |
 | [Adobe Utopia Font License](https://scancode-licensedb.aboutcode.org/adobe-utopia.html) | adobe-utopia | 32.1.0 | | | | Yes |
 | [Andre Adrian DFS license](https://scancode-licensedb.aboutcode.org/adrian.html) | adrian | 21.2.25 | | | | |
@@ -79,14 +80,19 @@
 | [AGPL 3.0](https://scancode-licensedb.aboutcode.org/agpl-3.0.html) | agpl-3.0 | 1.0.0 | | | | Yes |
 | [AGPL Generic Additional Terms](https://scancode-licensedb.aboutcode.org/agpl-generic-additional-terms.html) | agpl-generic-additional-terms | 3.2.0rc1 | Yes | | Yes | |
 | [AGTPL](https://scancode-licensedb.aboutcode.org/agtpl.html) | agtpl | 32.0.0rc3 | | | | |
+| [AI Sweden LLM AI Model License 2023](https://scancode-licensedb.aboutcode.org/ai-sweden-llm-ai-model-2023.html) | ai-sweden-llm-ai-model-2023 | 33.0.0 | | | | |
+| [Aikido Dual AGPL-Commercial License](https://scancode-licensedb.aboutcode.org/aikido-dual-agpl-commercial.html) | aikido-dual-agpl-commercial | 33.0.0 | | | | |
+| [AIxFun eStudio Model v1.6](https://scancode-licensedb.aboutcode.org/aixfunestudio-model-1.6.html) | aixfunestudio-model-1.6 | 33.0.0 | | | | |
 | [Aladdin MD5 License](https://scancode-licensedb.aboutcode.org/aladdin-md5.html) | aladdin-md5 | 1.0.0 | | Yes | | Yes |
 | [Alasir Licence](https://scancode-licensedb.aboutcode.org/alasir.html) | alasir | 3.2.0rc1 | | | | |
 | [Aldor Public License 2.0](https://scancode-licensedb.aboutcode.org/aldor-public-2.0.html) | aldor-public-2.0 | 32.0.7 | | | | |
 | [Alexisisaac Freeware License](https://scancode-licensedb.aboutcode.org/alexisisaac-freeware.html) | alexisisaac-freeware | 2.1.0 | | | | |
 | [Alfresco FLOSS Exception v0.5](https://scancode-licensedb.aboutcode.org/alfresco-exception-0.5.html) | alfresco-exception-0.5 | 3.1.0 | Yes | | | |
+| [ALGLIB Documentation License](https://scancode-licensedb.aboutcode.org/alglib-documentation.html) | alglib-documentation | 33.0.0 | | | | Yes |
 | [Allegro 4 License](https://scancode-licensedb.aboutcode.org/allegro-4.html) | allegro-4 | 1.0.0 | | | | Yes |
 | [Allen Institute Software License 2018](https://scancode-licensedb.aboutcode.org/allen-institute-software-2018.html) | allen-institute-software-2018 | 31.0.0b1 | | | | |
 | [Open Media Patent 1.0](https://scancode-licensedb.aboutcode.org/alliance-open-media-patent-1.0.html) | alliance-open-media-patent-1.0 | 32.0.6 | | | | |
+| [AlphaGenome Model TOU 2025](https://scancode-licensedb.aboutcode.org/alphagenome-model-tou-2025.html) | alphagenome-model-tou-2025 | 33.0.0 | | | | |
 | [alterMIME License](https://scancode-licensedb.aboutcode.org/altermime.html) | altermime | 30.0.0 | | | | |
 | [Altova EULA](https://scancode-licensedb.aboutcode.org/altova-eula.html) | altova-eula | 1.0.0 | | | | |
 | [Amazon Redshift JDBC Driver License Agreement](https://scancode-licensedb.aboutcode.org/amazon-redshift-jdbc.html) | amazon-redshift-jdbc | 2.1.0 | | | | |
@@ -109,6 +115,8 @@
 | [Android SDK Preview License](https://scancode-licensedb.aboutcode.org/android-sdk-preview-2015.html) | android-sdk-preview-2015 | 1.4.0 | | | | |
 | [Anepokis License 1.0](https://scancode-licensedb.aboutcode.org/anepokis-1.0.html) | anepokis-1.0 | 30.0.0 | | | | |
 | [ANGI 1.0](https://scancode-licensedb.aboutcode.org/angi-1.0.html) | angi-1.0 | 32.4.1 | | | | |
+| [AnswerCarefully Dataset ToU 2025](https://scancode-licensedb.aboutcode.org/answercarefully-tou-2025.html) | answercarefully-tou-2025 | 33.0.0 | | | | |
+| [Anthropic Commercial Terms of Service 2025](https://scancode-licensedb.aboutcode.org/anthropic-commercial-tos-2025.html) | anthropic-commercial-tos-2025 | 33.0.0 | | | | |
 | [ACSL v. 1.4](https://scancode-licensedb.aboutcode.org/anti-capitalist-1.4.html) | anti-capitalist-1.4 | 30.0.0 | | | | |
 | [ANTLR-PD with fallback](https://scancode-licensedb.aboutcode.org/antlr-pd-fallback.html) | antlr-pd-fallback | 21.2.25 | | | | Yes |
 | [ANTLR-PD](https://scancode-licensedb.aboutcode.org/antlr-pd.html) | antlr-pd | 1.0.0 | | | | Yes |
@@ -148,6 +156,7 @@
 | [Aptana exception to GPL 3.0](https://scancode-licensedb.aboutcode.org/aptana-exception-3.0.html) | aptana-exception-3.0 | 2.9.2 | Yes | | | |
 | [Arachni PSL v1.0](https://scancode-licensedb.aboutcode.org/arachni-psl-1.0.html) | arachni-psl-1.0 | 31.0.0b1 | | | | |
 | [Aravindan Premkumar Licenase](https://scancode-licensedb.aboutcode.org/aravindan-premkumar.html) | aravindan-premkumar | 1.0.0 | | | | |
+| [Arc Research Institute State Model NC 2025](https://scancode-licensedb.aboutcode.org/arcinstitute-state-nc-2025.html) | arcinstitute-state-nc-2025 | 33.0.0 | | | | |
 | [ArgoUML License](https://scancode-licensedb.aboutcode.org/argouml.html) | argouml | 2.1.0 | | | | |
 | [ARM Cortex-Mx Proprietary](https://scancode-licensedb.aboutcode.org/arm-cortex-mx.html) | arm-cortex-mx | 2.1.0 | | | | |
 | [ARM LLVM Grant](https://scancode-licensedb.aboutcode.org/arm-llvm-sga.html) | arm-llvm-sga | 2.0.0.rc3 | | | | |
@@ -172,6 +181,7 @@
 | [Asterisk linking protocols exception](https://scancode-licensedb.aboutcode.org/asterisk-linking-protocols-exception.html) | asterisk-linking-protocols-exception | 32.2.0 | Yes | | | Yes |
 | [ASWF Digital Assets License v1.0](https://scancode-licensedb.aboutcode.org/aswf-digital-assets-1.0.html) | aswf-digital-assets-1.0 | 32.0.0rc1 | | | | Yes |
 | [ASWF Digital Assets License v1.1](https://scancode-licensedb.aboutcode.org/aswf-digital-assets-1.1.html) | aswf-digital-assets-1.1 | 32.0.0rc1 | | | | Yes |
+| [atc Game License](https://scancode-licensedb.aboutcode.org/atc-game.html) | atc-game | 33.0.0 | | | | Yes |
 | [ATI Software EULA](https://scancode-licensedb.aboutcode.org/ati-eula.html) | ati-eula | 1.0.0 | | | | |
 | [Atkinson Hyperlegible Font License](https://scancode-licensedb.aboutcode.org/atkinson-hyperlegible-font.html) | atkinson-hyperlegible-font | 30.0.0 | | | | |
 | [ATL-1.0](https://scancode-licensedb.aboutcode.org/atl-1.0.html) | atl-1.0 | 32.5.0 | | | | |
@@ -196,6 +206,8 @@
 | [Avisynth Linking Exception](https://scancode-licensedb.aboutcode.org/avisynth-linking-exception.html) | avisynth-linking-exception | 2.9.8 | Yes | | | |
 | [AVSystem 5-Clause License](https://scancode-licensedb.aboutcode.org/avsystem-5-clause.html) | avsystem-5-clause | 32.0.2 | | | | |
 | [AWS IP License 2021](https://scancode-licensedb.aboutcode.org/aws-ip-2021.html) | aws-ip-2021 | 32.4.0 | | | | |
+| [AxonIQ Open Source License 1.0](https://scancode-licensedb.aboutcode.org/axoniq-osla-1.0.html) | axoniq-osla-1.0 | 33.0.0 | | | | |
+| [Yunus Aydin License 2025](https://scancode-licensedb.aboutcode.org/aydinnyunus-2025.html) | aydinnyunus-2025 | 33.0.0 | | | | |
 | [Bacula exception to AGPL 3.0](https://scancode-licensedb.aboutcode.org/bacula-exception.html) | bacula-exception | 2.9.2 | Yes | | | |
 | [Baekmuk Fonts License](https://scancode-licensedb.aboutcode.org/baekmuk-fonts.html) | baekmuk-fonts | 1.0.0 | | | | Yes |
 | [Bahyph License](https://scancode-licensedb.aboutcode.org/bahyph.html) | bahyph | 1.0.0 | | | | Yes |
@@ -241,19 +253,21 @@
 | [Blue Oak Model License 1.0.0](https://scancode-licensedb.aboutcode.org/blueoak-1.0.0.html) | blueoak-1.0.0 | 3.1.0 | | | | Yes |
 | [BOHL-0.2](https://scancode-licensedb.aboutcode.org/bohl-0.2.html) | bohl-0.2 | 30.0.0 | | | | |
 | [BOLA - Buena Onda License Agreement (v1.0)](https://scancode-licensedb.aboutcode.org/bola10.html) | bola10 | 32.4.0 | | | | |
-| [BOLA - Buena Onda License Agreement (v1.1)](https://scancode-licensedb.aboutcode.org/bola11.html) | bola11 | 32.4.0 | | | | |
+| [BOLA - Buena Onda License Agreement (v1.1)](https://scancode-licensedb.aboutcode.org/bola11.html) | bola11 | 32.4.0 | | | | Yes |
 | [Boost 1.0](https://scancode-licensedb.aboutcode.org/boost-1.0.html) | boost-1.0 | 1.0.0 | | | | Yes |
 | [Boost Original](https://scancode-licensedb.aboutcode.org/boost-original.html) | boost-original | 2.0.0.rc2 | | | | |
 | [Bootloader Distribution Exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/bootloader-exception.html) | bootloader-exception | 2.9.2 | Yes | | | Yes |
 | [Borceux License](https://scancode-licensedb.aboutcode.org/borceux.html) | borceux | 1.0.0 | | | | Yes |
+| [Bosch Sensortec License 2023](https://scancode-licensedb.aboutcode.org/bosch-sensortec-2023.html) | bosch-sensortec-2023 | 33.0.0 | | | | |
 | [Boutell libgd declarations 2021](https://scancode-licensedb.aboutcode.org/boutell-libgd-2021.html) | boutell-libgd-2021 | 32.0.0rc1 | | | | |
 | [BPEL4WS Specification license](https://scancode-licensedb.aboutcode.org/bpel4ws-spec.html) | bpel4ws-spec | 2.0.0.rc1 | | | | |
 | [bpmn.io License](https://scancode-licensedb.aboutcode.org/bpmn-io.html) | bpmn-io | 2.0.0.rc2 | | | | |
 | [Brad Martinez VB-32 License](https://scancode-licensedb.aboutcode.org/brad-martinez-vb-32.html) | brad-martinez-vb-32 | 1.0.0 | | | | |
+| [Brakeman Public Use License](https://scancode-licensedb.aboutcode.org/brakeman-public-use.html) | brakeman-public-use | 33.0.0 | | | | |
 | [Brankas Open License 1.0](https://scancode-licensedb.aboutcode.org/brankas-open-license-1.0.html) | brankas-open-license-1.0 | 32.0.0rc1 | | | | |
 | [Brent Corkum License](https://scancode-licensedb.aboutcode.org/brent-corkum.html) | brent-corkum | 1.0.0 | | | | |
 | [Brian Clapper License](https://scancode-licensedb.aboutcode.org/brian-clapper.html) | brian-clapper | 1.0.0 | | | | |
-| [Brian Gladman 3-Clause License](https://scancode-licensedb.aboutcode.org/brian-gladman-3-clause.html) | brian-gladman-3-clause | 1.0.0 | | | | |
+| [Brian Gladman 3-Clause License](https://scancode-licensedb.aboutcode.org/brian-gladman-3-clause.html) | brian-gladman-3-clause | 1.0.0 | | | | Yes |
 | [Brian Gladman Dual BSD-GPL](https://scancode-licensedb.aboutcode.org/brian-gladman-dual.html) | brian-gladman-dual | 1.0.0 | | | | Yes |
 | [Brian Gladman License](https://scancode-licensedb.aboutcode.org/brian-gladman.html) | brian-gladman | 1.0.0 | | | | Yes |
 | [Broadcom CFE License](https://scancode-licensedb.aboutcode.org/broadcom-cfe.html) | broadcom-cfe | 1.0.0 | | | | |
@@ -292,12 +306,15 @@
 | [BSD 3-Clause No Nuclear Warranty](https://scancode-licensedb.aboutcode.org/bsd-3-clause-no-nuclear-warranty.html) | bsd-3-clause-no-nuclear-warranty | 2.1.0 | | | | Yes |
 | [BSD 3-Clause no trademark](https://scancode-licensedb.aboutcode.org/bsd-3-clause-no-trademark.html) | bsd-3-clause-no-trademark | 21.2.9 | | | | |
 | [BSD 3-Clause Open MPI variant](https://scancode-licensedb.aboutcode.org/bsd-3-clause-open-mpi.html) | bsd-3-clause-open-mpi | 3.1.0 | | | | Yes |
+| [BSD 3-Clause - OpenWebUI variant](https://scancode-licensedb.aboutcode.org/bsd-3-clause-openwebui.html) | bsd-3-clause-openwebui | 33.0.0 | | | | Yes |
 | [BSD 3-Clause Sun](https://scancode-licensedb.aboutcode.org/bsd-3-clause-sun.html) | bsd-3-clause-sun | 3.1.0 | | | | Yes |
+| [BSD 3-Clause Tso variant](https://scancode-licensedb.aboutcode.org/bsd-3-clause-tso.html) | bsd-3-clause-tso | 33.0.0 | | | | Yes |
 | [BSD-4-Clause-Shortened](https://scancode-licensedb.aboutcode.org/bsd-4-clause-shortened.html) | bsd-4-clause-shortened | 21.3.30 | | | | Yes |
 | [BSD Acknowledgment (Carrot2) License](https://scancode-licensedb.aboutcode.org/bsd-ack-carrot2.html) | bsd-ack-carrot2 | 1.0.0 | | | | |
 | [BSD Acknowledgment License](https://scancode-licensedb.aboutcode.org/bsd-ack.html) | bsd-ack | 1.0.0 | | | | Yes |
 | [BSD Advertising Acknowledgement License](https://scancode-licensedb.aboutcode.org/bsd-advertising-acknowledgement.html) | bsd-advertising-acknowledgement | 32.0.0rc3 | | | | Yes |
 | [BSD Artwork](https://scancode-licensedb.aboutcode.org/bsd-artwork.html) | bsd-artwork | 3.1.0 | | | | |
+| [BSD ask to endorse](https://scancode-licensedb.aboutcode.org/bsd-ask-to-endorse.html) | bsd-ask-to-endorse | 33.0.0 | | | | Yes |
 | [BSD Atmel License](https://scancode-licensedb.aboutcode.org/bsd-atmel.html) | bsd-atmel | 3.2.0rc1 | | | | |
 | [BSD-Axis without modification](https://scancode-licensedb.aboutcode.org/bsd-axis-nomod.html) | bsd-axis-nomod | 2.9.3 | | | | |
 | [BSD-Axis](https://scancode-licensedb.aboutcode.org/bsd-axis.html) | bsd-axis | 2.0.0.rc3 | | Yes | | Yes |
@@ -309,13 +326,14 @@
 | [BSD-Inferno-Nettverk](https://scancode-licensedb.aboutcode.org/bsd-inferno-nettverk.html) | bsd-inferno-nettverk | 32.1.0 | | | | Yes |
 | [BSD-InnoSys](https://scancode-licensedb.aboutcode.org/bsd-innosys.html) | bsd-innosys | 2.0.0.rc3 | | | | |
 | [BSD Intel License](https://scancode-licensedb.aboutcode.org/bsd-intel.html) | bsd-intel | 2.0.0.rc3 | | Yes | | Yes |
+| [BSD Mark Modifications License](https://scancode-licensedb.aboutcode.org/bsd-mark-modifications.html) | bsd-mark-modifications | 33.0.0 | | | | Yes |
 | [BSD-Mylex](https://scancode-licensedb.aboutcode.org/bsd-mylex.html) | bsd-mylex | 3.0.0 | | | | |
 | [BSD-Derivative](https://scancode-licensedb.aboutcode.org/bsd-new-derivative.html) | bsd-new-derivative | 2.0.0.rc2 | | | | |
 | [BSD-3-Clause with Far Manager exception](https://scancode-licensedb.aboutcode.org/bsd-new-far-manager.html) | bsd-new-far-manager | 2.1.0 | Yes | Yes | | Yes |
 | [BSD-3-Clause without notice modification](https://scancode-licensedb.aboutcode.org/bsd-new-nomod.html) | bsd-new-nomod | 2.9.3 | | | | |
 | [BSD-3-Clause tcpdump variant](https://scancode-licensedb.aboutcode.org/bsd-new-tcpdump.html) | bsd-new-tcpdump | 3.1.0 | | | | |
 | [BSD-3-Clause](https://scancode-licensedb.aboutcode.org/bsd-new.html) | bsd-new | 1.0.0 | | | | Yes |
-| [BSD-2-Clause no disclaimer Unmod](https://scancode-licensedb.aboutcode.org/bsd-no-disclaimer-unmodified.html) | bsd-no-disclaimer-unmodified | 3.1.0 | | | | |
+| [BSD-2-Clause no disclaimer Unmod](https://scancode-licensedb.aboutcode.org/bsd-no-disclaimer-unmodified.html) | bsd-no-disclaimer-unmodified | 3.1.0 | | | | Yes |
 | [BSD-2-Clause no disclaimer](https://scancode-licensedb.aboutcode.org/bsd-no-disclaimer.html) | bsd-no-disclaimer | 3.1.0 | | | | |
 | [Madwifi License](https://scancode-licensedb.aboutcode.org/bsd-no-mod.html) | bsd-no-mod | 1.0.0 | | | | |
 | [BSD-Original-Muscle](https://scancode-licensedb.aboutcode.org/bsd-original-muscle.html) | bsd-original-muscle | 3.0.0 | | | | |
@@ -331,12 +349,13 @@
 | [BSD-Simplified Intel](https://scancode-licensedb.aboutcode.org/bsd-simplified-intel.html) | bsd-simplified-intel | 2.9.1 | | | | |
 | [BSD-Simplified source](https://scancode-licensedb.aboutcode.org/bsd-simplified-source.html) | bsd-simplified-source | 2.0.0.rc3 | | | | |
 | [BSD-2-Clause](https://scancode-licensedb.aboutcode.org/bsd-simplified.html) | bsd-simplified | 1.0.0 | | | | Yes |
+| [BSD Source Code Attribution GPL alternative](https://scancode-licensedb.aboutcode.org/bsd-source-alt-gpl.html) | bsd-source-alt-gpl | 33.0.0 | | | | Yes |
 | [BSD Source Code Attribution](https://scancode-licensedb.aboutcode.org/bsd-source-code.html) | bsd-source-code | 2.1.0 | | | | Yes |
 | [Systemics W3Works License](https://scancode-licensedb.aboutcode.org/bsd-systemics-w3works.html) | bsd-systemics-w3works | 32.1.0 | | | | Yes |
 | [Systemics BSD variant license](https://scancode-licensedb.aboutcode.org/bsd-systemics.html) | bsd-systemics | 32.1.0 | | | | Yes |
 | [BSD 3-Clause with GPL reference](https://scancode-licensedb.aboutcode.org/bsd-top-gpl-addition.html) | bsd-top-gpl-addition | 3.1.0 | | | | |
 | [BSD-Top](https://scancode-licensedb.aboutcode.org/bsd-top.html) | bsd-top | 2.0.0.rc3 | | | | Yes |
-| [BSD Unchanged](https://scancode-licensedb.aboutcode.org/bsd-unchanged.html) | bsd-unchanged | 1.4.0 | | | | |
+| [BSD Unchanged](https://scancode-licensedb.aboutcode.org/bsd-unchanged.html) | bsd-unchanged | 1.4.0 | | | | Yes |
 | [BSD Unmodified](https://scancode-licensedb.aboutcode.org/bsd-unmodified.html) | bsd-unmodified | 2.9.3 | | | | |
 | [BSD-3-Clause X11 disclaimer](https://scancode-licensedb.aboutcode.org/bsd-x11.html) | bsd-x11 | 3.1.0 | | | | |
 | [BSD Zero Clause License](https://scancode-licensedb.aboutcode.org/bsd-zero.html) | bsd-zero | 2.1.0 | | | | Yes |
@@ -344,8 +363,12 @@
 | [Business Source License 1.1](https://scancode-licensedb.aboutcode.org/bsl-1.1.html) | bsl-1.1 | 2.9.3 | | | | Yes |
 | [BSLA no advertizing](https://scancode-licensedb.aboutcode.org/bsla-no-advert.html) | bsla-no-advert | 21.6.7 | | | | |
 | [BSLA](https://scancode-licensedb.aboutcode.org/bsla.html) | bsla | 1.0.0 | | | | Yes |
+| [Buddy License](https://scancode-licensedb.aboutcode.org/buddy.html) | buddy | 33.0.0 | | | | Yes |
+| [Budibase SQS License 2023](https://scancode-licensedb.aboutcode.org/budibase-sqs-2023.html) | budibase-sqs-2023 | 33.0.0 | | | | |
+| [Bugroff License](https://scancode-licensedb.aboutcode.org/bugroff.html) | bugroff | 33.0.0 | | | | Yes |
 | [BugSense SDK License](https://scancode-licensedb.aboutcode.org/bugsense-sdk.html) | bugsense-sdk | 1.0.0 | | | | |
 | [BYTEmark License](https://scancode-licensedb.aboutcode.org/bytemark.html) | bytemark | 1.0.0 | | | | |
+| [bzip2 License 1.0.4](https://scancode-licensedb.aboutcode.org/bzip2-libbzip-1.0.4.html) | bzip2-libbzip-1.0.4 | 33.0.0 | | | | |
 | [bzip2 License](https://scancode-licensedb.aboutcode.org/bzip2-libbzip-1.0.5.html) | bzip2-libbzip-1.0.5 | 1.0.0 | | Yes | | Yes |
 | [bzip2 License 2010](https://scancode-licensedb.aboutcode.org/bzip2-libbzip-2010.html) | bzip2-libbzip-2010 | 1.0.0 | | | | Yes |
 | [C-FSL 1.1](https://scancode-licensedb.aboutcode.org/c-fsl-1.1.html) | c-fsl-1.1 | 2.9.3 | | | | |
@@ -367,7 +390,7 @@
 | [Canonical-HA-CLA-ANY-E_v1.2](https://scancode-licensedb.aboutcode.org/canonical-ha-cla-any-e-v1.2.html) | canonical-ha-cla-any-e-v1.2 | 32.1.0 | | | | |
 | [Canonical-HA-CLA-ANY-I_v1.2](https://scancode-licensedb.aboutcode.org/canonical-ha-cla-any-i-v1.2.html) | canonical-ha-cla-any-i-v1.2 | 32.1.0 | | | | |
 | [Canonical IP Rights Policy 2015](https://scancode-licensedb.aboutcode.org/canonical-iprights-2015.html) | canonical-iprights-2015 | 32.5.0 | | | | |
-| [CAPEC ToU](https://scancode-licensedb.aboutcode.org/capec-tou.html) | capec-tou | 32.1.0 | | | | |
+| [CAPEC ToU](https://scancode-licensedb.aboutcode.org/capec-tou.html) | capec-tou | 32.1.0 | | | | Yes |
 | [Caramel License 1.0](https://scancode-licensedb.aboutcode.org/caramel-license-1.0.html) | caramel-license-1.0 | 32.3.3 | | | | |
 | [Careware](https://scancode-licensedb.aboutcode.org/careware.html) | careware | 1.4.0 | | | | |
 | [Carnegie Mellon Contributors](https://scancode-licensedb.aboutcode.org/carnegie-mellon-contributors.html) | carnegie-mellon-contributors | 1.0.0 | | | | Yes |
@@ -393,6 +416,7 @@
 | [CC-BY-NC-2.0](https://scancode-licensedb.aboutcode.org/cc-by-nc-2.0.html) | cc-by-nc-2.0 | 1.0.0 | | | | Yes |
 | [CC-BY-NC-2.5](https://scancode-licensedb.aboutcode.org/cc-by-nc-2.5.html) | cc-by-nc-2.5 | 1.0.0 | | | | Yes |
 | [CC-BY-NC-3.0-DE](https://scancode-licensedb.aboutcode.org/cc-by-nc-3.0-de.html) | cc-by-nc-3.0-de | 31.0.0b1 | | | | Yes |
+| [cc-by-nc-3.0 IGO](https://scancode-licensedb.aboutcode.org/cc-by-nc-3.0-igo.html) | cc-by-nc-3.0-igo | 33.0.0 | | | | Yes |
 | [CC-BY-NC-3.0](https://scancode-licensedb.aboutcode.org/cc-by-nc-3.0.html) | cc-by-nc-3.0 | 1.0.0 | | | | Yes |
 | [CC-BY-NC-4.0](https://scancode-licensedb.aboutcode.org/cc-by-nc-4.0.html) | cc-by-nc-4.0 | 1.0.0 | | | | Yes |
 | [CC-BY-NC-ND-1.0](https://scancode-licensedb.aboutcode.org/cc-by-nc-nd-1.0.html) | cc-by-nc-nd-1.0 | 1.0.0 | | | | Yes |
@@ -444,6 +468,7 @@
 | [Sampling Plus 1.0](https://scancode-licensedb.aboutcode.org/cc-sampling-plus-1.0.html) | cc-sampling-plus-1.0 | 3.2.0rc1 | | | | |
 | [CC0-1.0](https://scancode-licensedb.aboutcode.org/cc0-1.0.html) | cc0-1.0 | 1.0.0 | | | | Yes |
 | [CogComp Research and Academic Use License](https://scancode-licensedb.aboutcode.org/ccg-research-academic.html) | ccg-research-academic | 32.3.3 | | | | |
+| [Calq Commercial License 2026](https://scancode-licensedb.aboutcode.org/ccl-2026.html) | ccl-2026 | 33.0.0 | | | | |
 | [CCLRC License](https://scancode-licensedb.aboutcode.org/cclrc.html) | cclrc | 31.0.0b1 | | | | |
 | [Common Cure Rights Commitment v1.0](https://scancode-licensedb.aboutcode.org/ccrc-1.0.html) | ccrc-1.0 | 2.9.3 | | Yes | | Yes |
 | [CDDL 1.0](https://scancode-licensedb.aboutcode.org/cddl-1.0.html) | cddl-1.0 | 1.0.0 | | | | Yes |
@@ -484,6 +509,7 @@
 | [Chris Maunder License](https://scancode-licensedb.aboutcode.org/chris-maunder.html) | chris-maunder | 1.0.0 | | | | |
 | [Chris Stoy Attribution License](https://scancode-licensedb.aboutcode.org/chris-stoy.html) | chris-stoy | 1.0.0 | | | | |
 | [Christopher Velazquez License](https://scancode-licensedb.aboutcode.org/christopher-velazquez.html) | christopher-velazquez | 1.0.0 | | | | |
+| [CircleStone Labs Non-Commercial License v1.0](https://scancode-licensedb.aboutcode.org/circlestone-labs-nc-1.0.html) | circlestone-labs-nc-1.0 | 33.0.0 | | | | |
 | [AVC/H.264 Patent Portfolio License](https://scancode-licensedb.aboutcode.org/cisco-avch264-patent.html) | cisco-avch264-patent | 32.0.6 | | | | |
 | [CiviCRM Exception to AGPL-3.0](https://scancode-licensedb.aboutcode.org/civicrm-exception-to-agpl-3.0.html) | civicrm-exception-to-agpl-3.0 | 32.0.7 | Yes | | | |
 | [Classic VB License](https://scancode-licensedb.aboutcode.org/classic-vb.html) | classic-vb | 1.0.0 | | | | |
@@ -523,6 +549,7 @@
 | [CodeSourcery 2004](https://scancode-licensedb.aboutcode.org/codesourcery-2004.html) | codesourcery-2004 | 31.0.0rc2 | | | | Yes |
 | [Codexia License](https://scancode-licensedb.aboutcode.org/codexia.html) | codexia | 1.0.0 | | | | |
 | [CognitiveWeb Open Source License 1.1](https://scancode-licensedb.aboutcode.org/cognitive-web-osl-1.1.html) | cognitive-web-osl-1.1 | 1.4.0 | | | | |
+| [The CogVideoX License 2024](https://scancode-licensedb.aboutcode.org/cogvideox-2024.html) | cogvideox-2024 | 33.0.0 | | | | |
 | [COIL-1.0](https://scancode-licensedb.aboutcode.org/coil-1.0.html) | coil-1.0 | 31.0.0b1 | | | | Yes |
 | [Colt License Agreement](https://scancode-licensedb.aboutcode.org/colt.html) | colt | 1.0.0 | | | | |
 | [com.oreilly.servlet License](https://scancode-licensedb.aboutcode.org/com-oreilly-servlet.html) | com-oreilly-servlet | 1.0.0 | | | | |
@@ -530,6 +557,7 @@
 | [Commercial Option](https://scancode-licensedb.aboutcode.org/commercial-option.html) | commercial-option | 1.0.0 | | Yes | Yes | Yes |
 | [CommonJ Timer License](https://scancode-licensedb.aboutcode.org/commonj-timer.html) | commonj-timer | 1.0.0 | | | | |
 | [Commons Clause](https://scancode-licensedb.aboutcode.org/commons-clause.html) | commons-clause | 2.9.3 | Yes | | | |
+| [Comodo Available Source License Agreement](https://scancode-licensedb.aboutcode.org/comodo-available-source-sal.html) | comodo-available-source-sal | 33.0.0 | | | | |
 | [Compass License](https://scancode-licensedb.aboutcode.org/compass.html) | compass | 1.0.0 | | | | |
 | [ComponentAce JCraft License](https://scancode-licensedb.aboutcode.org/componentace-jcraft.html) | componentace-jcraft | 1.0.0 | | | | |
 | [compuphase Linking Exception to Apache 2.0](https://scancode-licensedb.aboutcode.org/compuphase-linking-exception.html) | compuphase-linking-exception | 2.9.2 | Yes | | | |
@@ -573,6 +601,7 @@
 | [CUA-OPL-1.0](https://scancode-licensedb.aboutcode.org/cua-opl-1.0.html) | cua-opl-1.0 | 1.0.0 | | | | Yes |
 | [Cube License](https://scancode-licensedb.aboutcode.org/cube.html) | cube | 1.0.0 | | | | Yes |
 | [Cubiware Software License 1.0](https://scancode-licensedb.aboutcode.org/cubiware-software-1.0.html) | cubiware-software-1.0 | 3.0.0 | | | | |
+| [CUFFS Dataset License 2024](https://scancode-licensedb.aboutcode.org/cuffs-dataset-2024.html) | cuffs-dataset-2024 | 33.0.0 | | | | |
 | [CUPS Apple OS Exception to GPL and LGPL](https://scancode-licensedb.aboutcode.org/cups-apple-os-exception.html) | cups-apple-os-exception | 30.0.0 | Yes | | | |
 | [CUPS License](https://scancode-licensedb.aboutcode.org/cups.html) | cups | 1.0.0 | | | | |
 | [cURL License](https://scancode-licensedb.aboutcode.org/curl.html) | curl | 1.0.0 | | | | Yes |
@@ -593,6 +622,7 @@
 | [Dante Treglia License](https://scancode-licensedb.aboutcode.org/dante-treglia.html) | dante-treglia | 1.0.0 | | | | Yes |
 | [Databricks DB License](https://scancode-licensedb.aboutcode.org/databricks-db.html) | databricks-db | 32.4.0 | | | | |
 | [DataBricks eXtensions aka dbx 2021](https://scancode-licensedb.aboutcode.org/databricks-dbx-2021.html) | databricks-dbx-2021 | 32.4.0 | | | | |
+| [Data Juggler License 2019](https://scancode-licensedb.aboutcode.org/datajuggler-2019.html) | datajuggler-2019 | 33.0.0 | | | | |
 | [DataMekanix License](https://scancode-licensedb.aboutcode.org/datamekanix-license.html) | datamekanix-license | 31.0.0b1 | | | | |
 | [Day Specification License](https://scancode-licensedb.aboutcode.org/day-spec.html) | day-spec | 1.0.0 | | | | |
 | [DBAD License 1.1](https://scancode-licensedb.aboutcode.org/dbad-1.1.html) | dbad-1.1 | 3.1.0 | | | | |
@@ -617,10 +647,12 @@
 | [dhtmlab Public License](https://scancode-licensedb.aboutcode.org/dhtmlab-public.html) | dhtmlab-public | 1.0.0 | | | | |
 | [Diffgram DLv2](https://scancode-licensedb.aboutcode.org/diffgram-dlv2.html) | diffgram-dlv2 | 32.5.0 | | | | |
 | [diffmark License](https://scancode-licensedb.aboutcode.org/diffmark.html) | diffmark | 1.0.0 | | | | Yes |
+| [Dify Exception to Apache 2.0](https://scancode-licensedb.aboutcode.org/dify-exception-apache-2.0.html) | dify-exception-apache-2.0 | 33.0.0 | Yes | | | |
 | [Digia Qt Commercial](https://scancode-licensedb.aboutcode.org/digia-qt-commercial.html) | digia-qt-commercial | 1.4.0 | | | | |
 | [Digia Qt Exception to LGPL 2.1](https://scancode-licensedb.aboutcode.org/digia-qt-exception-lgpl-2.1.html) | digia-qt-exception-lgpl-2.1 | 2.9.2 | Yes | Yes | | Yes |
 | [Digia Qt Preview Agreement 2.4](https://scancode-licensedb.aboutcode.org/digia-qt-preview.html) | digia-qt-preview | 1.4.0 | | | | |
 | [DigiRule FOSS Exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/digirule-foss-exception.html) | digirule-foss-exception | 2.9.2 | Yes | | | Yes |
+| [Directus BSL 1.1](https://scancode-licensedb.aboutcode.org/directus-bsl-1.1.html) | directus-bsl-1.1 | 33.0.0 | | | | |
 | [DivX Open License 1.0](https://scancode-licensedb.aboutcode.org/divx-open-1.0.html) | divx-open-1.0 | 1.0.0 | | | | |
 | [DivX Open License 2.1](https://scancode-licensedb.aboutcode.org/divx-open-2.1.html) | divx-open-2.1 | 1.0.0 | | | | |
 | [Djangosnippets TOS](https://scancode-licensedb.aboutcode.org/djangosnippets-tos.html) | djangosnippets-tos | 32.3.1 | | | | |
@@ -638,9 +670,11 @@
 | [DocBook Schema License](https://scancode-licensedb.aboutcode.org/docbook-schema.html) | docbook-schema | 32.3.0 | | | | Yes |
 | [DocBook Stylesheet License](https://scancode-licensedb.aboutcode.org/docbook-stylesheet.html) | docbook-stylesheet | 32.3.2 | | | | Yes |
 | [Docbook License](https://scancode-licensedb.aboutcode.org/docbook.html) | docbook | 2.0.0.rc1 | | | | Yes |
+| [Dokploy DSAL 1.0](https://scancode-licensedb.aboutcode.org/dokploy-dsal-1.0.html) | dokploy-dsal-1.0 | 33.0.0 | | | | |
 | [Dom4j License](https://scancode-licensedb.aboutcode.org/dom4j.html) | dom4j | 1.0.0 | | | | Yes |
 | [DOS32A Extender License](https://scancode-licensedb.aboutcode.org/dos32a-extender.html) | dos32a-extender | 31.0.2 | | | | |
 | [DOSA-1.0](https://scancode-licensedb.aboutcode.org/dosa-1.0.html) | dosa-1.0 | 32.4.1 | | | | |
+| [dotCMS Aditional Use Grant 2025](https://scancode-licensedb.aboutcode.org/dotcms-aug-2025.html) | dotcms-aug-2025 | 33.0.0 | | | | |
 | [Dotseqn License](https://scancode-licensedb.aboutcode.org/dotseqn.html) | dotseqn | 1.0.0 | | | | Yes |
 | [Doug Lea License](https://scancode-licensedb.aboutcode.org/doug-lea.html) | doug-lea | 1.0.0 | | Yes | | Yes |
 | [Douglas Young License](https://scancode-licensedb.aboutcode.org/douglas-young.html) | douglas-young | 1.0.0 | | | | |
@@ -709,10 +743,13 @@
 | [Embedthis Extension License](https://scancode-licensedb.aboutcode.org/embedthis-extension.html) | embedthis-extension | 32.0.2 | | | | |
 | [EmbedThis TOU 2022](https://scancode-licensedb.aboutcode.org/embedthis-tou-2022.html) | embedthis-tou-2022 | 32.0.2 | | | | |
 | [Enhanced MIT License](https://scancode-licensedb.aboutcode.org/emit.html) | emit | 3.1.0 | | | | |
+| [EMQ Use Grant for BSL 1.1](https://scancode-licensedb.aboutcode.org/emq-use-grant-for-bsl-1.1.html) | emq-use-grant-for-bsl-1.1 | 33.0.0 | Yes | | | |
 | [EMX Library License](https://scancode-licensedb.aboutcode.org/emx-library.html) | emx-library | 1.0.0 | | | | |
 | [EnergyPlus BSD-Style License](https://scancode-licensedb.aboutcode.org/energyplus-bsd.html) | energyplus-bsd | 2.1.0 | | | | |
 | [EnergyPlus License](https://scancode-licensedb.aboutcode.org/energyplus.html) | energyplus | 32.1.0 | | | | |
+| [Engram Quest Plugin License v1.0](https://scancode-licensedb.aboutcode.org/engram-quest-plugin-1.0.html) | engram-quest-plugin-1.0 | 33.0.0 | | | | |
 | [Enhydra 1.1](https://scancode-licensedb.aboutcode.org/enhydra-1.1.html) | enhydra-1.1 | 1.0.0 | | | | |
+| [ENISA Legal Notice 2025](https://scancode-licensedb.aboutcode.org/enisa-legal-notice-2025.html) | enisa-legal-notice-2025 | 33.0.0 | | | | |
 | [EFL MIT-Style License](https://scancode-licensedb.aboutcode.org/enlightenment.html) | enlightenment | 1.0.0 | | | | Yes |
 | [enna License](https://scancode-licensedb.aboutcode.org/enna.html) | enna | 2.9.2 | | | | Yes |
 | [Entessa 1.0](https://scancode-licensedb.aboutcode.org/entessa-1.0.html) | entessa-1.0 | 1.0.0 | | | | Yes |
@@ -728,6 +765,9 @@
 | [Erlang/OTP Linking Exception](https://scancode-licensedb.aboutcode.org/erlang-otp-linking-exception.html) | erlang-otp-linking-exception | 32.3.0 | Yes | | | Yes |
 | [Erlang Public License 1.1](https://scancode-licensedb.aboutcode.org/erlangpl-1.1.html) | erlangpl-1.1 | 1.0.0 | | | | Yes |
 | [Errbot exception](https://scancode-licensedb.aboutcode.org/errbot-exception.html) | errbot-exception | 2.9.0b1 | Yes | | | |
+| [ESA-PL – v2.4 – Permissive (Type 3)](https://scancode-licensedb.aboutcode.org/esa-pl-permissive-2.4.html) | esa-pl-permissive-2.4 | 33.0.0 | | | | Yes |
+| [ESA-PL - V2.4 - Strong Copyleft (Type 1)](https://scancode-licensedb.aboutcode.org/esa-pl-strong-copyleft-2.4.html) | esa-pl-strong-copyleft-2.4 | 33.0.0 | | | | Yes |
+| [ESA-PL – v2.4 – Weak Copyleft (Type 2)](https://scancode-licensedb.aboutcode.org/esa-pl-weak-copyleft-2.4.html) | esa-pl-weak-copyleft-2.4 | 33.0.0 | | | | Yes |
 | [Esri Developer Kit License](https://scancode-licensedb.aboutcode.org/esri-devkit.html) | esri-devkit | 1.0.0 | | | | |
 | [Esri License](https://scancode-licensedb.aboutcode.org/esri.html) | esri | 1.0.0 | | | | |
 | [Etalab Open License 2.0 English](https://scancode-licensedb.aboutcode.org/etalab-2.0-en.html) | etalab-2.0-en | 31.0.0rc2 | | | | |
@@ -740,6 +780,7 @@
 | [Eurosym License](https://scancode-licensedb.aboutcode.org/eurosym.html) | eurosym | 1.0.0 | | | | Yes |
 | [ExamDiff License](https://scancode-licensedb.aboutcode.org/examdiff.html) | examdiff | 2.1.0 | | | | |
 | [EXAONE AI Model 1.1 - NC](https://scancode-licensedb.aboutcode.org/exaone-ai-model-1.1-nc.html) | exaone-ai-model-1.1-nc | 32.4.1 | | | | |
+| [EXAONE AI Model 1.2 - NC](https://scancode-licensedb.aboutcode.org/exaone-ai-model-1.2-nc.html) | exaone-ai-model-1.2-nc | 33.0.0 | | | | |
 | [Excelsior JET Runtime License](https://scancode-licensedb.aboutcode.org/excelsior-jet-runtime.html) | excelsior-jet-runtime | 1.0.0 | | | | |
 | [Fabien Tassin License](https://scancode-licensedb.aboutcode.org/fabien-tassin.html) | fabien-tassin | 2.1.0 | | | | |
 | [Fabric Software and Services Agreement 2017](https://scancode-licensedb.aboutcode.org/fabric-agreement-2017.html) | fabric-agreement-2017 | 2.9.9 | | | | |
@@ -748,6 +789,7 @@
 | [Facebook Software License](https://scancode-licensedb.aboutcode.org/facebook-software-license.html) | facebook-software-license | 1.4.0 | | | | |
 | [Fair AI Public License 1.0-SD](https://scancode-licensedb.aboutcode.org/fair-ai-public-1.0-sd.html) | fair-ai-public-1.0-sd | 32.4.1 | | | | |
 | [Fair AI Public License 1.0](https://scancode-licensedb.aboutcode.org/fair-ai-public-1.0.html) | fair-ai-public-1.0 | 32.4.1 | | | | |
+| [FAIR Chemistry License v1](https://scancode-licensedb.aboutcode.org/fair-chemistry-v1.html) | fair-chemistry-v1 | 33.0.0 | | | | |
 | [Fair Source v0.9](https://scancode-licensedb.aboutcode.org/fair-source-0.9.html) | fair-source-0.9 | 3.1.0 | | | | |
 | [Fair License](https://scancode-licensedb.aboutcode.org/fair.html) | fair | 1.0.0 | | | | Yes |
 | [Falcon 2 11B TII License 1.0](https://scancode-licensedb.aboutcode.org/falcon-2-11b-1.0.html) | falcon-2-11b-1.0 | 32.4.1 | | | | |
@@ -760,6 +802,7 @@
 | [Fuzzy Bitmap License](https://scancode-licensedb.aboutcode.org/fbm.html) | fbm | 32.1.0 | | | | Yes |
 | [FCL-1.0-Apache-2.0](https://scancode-licensedb.aboutcode.org/fcl-1.0-apache-2.0.html) | fcl-1.0-apache-2.0 | 32.3.0 | | | | |
 | [FCL-1.0-MIT](https://scancode-licensedb.aboutcode.org/fcl-1.0-mit.html) | fcl-1.0-mit | 32.3.0 | | | | |
+| [Fraunhofer FDK MPEG-H Software](https://scancode-licensedb.aboutcode.org/fdk-mpeg-h.html) | fdk-mpeg-h | 33.0.0 | | | | Yes |
 | [Ferguson Twofish License](https://scancode-licensedb.aboutcode.org/ferguson-twofish.html) | ferguson-twofish | 32.1.0 | | | | Yes |
 | [FFSL v1](https://scancode-licensedb.aboutcode.org/ffsl-1.html) | ffsl-1 | 32.2.0 | | | | |
 | [FFTPACK License 2004](https://scancode-licensedb.aboutcode.org/fftpack-2004.html) | fftpack-2004 | 3.2.0rc1 | | | | Yes |
@@ -767,8 +810,10 @@
 | [Filament Group MIT License](https://scancode-licensedb.aboutcode.org/filament-group-mit.html) | filament-group-mit | 1.0.0 | | | | |
 | [FIRST EPSS Usage Agreement](https://scancode-licensedb.aboutcode.org/first-epss-usage.html) | first-epss-usage | 32.2.0 | | | | |
 | [First Works Appreciative License 1.2](https://scancode-licensedb.aboutcode.org/first-works-appreciative-1.2.html) | first-works-appreciative-1.2 | 1.0.0 | | | | |
+| [Fish Audio Research License Agreement 2026-03-07](https://scancode-licensedb.aboutcode.org/fish-audio-research-2026-03-07.html) | fish-audio-research-2026-03-07 | 33.0.0 | | | | |
 | [Flex 2.5](https://scancode-licensedb.aboutcode.org/flex-2.5.html) | flex-2.5 | 1.0.0 | | | | Yes |
 | [Adobe Flex 2.0.1 SDK EULA](https://scancode-licensedb.aboutcode.org/flex2sdk.html) | flex2sdk | 1.0.0 | | | | |
+| [flexbyte license](https://scancode-licensedb.aboutcode.org/flexbyte.html) | flexbyte | 33.0.0 | | | | |
 | [Flora License v1.1](https://scancode-licensedb.aboutcode.org/flora-1.1.html) | flora-1.1 | 3.1.0 | | | | |
 | [FlowCrypt Free License 1.0](https://scancode-licensedb.aboutcode.org/flowcrypt-1.0.html) | flowcrypt-1.0 | 32.4.1 | | | | |
 | [FlowCrypt License 1.1](https://scancode-licensedb.aboutcode.org/flowcrypt-1.1.html) | flowcrypt-1.1 | 32.4.1 | | | | |
@@ -882,6 +927,7 @@
 | [GL2PS License](https://scancode-licensedb.aboutcode.org/gl2ps.html) | gl2ps | 1.0.0 | | | | Yes |
 | [Gladman Older Rigndael Code Use](https://scancode-licensedb.aboutcode.org/gladman-older-rijndael-code-use.html) | gladman-older-rijndael-code-use | 31.0.0b1 | | | | |
 | [3DFX GLIDE](https://scancode-licensedb.aboutcode.org/glide.html) | glide | 1.0.0 | | | | Yes |
+| [GLM-130B License](https://scancode-licensedb.aboutcode.org/glm-130b.html) | glm-130b | 33.0.0 | | | | |
 | [Glulxe License](https://scancode-licensedb.aboutcode.org/glulxe.html) | glulxe | 1.0.0 | | | | Yes |
 | [GLUT License](https://scancode-licensedb.aboutcode.org/glut.html) | glut | 1.0.0 | | | | |
 | [GLWTPL](https://scancode-licensedb.aboutcode.org/glwtpl.html) | glwtpl | 3.2.0rc1 | | | | Yes |
@@ -916,7 +962,7 @@
 | [Google Patent License for Fuchsia](https://scancode-licensedb.aboutcode.org/google-patent-license-fuchsia.html) | google-patent-license-fuchsia | 3.2.0rc1 | | | | |
 | [Google Patent License for Fuschia](https://scancode-licensedb.aboutcode.org/google-patent-license-fuschia.html) | google-patent-license-fuschia | 2.0.0.rc3 | | Yes | | Yes |
 | [Google Patent License for Go](https://scancode-licensedb.aboutcode.org/google-patent-license-golang.html) | google-patent-license-golang | 2.9.3 | | | | |
-| [Google Patent License for WebM](https://scancode-licensedb.aboutcode.org/google-patent-license-webm.html) | google-patent-license-webm | 2.0.0.rc3 | | | | |
+| [Google Patent License for WebM](https://scancode-licensedb.aboutcode.org/google-patent-license-webm.html) | google-patent-license-webm | 2.0.0.rc3 | | | | Yes |
 | [Google Patent License for WebRTC](https://scancode-licensedb.aboutcode.org/google-patent-license-webrtc.html) | google-patent-license-webrtc | 2.9.3 | | | | |
 | [Google Patent License](https://scancode-licensedb.aboutcode.org/google-patent-license.html) | google-patent-license | 2.0.0.rc3 | | | | |
 | [Google Play Core SDK TOS 2020](https://scancode-licensedb.aboutcode.org/google-playcore-sdk-tos-2020.html) | google-playcore-sdk-tos-2020 | 31.0.2 | | | | |
@@ -1027,6 +1073,7 @@
 | [HDF4 License](https://scancode-licensedb.aboutcode.org/hdf4.html) | hdf4 | 2.9.8 | | | | |
 | [HDF5License](https://scancode-licensedb.aboutcode.org/hdf5.html) | hdf5 | 3.1.0 | | | | Yes |
 | [HDPARM License](https://scancode-licensedb.aboutcode.org/hdparm.html) | hdparm | 1.0.0 | | | | Yes |
+| [Health AI Developer Foundations TOU 2024](https://scancode-licensedb.aboutcode.org/health-ai-developer-tou-2024.html) | health-ai-developer-tou-2024 | 33.0.0 | | | | |
 | [Helios](https://scancode-licensedb.aboutcode.org/helios-eula.html) | helios-eula | 1.0.0 | | | | |
 | [Helix DNA License](https://scancode-licensedb.aboutcode.org/helix.html) | helix | 1.0.0 | | | | |
 | [Henry Spencer License 1999](https://scancode-licensedb.aboutcode.org/henry-spencer-1999.html) | henry-spencer-1999 | 1.0.0 | | | | Yes |
@@ -1040,6 +1087,7 @@
 | [Hippocratic License v1.2](https://scancode-licensedb.aboutcode.org/hippocratic-1.2.html) | hippocratic-1.2 | 3.2.0rc1 | | | | |
 | [Hippocratic License 2.0](https://scancode-licensedb.aboutcode.org/hippocratic-2.0.html) | hippocratic-2.0 | 3.2.0rc1 | | | | |
 | [Hippocratic License v2.1](https://scancode-licensedb.aboutcode.org/hippocratic-2.1.html) | hippocratic-2.1 | 3.2.0rc1 | | | | Yes |
+| [Hippocratic License 3.0](https://scancode-licensedb.aboutcode.org/hippocratic-3.0-core.html) | hippocratic-3.0-core | 33.0.0 | | | | Yes |
 | [Hippocratic License v3.0](https://scancode-licensedb.aboutcode.org/hippocratic-3.0.html) | hippocratic-3.0 | 31.0.0b1 | | | | |
 | [Historical Notice - NTP](https://scancode-licensedb.aboutcode.org/historical-ntp.html) | historical-ntp | 2.9.0b1 | | | | |
 | [Historical Permission Notice and Disclaimer - sell variant](https://scancode-licensedb.aboutcode.org/historical-sell-variant.html) | historical-sell-variant | 3.1.0 | | Yes | | Yes |
@@ -1067,8 +1115,10 @@
 | [Historical Pbmplus variant](https://scancode-licensedb.aboutcode.org/hpnd-pbmplus.html) | hpnd-pbmplus | 32.1.0 | | | | Yes |
 | [Historical sell xserver variant](https://scancode-licensedb.aboutcode.org/hpnd-sell-mit-disclaimer-xserver.html) | hpnd-sell-mit-disclaimer-xserver | 32.1.0 | | | | Yes |
 | [Historical sell regexpr variant](https://scancode-licensedb.aboutcode.org/hpnd-sell-regexpr.html) | hpnd-sell-regexpr | 32.1.0 | | | | Yes |
+| [HPND-SV with safety critical systems clause](https://scancode-licensedb.aboutcode.org/hpnd-sell-variant-critical-systems.html) | hpnd-sell-variant-critical-systems | 33.0.0 | | | | Yes |
 | [HPND sell variant with MIT disclaimer reverse](https://scancode-licensedb.aboutcode.org/hpnd-sell-variant-mit-disclaimer-rev.html) | hpnd-sell-variant-mit-disclaimer-rev | 32.2.0 | | | | Yes |
 | [HPND sell variant with MIT disclaimer](https://scancode-licensedb.aboutcode.org/hpnd-sell-variant-mit-disclaimer.html) | hpnd-sell-variant-mit-disclaimer | 32.0.0rc3 | | | | Yes |
+| [HPND - SMC variant](https://scancode-licensedb.aboutcode.org/hpnd-smc.html) | hpnd-smc | 33.0.0 | | | | Yes |
 | [HPND UC US export warning](https://scancode-licensedb.aboutcode.org/hpnd-uc-export-us.html) | hpnd-uc-export-us | 32.2.0 | | | | Yes |
 | [Historical UC variant](https://scancode-licensedb.aboutcode.org/hpnd-uc.html) | hpnd-uc | 32.1.0 | | | | Yes |
 | [Henry Spencer Original Regexp License](https://scancode-licensedb.aboutcode.org/hs-regexp-orig.html) | hs-regexp-orig | 1.4.0 | | Yes | | Yes |
@@ -1079,6 +1129,7 @@
 | [Hugo License](https://scancode-licensedb.aboutcode.org/hugo.html) | hugo | 31.0.0b1 | | | | |
 | [HxD License](https://scancode-licensedb.aboutcode.org/hxd.html) | hxd | 2.1.0 | | | | |
 | [HyperCLOVA X SEED Model 2025](https://scancode-licensedb.aboutcode.org/hyperclova-x-seed-2025.html) | hyperclova-x-seed-2025 | 32.4.1 | | | | |
+| [hyphen-bulgarian License](https://scancode-licensedb.aboutcode.org/hyphen-bulgarian.html) | hyphen-bulgarian | 33.0.0 | | | | Yes |
 | [i2p GPL plus Java Exception](https://scancode-licensedb.aboutcode.org/i2p-gpl-java-exception.html) | i2p-gpl-java-exception | 2.9.2 | Yes | | | Yes |
 | [Ian Kaplan License](https://scancode-licensedb.aboutcode.org/ian-kaplan.html) | ian-kaplan | 1.0.0 | | | | |
 | [Ian Piumarta License](https://scancode-licensedb.aboutcode.org/ian-piumarta.html) | ian-piumarta | 1.0.0 | | | | |
@@ -1112,6 +1163,7 @@
 | [ImageMagick License](https://scancode-licensedb.aboutcode.org/imagemagick.html) | imagemagick | 1.0.0 | | | | Yes |
 | [IMAGEN License](https://scancode-licensedb.aboutcode.org/imagen.html) | imagen | 1.0.0 | | | | |
 | [Imlib2 License](https://scancode-licensedb.aboutcode.org/imlib2.html) | imlib2 | 1.0.0 | | | | Yes |
+| [Inbox Zero Exception to AGPL 3.0](https://scancode-licensedb.aboutcode.org/inbox-zero-exception-3.0.html) | inbox-zero-exception-3.0 | 33.0.0 | Yes | | | |
 | [Independent Module Linking Exception](https://scancode-licensedb.aboutcode.org/independent-module-linking-exception.html) | independent-module-linking-exception | 2.9.3 | Yes | | | Yes |
 | [Indiana Extreme License 1.2](https://scancode-licensedb.aboutcode.org/indiana-extreme-1.2.html) | indiana-extreme-1.2 | 1.0.0 | | | | Yes |
 | [Indiana Extreme License 1.1.1](https://scancode-licensedb.aboutcode.org/indiana-extreme.html) | indiana-extreme | 1.0.0 | | | | |
@@ -1126,6 +1178,7 @@
 | [Info-Zip License 2009-01](https://scancode-licensedb.aboutcode.org/info-zip-2009-01.html) | info-zip-2009-01 | 1.5.0 | | | | |
 | [Info-Zip License](https://scancode-licensedb.aboutcode.org/info-zip.html) | info-zip | 1.0.0 | | | | Yes |
 | [InfoNode Software License 1.1](https://scancode-licensedb.aboutcode.org/infonode-1.1.html) | infonode-1.1 | 2.1.0 | | | | |
+| [Informatica License](https://scancode-licensedb.aboutcode.org/informatica.html) | informatica | 33.0.0 | | | | Yes |
 | [Initial Developer Public License](https://scancode-licensedb.aboutcode.org/initial-developer-public.html) | initial-developer-public | 1.0.0 | | | | |
 | [Inner Net 2.0](https://scancode-licensedb.aboutcode.org/inner-net-2.0.html) | inner-net-2.0 | 1.0.0 | | | | Yes |
 | [Inno Setup License](https://scancode-licensedb.aboutcode.org/inno-setup.html) | inno-setup | 1.0.0 | | | | Yes |
@@ -1148,6 +1201,7 @@
 | [Intel Microcode License](https://scancode-licensedb.aboutcode.org/intel-microcode.html) | intel-microcode | 2.9.8 | | | | |
 | [Intel OSL 1989](https://scancode-licensedb.aboutcode.org/intel-osl-1989.html) | intel-osl-1989 | 1.0.0 | | | | |
 | [Intel OSL 1993](https://scancode-licensedb.aboutcode.org/intel-osl-1993.html) | intel-osl-1993 | 2.9.3 | | | | Yes |
+| [Intel Research Use License Agreement 2024](https://scancode-licensedb.aboutcode.org/intel-research-use-2024.html) | intel-research-use-2024 | 33.0.0 | | | | |
 | [Intel Royalty Free License](https://scancode-licensedb.aboutcode.org/intel-royalty-free.html) | intel-royalty-free | 1.0.0 | | | | |
 | [Intel Sample Source Code 2015](https://scancode-licensedb.aboutcode.org/intel-sample-source-code-2015.html) | intel-sample-source-code-2015 | 3.2.0rc1 | | | | |
 | [Intel Source Code License Agreement](https://scancode-licensedb.aboutcode.org/intel-scl.html) | intel-scl | 1.0.0 | | | | |
@@ -1161,8 +1215,9 @@
 | [IrfanView EULA](https://scancode-licensedb.aboutcode.org/irfanview-eula.html) | irfanview-eula | 2.1.0 | | | | |
 | [ISC License](https://scancode-licensedb.aboutcode.org/isc.html) | isc | 1.0.0 | | | | Yes |
 | [ISO 14496-10](https://scancode-licensedb.aboutcode.org/iso-14496-10.html) | iso-14496-10 | 2.1.0 | | | | |
-| [ISO 8879](https://scancode-licensedb.aboutcode.org/iso-8879.html) | iso-8879 | 1.0.0 | | | | |
+| [ISO 8879](https://scancode-licensedb.aboutcode.org/iso-8879.html) | iso-8879 | 1.0.0 | | | | Yes |
 | [ISO Recorder License](https://scancode-licensedb.aboutcode.org/iso-recorder.html) | iso-recorder | 2.1.0 | | | | |
+| [ISO/IEC 19757-3](https://scancode-licensedb.aboutcode.org/iso-schematron-19757-3.html) | iso-schematron-19757-3 | 33.0.0 | | | | |
 | [Isotope Commercial License Agreement](https://scancode-licensedb.aboutcode.org/isotope-cla.html) | isotope-cla | 1.0.0 | | | | |
 | [ISSL 2018](https://scancode-licensedb.aboutcode.org/issl-2018.html) | issl-2018 | 3.1.0 | | | | |
 | [ISSL 2022](https://scancode-licensedb.aboutcode.org/issl-2022.html) | issl-2022 | 32.1.0 | | | | |
@@ -1218,10 +1273,12 @@
 | [JSR-107 JCache Specification License](https://scancode-licensedb.aboutcode.org/jsr-107-jcache-spec.html) | jsr-107-jcache-spec | 2.1.0 | | | | |
 | [Jython License](https://scancode-licensedb.aboutcode.org/jython.html) | jython | 1.0.0 | | | | |
 | [Kalle Kaukonen License](https://scancode-licensedb.aboutcode.org/kalle-kaukonen.html) | kalle-kaukonen | 1.0.0 | | | | |
+| [Kapivara Source Available License 1.0](https://scancode-licensedb.aboutcode.org/kapivara-sal-1.0.html) | kapivara-sal-1.0 | 33.0.0 | | | | |
 | [Karl Peterson License](https://scancode-licensedb.aboutcode.org/karl-peterson.html) | karl-peterson | 1.0.0 | | | | |
 | [Kastrup License](https://scancode-licensedb.aboutcode.org/kastrup.html) | kastrup | 32.1.0 | | | | Yes |
 | [Katharos License v0.1.0](https://scancode-licensedb.aboutcode.org/katharos-0.1.0.html) | katharos-0.1.0 | 21.6.7 | | | | |
 | [Katharos License v0.2.0](https://scancode-licensedb.aboutcode.org/katharos-0.2.0.html) | katharos-0.2.0 | 32.0.2 | | | | |
+| [KatLang Patents Exception to MIT](https://scancode-licensedb.aboutcode.org/katlang-patents-exception-mit.html) | katlang-patents-exception-mit | 33.0.0 | Yes | | | |
 | [Kazlib](https://scancode-licensedb.aboutcode.org/kazlib.html) | kazlib | 32.0.0rc3 | | | | Yes |
 | [KDE Accepted GPL](https://scancode-licensedb.aboutcode.org/kde-accepted-gpl.html) | kde-accepted-gpl | 21.6.7 | | | | |
 | [KDE Accepted LGPL](https://scancode-licensedb.aboutcode.org/kde-accepted-lgpl.html) | kde-accepted-lgpl | 21.2.25 | | | | |
@@ -1230,6 +1287,7 @@
 | [Kerberos License](https://scancode-licensedb.aboutcode.org/kerberos.html) | kerberos | 1.0.0 | | | | |
 | [Kevan Stannard License](https://scancode-licensedb.aboutcode.org/kevan-stannard.html) | kevan-stannard | 2.9.8 | | | | |
 | [Kevlin Henney License](https://scancode-licensedb.aboutcode.org/kevlin-henney.html) | kevlin-henney | 2.1.0 | | | | Yes |
+| [Keychron Source-Available License 2024](https://scancode-licensedb.aboutcode.org/keychron-sal-2024.html) | keychron-sal-2024 | 33.0.0 | | | | |
 | [Keypirinha License](https://scancode-licensedb.aboutcode.org/keypirinha.html) | keypirinha | 32.1.0 | | | | |
 | [Uthmanic Script License](https://scancode-licensedb.aboutcode.org/kfgqpc-uthmanic-script-hafs.html) | kfgqpc-uthmanic-script-hafs | 32.0.2 | | | | |
 | [KFQF Accepted GPL](https://scancode-licensedb.aboutcode.org/kfqf-accepted-gpl.html) | kfqf-accepted-gpl | 21.6.7 | Yes | | | |
@@ -1240,6 +1298,7 @@
 | [Kreative Software Relay Fonts Free Use 1.2f](https://scancode-licensedb.aboutcode.org/kreative-relay-fonts-free-use-1.2f.html) | kreative-relay-fonts-free-use-1.2f | 31.0.0b1 | | | | |
 | [KubeSphere Open Source License 2024](https://scancode-licensedb.aboutcode.org/kubesphere-osl-2024.html) | kubesphere-osl-2024 | 32.5.0 | | | | |
 | [Kumar Robotics License](https://scancode-licensedb.aboutcode.org/kumar-robotics.html) | kumar-robotics | 2.9.8 | | | | |
+| [kvirc OpenSSL Exception](https://scancode-licensedb.aboutcode.org/kvirc-openssl-exception.html) | kvirc-openssl-exception | 33.0.0 | Yes | | | Yes |
 | [LA_OPT_NXP_Software_License v51 November 2023](https://scancode-licensedb.aboutcode.org/la-opt-nxp-v51-2023.html) | la-opt-nxp-v51-2023 | 32.4.1 | | | | |
 | [Licence Art Libre 1.2](https://scancode-licensedb.aboutcode.org/lal-1.2.html) | lal-1.2 | 31.0.0b1 | | | | Yes |
 | [Licence Art Libre 1.3](https://scancode-licensedb.aboutcode.org/lal-1.3.html) | lal-1.3 | 31.0.0b1 | | | | Yes |
@@ -1263,6 +1322,7 @@
 | [Leap Motion SDK Agreement 2019](https://scancode-licensedb.aboutcode.org/leap-motion-sdk-2019.html) | leap-motion-sdk-2019 | 21.2.25 | | | | |
 | [Lens TOS 2023](https://scancode-licensedb.aboutcode.org/lens-tos-2023.html) | lens-tos-2023 | 32.4.0 | | | | |
 | [Leptonica License](https://scancode-licensedb.aboutcode.org/leptonica.html) | leptonica | 1.0.0 | | | | Yes |
+| [LFM Open License v1.0](https://scancode-licensedb.aboutcode.org/lfm-open-1.0.html) | lfm-open-1.0 | 33.0.0 | | | | |
 | [LGPL 2.0 with FLTK exception](https://scancode-licensedb.aboutcode.org/lgpl-2.0-fltk.html) | lgpl-2.0-fltk | 2.0.0.rc1 | Yes | Yes | | Yes |
 | [LGPL 2.0 or later with GCC exception](https://scancode-licensedb.aboutcode.org/lgpl-2.0-plus-gcc.html) | lgpl-2.0-plus-gcc | 1.0.0 | Yes | Yes | | Yes |
 | [LGPL 2.0 or later](https://scancode-licensedb.aboutcode.org/lgpl-2.0-plus.html) | lgpl-2.0-plus | 1.0.0 | | | | Yes |
@@ -1300,6 +1360,7 @@
 | [Libpng License](https://scancode-licensedb.aboutcode.org/libpng.html) | libpng | 1.0.0 | | | | Yes |
 | [libpri OpenH323 exception](https://scancode-licensedb.aboutcode.org/libpri-openh323-exception.html) | libpri-openh323-exception | 32.0.6 | Yes | | | Yes |
 | [Librato Open License 1.0](https://scancode-licensedb.aboutcode.org/librato-exception.html) | librato-exception | 21.6.7 | | | | |
+| [libroxml Exception to LGPL 2.1](https://scancode-licensedb.aboutcode.org/libroxml-exception-lgpl-2.1.html) | libroxml-exception-lgpl-2.1 | 33.0.0 | Yes | | | |
 | [libselinux License](https://scancode-licensedb.aboutcode.org/libselinux-pd.html) | libselinux-pd | 1.0.0 | | | | |
 | [libsrv License v1.0.2](https://scancode-licensedb.aboutcode.org/libsrv-1.0.2.html) | libsrv-1.0.2 | 3.2.0rc1 | | | | |
 | [libticables2 exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/libticables2-exception-gpl-2.0.html) | libticables2-exception-gpl-2.0 | 32.4.1 | Yes | | | |
@@ -1313,6 +1374,7 @@
 | [Liferay-DXP-EULA-2.0.0-2023-06](https://scancode-licensedb.aboutcode.org/liferay-dxp-eula-2.0.0-2023-06.html) | liferay-dxp-eula-2.0.0-2023-06 | 32.0.7 | | | | Yes |
 | [Liferay Portal EE License](https://scancode-licensedb.aboutcode.org/liferay-ee.html) | liferay-ee | 32.0.0rc4 | | | | |
 | [Liferay Marketplace TOS](https://scancode-licensedb.aboutcode.org/liferay-marketplace-tos.html) | liferay-marketplace-tos | 32.0.0rc3 | | | | |
+| [Lightbend Use Grant for BSL 1.1](https://scancode-licensedb.aboutcode.org/lightbend-use-grant-bsl-1.1.html) | lightbend-use-grant-bsl-1.1 | 33.0.0 | Yes | | | |
 | [Lil License v1](https://scancode-licensedb.aboutcode.org/lil-1.html) | lil-1 | 2.9.0b1 | | | | |
 | [LiLiQ-P-1.1](https://scancode-licensedb.aboutcode.org/liliq-p-1.1.html) | liliq-p-1.1 | 31.0.0b1 | | | | Yes |
 | [LiLiQ-R-1.1](https://scancode-licensedb.aboutcode.org/liliq-r-1.1.html) | liliq-r-1.1 | 31.0.0b1 | | | | Yes |
@@ -1321,7 +1383,7 @@
 | [Linking exception to GPL 2.0 or later](https://scancode-licensedb.aboutcode.org/linking-exception-2.0-plus.html) | linking-exception-2.0-plus | 2.9.2 | Yes | | | |
 | [Linking exception to LGPL 2.1 or later](https://scancode-licensedb.aboutcode.org/linking-exception-2.1-plus.html) | linking-exception-2.1-plus | 2.9.2 | Yes | | | |
 | [Linking exception to AGPL 3.0](https://scancode-licensedb.aboutcode.org/linking-exception-agpl-3.0.html) | linking-exception-agpl-3.0 | 2.9.8 | Yes | | | Yes |
-| [Linking exception to LGPL 2.0 or later](https://scancode-licensedb.aboutcode.org/linking-exception-lgpl-2.0-plus.html) | linking-exception-lgpl-2.0-plus | 2.9.8 | Yes | | | |
+| [Linking exception to LGPL 2.0 or later](https://scancode-licensedb.aboutcode.org/linking-exception-lgpl-2.0-plus.html) | linking-exception-lgpl-2.0-plus | 2.9.8 | Yes | | | Yes |
 | [Linking exception to LGPL 3.0](https://scancode-licensedb.aboutcode.org/linking-exception-lgpl-3.0.html) | linking-exception-lgpl-3.0 | 2.9.2 | Yes | Yes | | Yes |
 | [Linotype EULA](https://scancode-licensedb.aboutcode.org/linotype-eula.html) | linotype-eula | 1.0.0 | | | | |
 | [Linum Software License](https://scancode-licensedb.aboutcode.org/linum.html) | linum | 1.0.0 | | Yes | | Yes |
@@ -1333,6 +1395,7 @@
 | [Linux Syscall Exception to GPL](https://scancode-licensedb.aboutcode.org/linux-syscall-exception-gpl.html) | linux-syscall-exception-gpl | 2.9.2 | Yes | | | Yes |
 | [LinuxBIOS License](https://scancode-licensedb.aboutcode.org/linuxbios.html) | linuxbios | 2.1.0 | | | | |
 | [linuxhowtos License](https://scancode-licensedb.aboutcode.org/linuxhowtos.html) | linuxhowtos | 1.0.0 | | | | |
+| [LiveKit Model License Agreement 2024](https://scancode-licensedb.aboutcode.org/livekit-model-2024.html) | livekit-model-2024 | 33.0.0 | | | | |
 | [Llama 2 Community License Agreement 2023](https://scancode-licensedb.aboutcode.org/llama-2-license-2023.html) | llama-2-license-2023 | 32.1.0 | | | | |
 | [Llama 3.1 Community License Agreement 2024](https://scancode-licensedb.aboutcode.org/llama-3.1-license-2024.html) | llama-3.1-license-2024 | 32.3.0 | | | | |
 | [Llama 3.2 Community License Agreement 2024](https://scancode-licensedb.aboutcode.org/llama-3.2-license-2024.html) | llama-3.2-license-2024 | 32.3.3 | | | | |
@@ -1355,6 +1418,7 @@
 | [LPPL 1.3b](https://scancode-licensedb.aboutcode.org/lppl-1.3b.html) | lppl-1.3b | 32.5.0 | | | | |
 | [LPPL 1.3c](https://scancode-licensedb.aboutcode.org/lppl-1.3c.html) | lppl-1.3c | 1.0.0 | | | | Yes |
 | [LSI Proprietary EULA](https://scancode-licensedb.aboutcode.org/lsi-proprietary-eula.html) | lsi-proprietary-eula | 1.0.0 | | | | |
+| [LTX-2 CLA 2026](https://scancode-licensedb.aboutcode.org/ltx-2-cla-2026.html) | ltx-2-cla-2026 | 33.0.0 | | | | |
 | [LTXV Open Weights License 2025-04-17](https://scancode-licensedb.aboutcode.org/ltxv-owl-2025-04-17.html) | ltxv-owl-2025-04-17 | 32.4.1 | | | | |
 | [LTXV Open Weights License 2025-05-05](https://scancode-licensedb.aboutcode.org/ltxv-owl-2025-05-05.html) | ltxv-owl-2025-05-05 | 32.4.1 | | | | |
 | [Lucent Public License 1.0](https://scancode-licensedb.aboutcode.org/lucent-pl-1.0.html) | lucent-pl-1.0 | 1.0.0 | | | | Yes |
@@ -1413,11 +1477,13 @@
 | [Melange Public License](https://scancode-licensedb.aboutcode.org/melange.html) | melange | 1.0.0 | | | | |
 | [Mentalis License](https://scancode-licensedb.aboutcode.org/mentalis.html) | mentalis | 1.0.0 | | Yes | | Yes |
 | [Menuet64 License 2024](https://scancode-licensedb.aboutcode.org/menuet64-2024.html) | menuet64-2024 | 32.4.1 | | | | |
+| [MERaLiON Public Licence 2025](https://scancode-licensedb.aboutcode.org/meralion-pl-2025.html) | meralion-pl-2025 | 33.0.0 | | | | |
 | [Merit Network Derivative Works License](https://scancode-licensedb.aboutcode.org/merit-network-derivative.html) | merit-network-derivative | 3.2.0rc1 | | | | |
 | [inSSIDer EULA](https://scancode-licensedb.aboutcode.org/metageek-inssider-eula.html) | metageek-inssider-eula | 21.2.25 | | | | |
 | [metamail License](https://scancode-licensedb.aboutcode.org/metamail.html) | metamail | 32.0.6 | | | | Yes |
 | [Metrolink 1.0](https://scancode-licensedb.aboutcode.org/metrolink-1.0.html) | metrolink-1.0 | 1.0.0 | | | | |
 | [MGB 1.0](https://scancode-licensedb.aboutcode.org/mgb-1.0.html) | mgb-1.0 | 32.4.0 | | | | |
+| [MGB BrainIAC Research-Only License 2026](https://scancode-licensedb.aboutcode.org/mgb-brainiac-nc-2026.html) | mgb-brainiac-nc-2026 | 33.0.0 | | | | |
 | [MgOpen Font License](https://scancode-licensedb.aboutcode.org/mgopen-font-license.html) | mgopen-font-license | 1.0.0 | | | | |
 | [Michael Barr License](https://scancode-licensedb.aboutcode.org/michael-barr.html) | michael-barr | 1.0.0 | | | | |
 | [University of Michigan OSL](https://scancode-licensedb.aboutcode.org/michigan-disclaimer.html) | michigan-disclaimer | 1.0.0 | | | | |
@@ -1429,9 +1495,12 @@
 | [MS Windows Rally Development Kit License](https://scancode-licensedb.aboutcode.org/microsoft-windows-rally-devkit.html) | microsoft-windows-rally-devkit | 1.0.0 | | | | |
 | [Macros and Inline Functions Exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/mif-exception.html) | mif-exception | 2.9.2 | Yes | | | Yes |
 | [Mike95 License](https://scancode-licensedb.aboutcode.org/mike95.html) | mike95 | 1.0.0 | | | | |
-| [Minecraft Mod License](https://scancode-licensedb.aboutcode.org/minecraft-mod.html) | minecraft-mod | 3.2.0rc1 | | | | |
+| [Minecraft Mod License](https://scancode-licensedb.aboutcode.org/minecraft-mod.html) | minecraft-mod | 3.2.0rc1 | | | | Yes |
 | [Mini-XML exception to LGPL 2.0](https://scancode-licensedb.aboutcode.org/mini-xml-exception-lgpl-2.0.html) | mini-xml-exception-lgpl-2.0 | 2.9.2 | Yes | | | |
 | [LGPL 2.0 with Mini-XML exception](https://scancode-licensedb.aboutcode.org/mini-xml.html) | mini-xml | 1.0.0 | Yes | Yes | | Yes |
+| [MiniMax MIT Variant 2025](https://scancode-licensedb.aboutcode.org/minimax-mit-variant-2025.html) | minimax-mit-variant-2025 | 33.0.0 | | | | |
+| [MiniMax Model License M2.5](https://scancode-licensedb.aboutcode.org/minimax-model-m2.5.html) | minimax-model-m2.5 | 33.0.0 | | | | |
+| [MiniMax Non-Commercial License 2026](https://scancode-licensedb.aboutcode.org/minimax-non-commercial-2026.html) | minimax-non-commercial-2026 | 33.0.0 | | | | |
 | [Minpack Copyright Notice](https://scancode-licensedb.aboutcode.org/minpack.html) | minpack | 1.0.0 | | | | Yes |
 | [MIPS License](https://scancode-licensedb.aboutcode.org/mips.html) | mips | 32.3.2 | | | | Yes |
 | [MirOS License](https://scancode-licensedb.aboutcode.org/mir-os.html) | mir-os | 1.0.0 | | | | Yes |
@@ -1450,7 +1519,7 @@
 | [MIT No Commercial Use of Trademarks](https://scancode-licensedb.aboutcode.org/mit-no-trademarks.html) | mit-no-trademarks | 21.6.7 | | | | |
 | [MIT Old Style no advertising](https://scancode-licensedb.aboutcode.org/mit-old-style-no-advert.html) | mit-old-style-no-advert | 1.0.0 | | | | Yes |
 | [MIT Old Style Spare](https://scancode-licensedb.aboutcode.org/mit-old-style-sparse.html) | mit-old-style-sparse | 3.2.0rc1 | | | | |
-| [MIT Old Style](https://scancode-licensedb.aboutcode.org/mit-old-style.html) | mit-old-style | 1.0.0 | | | | |
+| [MIT Old Style](https://scancode-licensedb.aboutcode.org/mit-old-style.html) | mit-old-style | 1.0.0 | | | | Yes |
 | [MIT Proprietary](https://scancode-licensedb.aboutcode.org/mit-proprietary.html) | mit-proprietary | 32.4.1 | | | | |
 | [MIT README License](https://scancode-licensedb.aboutcode.org/mit-readme.html) | mit-readme | 2.0.0.rc3 | | | | |
 | [MIT with Specification Disclaimer](https://scancode-licensedb.aboutcode.org/mit-specification-disclaimer.html) | mit-specification-disclaimer | 2.1.0 | | | | |
@@ -1465,6 +1534,7 @@
 | [MMIXware License](https://scancode-licensedb.aboutcode.org/mmixware.html) | mmixware | 32.1.0 | | | | Yes |
 | [mod_dav License 1.0](https://scancode-licensedb.aboutcode.org/mod-dav-1.0.html) | mod-dav-1.0 | 1.0.0 | | | | |
 | [Moderne Source Available License 2024](https://scancode-licensedb.aboutcode.org/moderne-sala-2024.html) | moderne-sala-2024 | 32.4.1 | | | | |
+| [MoeSpeech License](https://scancode-licensedb.aboutcode.org/moe-speech.html) | moe-speech | 33.0.0 | | | | |
 | [MonetDB 1.1](https://scancode-licensedb.aboutcode.org/monetdb-1.1.html) | monetdb-1.1 | 1.0.0 | | | | |
 | [SSPL 1.0](https://scancode-licensedb.aboutcode.org/mongodb-sspl-1.0.html) | mongodb-sspl-1.0 | 2.9.4 | | | | Yes |
 | [Monkeys Audio License Agreement](https://scancode-licensedb.aboutcode.org/monkeysaudio.html) | monkeysaudio | 32.0.0rc1 | | | | |
@@ -1616,7 +1686,8 @@
 | [MuseScore Exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/musescore-exception-gpl-2.0.html) | musescore-exception-gpl-2.0 | 32.4.1 | Yes | | | |
 | [musl attribution exception](https://scancode-licensedb.aboutcode.org/musl-exception.html) | musl-exception | 2.9.0b1 | Yes | | | |
 | [muT-License](https://scancode-licensedb.aboutcode.org/mut-license.html) | mut-license | 32.0.2 | | | | |
-| [MVT License 1.1](https://scancode-licensedb.aboutcode.org/mvt-1.1.html) | mvt-1.1 | 30.0.0 | | | | |
+| [MUX0 Source-Available License 2026](https://scancode-licensedb.aboutcode.org/mux0-sal-2026.html) | mux0-sal-2026 | 33.0.0 | | | | |
+| [MVT License 1.1](https://scancode-licensedb.aboutcode.org/mvt-1.1.html) | mvt-1.1 | 30.0.0 | | | | Yes |
 | [MX4J License 1.0](https://scancode-licensedb.aboutcode.org/mx4j.html) | mx4j | 1.0.0 | | | | |
 | [mXParser Dual License 2024-05-19](https://scancode-licensedb.aboutcode.org/mxparser-dual-2024-05-19.html) | mxparser-dual-2024-05-19 | 32.5.0 | | | | |
 | [MySQL Connector ODBC exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/mysql-connector-odbc-exception-2.0.html) | mysql-connector-odbc-exception-2.0 | 2.9.2 | Yes | | | |
@@ -1630,9 +1701,13 @@
 | [Naughter Software License](https://scancode-licensedb.aboutcode.org/naughter.html) | naughter | 1.0.0 | | | | |
 | [NAUMEN Public License](https://scancode-licensedb.aboutcode.org/naumen.html) | naumen | 1.0.0 | | | | Yes |
 | [NBPL-1.0](https://scancode-licensedb.aboutcode.org/nbpl-1.0.html) | nbpl-1.0 | 1.0.0 | | | | Yes |
+| [NC Government Licence for public sector v1.0](https://scancode-licensedb.aboutcode.org/nc-gov-public-sector-1.0.html) | nc-gov-public-sector-1.0 | 33.0.0 | | | | |
+| [NC Government Licence for public sector v2.0](https://scancode-licensedb.aboutcode.org/nc-gov-public-sector-2.0.html) | nc-gov-public-sector-2.0 | 33.0.0 | | | | |
 | [NCBI Public Domain Notice](https://scancode-licensedb.aboutcode.org/ncbi.html) | ncbi | 30.0.0 | | | | Yes |
 | [Non-Commercial Government Licence](https://scancode-licensedb.aboutcode.org/ncgl-uk-2.0.html) | ncgl-uk-2.0 | 3.2.0rc1 | | | | Yes |
 | [NCSA HTTPd License 1995](https://scancode-licensedb.aboutcode.org/ncsa-httpd-1995.html) | ncsa-httpd-1995 | 32.0.7 | | | | |
+| [NCSC-NL Vulnerabilities Disclaimer](https://scancode-licensedb.aboutcode.org/ncsc-nl-disclaimer.html) | ncsc-nl-disclaimer | 33.0.0 | | | | |
+| [NVIDIA Nemotron Open Model 2025-12-15](https://scancode-licensedb.aboutcode.org/nemotron-open-model-2025-12-15.html) | nemotron-open-model-2025-12-15 | 33.0.0 | | | | |
 | [Nero EULA](https://scancode-licensedb.aboutcode.org/nero-eula.html) | nero-eula | 1.0.0 | | | | |
 | [Net SNMP License](https://scancode-licensedb.aboutcode.org/net-snmp.html) | net-snmp | 1.0.0 | | | | |
 | [NetApp SDK License Agreement rev. Aug2020](https://scancode-licensedb.aboutcode.org/netapp-sdk-aug2020.html) | netapp-sdk-aug2020 | 21.2.25 | | | | |
@@ -1649,6 +1724,7 @@
 | [Newran License](https://scancode-licensedb.aboutcode.org/newran.html) | newran | 1.0.0 | | | | |
 | [Newsletr License](https://scancode-licensedb.aboutcode.org/newsletr.html) | newsletr | 1.0.0 | | | | Yes |
 | [Newton-King CLA](https://scancode-licensedb.aboutcode.org/newton-king-cla.html) | newton-king-cla | 2.9.0b1 | | | | |
+| [Nexar Dataset License 2025](https://scancode-licensedb.aboutcode.org/nexar-dataset-2025.html) | nexar-dataset-2025 | 33.0.0 | | | | |
 | [nexB EULA for SaaS 1.1.0](https://scancode-licensedb.aboutcode.org/nexb-eula-saas-1.1.0.html) | nexb-eula-saas-1.1.0 | 2.9.2 | | | | |
 | [nexB SSLA 1.1.0](https://scancode-licensedb.aboutcode.org/nexb-ssla-1.1.0.html) | nexb-ssla-1.1.0 | 2.9.2 | | | | |
 | [Nethack General Public License](https://scancode-licensedb.aboutcode.org/ngpl.html) | ngpl | 1.0.0 | | | | Yes |
@@ -1660,6 +1736,7 @@
 | [Nilsson Historical License](https://scancode-licensedb.aboutcode.org/nilsson-historical.html) | nilsson-historical | 2.9.3 | | | | |
 | [NIST NVD API TOU](https://scancode-licensedb.aboutcode.org/nist-nvd-api-tou.html) | nist-nvd-api-tou | 32.2.0 | | | | |
 | [NIST Public Domain Notice with fallback](https://scancode-licensedb.aboutcode.org/nist-pd-fallback.html) | nist-pd-fallback | 3.2.0rc1 | | | | Yes |
+| [NIST Public Domain Notice TNT variant](https://scancode-licensedb.aboutcode.org/nist-pd-tnt.html) | nist-pd-tnt | 33.0.0 | | | | Yes |
 | [NIST Public Domain Notice](https://scancode-licensedb.aboutcode.org/nist-pd.html) | nist-pd | 1.0.0 | | | | Yes |
 | [NIST Software License](https://scancode-licensedb.aboutcode.org/nist-software.html) | nist-software | 32.0.6 | | | | Yes |
 | [NIST SRD License](https://scancode-licensedb.aboutcode.org/nist-srd.html) | nist-srd | 30.0.0 | | | | |
@@ -1694,25 +1771,32 @@
 | [NTP-0](https://scancode-licensedb.aboutcode.org/ntp-0.html) | ntp-0 | 3.2.0rc1 | | | | Yes |
 | [NTP Origin License](https://scancode-licensedb.aboutcode.org/ntpl-origin.html) | ntpl-origin | 2.9.0b1 | | | | |
 | [NTP License](https://scancode-licensedb.aboutcode.org/ntpl.html) | ntpl | 1.0.0 | | Yes | | Yes |
+| [NTUITIVE-LA 2025](https://scancode-licensedb.aboutcode.org/ntuitive-la-2025.html) | ntuitive-la-2025 | 33.0.0 | | | | |
 | [NucleusIcons EULA](https://scancode-licensedb.aboutcode.org/nucleusicons-eula.html) | nucleusicons-eula | 32.0.0rc3 | | | | |
 | [Numerical Recipes Notice](https://scancode-licensedb.aboutcode.org/numerical-recipes-notice.html) | numerical-recipes-notice | 3.0.0 | | | | |
 | [NUnit v2 License](https://scancode-licensedb.aboutcode.org/nunit-v2.html) | nunit-v2 | 1.0.0 | | Yes | | Yes |
+| [NVIDIA 1-Way Commercial](https://scancode-licensedb.aboutcode.org/nvidia-1-way-commercial.html) | nvidia-1-way-commercial | 33.0.0 | | | | |
+| [NVIDIA OneWay Noncommercial License](https://scancode-licensedb.aboutcode.org/nvidia-1-way-noncommercial.html) | nvidia-1-way-noncommercial | 33.0.0 | | | | |
 | [NVIDIA 2002 License](https://scancode-licensedb.aboutcode.org/nvidia-2002.html) | nvidia-2002 | 3.2.0rc1 | | | | Yes |
 | [NVIDIA APEX SDK EULA 2011](https://scancode-licensedb.aboutcode.org/nvidia-apex-sdk-eula-2011.html) | nvidia-apex-sdk-eula-2011 | 21.2.25 | | | | |
 | [CUDA Toolkit Supplement to SLA for NVIDIA SDKs](https://scancode-licensedb.aboutcode.org/nvidia-cuda-supplement-2020.html) | nvidia-cuda-supplement-2020 | 3.2.0rc1 | | | | |
 | [NVIDIA Deep Learning Container License 2021](https://scancode-licensedb.aboutcode.org/nvidia-dlc-2021.html) | nvidia-dlc-2021 | 32.2.0 | | | | |
 | [NVIDIA License with Government Qualifications](https://scancode-licensedb.aboutcode.org/nvidia-gov.html) | nvidia-gov | 1.0.0 | | | | |
 | [NVIDIA ISAAC EULA v2019.1](https://scancode-licensedb.aboutcode.org/nvidia-isaac-eula-2019.1.html) | nvidia-isaac-eula-2019.1 | 21.6.7 | | | | |
+| [NVIDIA Isaac Ros Software License 2021](https://scancode-licensedb.aboutcode.org/nvidia-isaac-ros-2021.html) | nvidia-isaac-ros-2021 | 33.0.0 | | | | |
 | [NVIDIA Data Agreement for Model Training 2025](https://scancode-licensedb.aboutcode.org/nvidia-model-training-2025.html) | nvidia-model-training-2025 | 32.5.0 | | | | |
 | [NVIDIA NCCL SLA 2016](https://scancode-licensedb.aboutcode.org/nvidia-nccl-sla-2016.html) | nvidia-nccl-sla-2016 | 32.3.3 | | | | |
 | [NVIDIA NGX EULA 2019](https://scancode-licensedb.aboutcode.org/nvidia-ngx-eula-2019.html) | nvidia-ngx-eula-2019 | 21.2.25 | | | | |
 | [NVIDIA Open Model License Agreement 2025-04-28](https://scancode-licensedb.aboutcode.org/nvidia-open-model-2025-04-28.html) | nvidia-open-model-2025-04-28 | 32.4.1 | | | | |
+| [NVIDIA Open Model License Agreement 2025](https://scancode-licensedb.aboutcode.org/nvidia-open-model-2025.html) | nvidia-open-model-2025 | 33.0.0 | | | | |
 | [NVIDIA Software Development Kits v12.8](https://scancode-licensedb.aboutcode.org/nvidia-sdk-12.8.html) | nvidia-sdk-12.8 | 32.3.3 | | | | |
 | [NVIDIA SDK EULA v0.11](https://scancode-licensedb.aboutcode.org/nvidia-sdk-eula-v0.11.html) | nvidia-sdk-eula-v0.11 | 3.2.0rc1 | | | | |
+| [NVIDIA Source Code License NC 2024](https://scancode-licensedb.aboutcode.org/nvidia-source-code-nc-2024.html) | nvidia-source-code-nc-2024 | 33.0.0 | | | | |
 | [NVIDIA Video Codec SDK Agreement](https://scancode-licensedb.aboutcode.org/nvidia-video-codec-agreement.html) | nvidia-video-codec-agreement | 21.6.7 | | | | |
 | [NVIDIA License](https://scancode-licensedb.aboutcode.org/nvidia.html) | nvidia | 1.0.0 | | | | |
 | [Non White Heterosexual Male](https://scancode-licensedb.aboutcode.org/nwhm.html) | nwhm | 3.2.0rc1 | | | | |
 | [NXLOG Public License v1.0](https://scancode-licensedb.aboutcode.org/nxlog-public-license-1.0.html) | nxlog-public-license-1.0 | 32.2.0 | | | | |
+| [nxml-pokemon-legends-za Non-Commercial v1.0](https://scancode-licensedb.aboutcode.org/nxml-pokemon-legends-za-nc-1.0.html) | nxml-pokemon-legends-za-nc-1.0 | 33.0.0 | | | | |
 | [NXP Firmware with Patent License](https://scancode-licensedb.aboutcode.org/nxp-firmware-patent.html) | nxp-firmware-patent | 30.0.0 | | | | |
 | [NXP Linux Firmware License](https://scancode-licensedb.aboutcode.org/nxp-linux-firmware.html) | nxp-linux-firmware | 30.0.0 | | | | |
 | [NXP MC Firmware License](https://scancode-licensedb.aboutcode.org/nxp-mc-firmware.html) | nxp-mc-firmware | 30.0.0 | | | | |
@@ -1734,6 +1818,7 @@
 | [OCB Patent License for OpenSSL 2013](https://scancode-licensedb.aboutcode.org/ocb-patent-openssl-2013.html) | ocb-patent-openssl-2013 | 3.2.0rc1 | | | | |
 | [Open CASCADE Exception to LGPL 2.1](https://scancode-licensedb.aboutcode.org/occt-exception-1.0.html) | occt-exception-1.0 | 2.9.2 | Yes | | | Yes |
 | [OCCT-PL](https://scancode-licensedb.aboutcode.org/occt-pl.html) | occt-pl | 2.1.0 | | | | Yes |
+| [Open Community License (OCL v1)](https://scancode-licensedb.aboutcode.org/ocl-v1.html) | ocl-v1 | 33.0.0 | | | | |
 | [OCLC Research Public License 1.0](https://scancode-licensedb.aboutcode.org/oclc-1.0.html) | oclc-1.0 | 1.0.0 | | | | |
 | [OCLC Research Public License 2.0](https://scancode-licensedb.aboutcode.org/oclc-2.0.html) | oclc-2.0 | 1.0.0 | | | | Yes |
 | [OCSL 1.0](https://scancode-licensedb.aboutcode.org/ocsl-1.0.html) | ocsl-1.0 | 2.9.4 | | | | |
@@ -1741,7 +1826,9 @@
 | [Oculus SDK License Agreement 2020](https://scancode-licensedb.aboutcode.org/oculus-sdk-2020.html) | oculus-sdk-2020 | 21.2.25 | | | | |
 | [Oculus SDK License Agreement v3.5](https://scancode-licensedb.aboutcode.org/oculus-sdk-3.5.html) | oculus-sdk-3.5 | 21.2.25 | | | | |
 | [Oculus SDK License Agreement](https://scancode-licensedb.aboutcode.org/oculus-sdk.html) | oculus-sdk | 21.2.9 | | | | |
+| [OCVSAL v1.0](https://scancode-licensedb.aboutcode.org/ocvsal-1.0.html) | ocvsal-1.0 | 33.0.0 | | | | |
 | [ODB CPL](https://scancode-licensedb.aboutcode.org/odb-cpl.html) | odb-cpl | 32.1.0 | | | | |
+| [ODB FLOSS Exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/odb-floss-exception-2.0.html) | odb-floss-exception-2.0 | 33.0.0 | Yes | | | |
 | [ODB FPL](https://scancode-licensedb.aboutcode.org/odb-fpl.html) | odb-fpl | 32.1.0 | | | | |
 | [ODB NCUEL](https://scancode-licensedb.aboutcode.org/odb-ncuel.html) | odb-ncuel | 32.1.0 | | | | |
 | [ODbL 1.0](https://scancode-licensedb.aboutcode.org/odbl-1.0.html) | odbl-1.0 | 1.0.0 | | | | Yes |
@@ -1818,7 +1905,7 @@
 | [OpenLDAP Public License 2.8](https://scancode-licensedb.aboutcode.org/openldap-2.8.html) | openldap-2.8 | 1.0.0 | | | | Yes |
 | [OpenMap Software License Agreement](https://scancode-licensedb.aboutcode.org/openmap.html) | openmap | 3.1.0 | | | | |
 | [FastCGI License for Spec Implementation](https://scancode-licensedb.aboutcode.org/openmarket-fastcgi.html) | openmarket-fastcgi | 1.0.0 | | | | |
-| [OpenMDW-1.0](https://scancode-licensedb.aboutcode.org/openmdw-1.0.html) | openmdw-1.0 | 32.4.1 | | | | |
+| [OpenMDW-1.0](https://scancode-licensedb.aboutcode.org/openmdw-1.0.html) | openmdw-1.0 | 32.4.1 | | | | Yes |
 | [Open Motif exception to GPL 2.0 or later](https://scancode-licensedb.aboutcode.org/openmotif-exception-2.0-plus.html) | openmotif-exception-2.0-plus | 2.9.2 | Yes | | | |
 | [OpenMRS Exception to MPL-2.0](https://scancode-licensedb.aboutcode.org/openmrs-exception-to-mpl-2.0.html) | openmrs-exception-to-mpl-2.0 | 32.0.0rc3 | Yes | | | |
 | [OpenNETCF Shared Source License](https://scancode-licensedb.aboutcode.org/opennetcf-shared-source.html) | opennetcf-shared-source | 1.0.0 | | | | |
@@ -1853,6 +1940,7 @@
 | [OPML 1.0](https://scancode-licensedb.aboutcode.org/opml-1.0.html) | opml-1.0 | 30.0.0 | | | | |
 | [OPNL-1.0](https://scancode-licensedb.aboutcode.org/opnl-1.0.html) | opnl-1.0 | 21.3.30 | | | | |
 | [OPNL-2.0](https://scancode-licensedb.aboutcode.org/opnl-2.0.html) | opnl-2.0 | 21.3.30 | | | | |
+| [OPT-175B License 2022](https://scancode-licensedb.aboutcode.org/opt-175b-2022.html) | opt-175b-2022 | 33.0.0 | | | | |
 | [Oracle BCL for Java EE Technologies](https://scancode-licensedb.aboutcode.org/oracle-bcl-javaee.html) | oracle-bcl-javaee | 1.0.0 | | | | |
 | [Oracle BCL for JavaSE and JavaFX 2012](https://scancode-licensedb.aboutcode.org/oracle-bcl-javase-javafx-2012.html) | oracle-bcl-javase-javafx-2012 | 1.0.0 | | | | |
 | [Oracle BCL for Java SE and JavaFX 2013](https://scancode-licensedb.aboutcode.org/oracle-bcl-javase-javafx-2013.html) | oracle-bcl-javase-javafx-2013 | 1.0.0 | | | | |
@@ -1865,6 +1953,7 @@
 | [Oracle DevTools for Visual Studio .NET Development](https://scancode-licensedb.aboutcode.org/oracle-devtools-vsnet-dev.html) | oracle-devtools-vsnet-dev | 1.0.0 | | | | |
 | [Oracle Entitlement 5 plus 15](https://scancode-licensedb.aboutcode.org/oracle-entitlement-05-15.html) | oracle-entitlement-05-15 | 2.1.0 | | | | |
 | [Oracle Free License 2018](https://scancode-licensedb.aboutcode.org/oracle-free-2018.html) | oracle-free-2018 | 32.0.6 | | | | |
+| [Oracle Free License 2021](https://scancode-licensedb.aboutcode.org/oracle-free-2021.html) | oracle-free-2021 | 33.0.0 | | | | |
 | [Oracle GFTC 2023-06-12](https://scancode-licensedb.aboutcode.org/oracle-gftc-2023-06-12.html) | oracle-gftc-2023-06-12 | 32.0.6 | | | | |
 | [OTN Developer License for JAVA EE SDK](https://scancode-licensedb.aboutcode.org/oracle-java-ee-sdk-2010.html) | oracle-java-ee-sdk-2010 | 1.0.0 | | | | |
 | [Oracle Master Agreement (OMA)](https://scancode-licensedb.aboutcode.org/oracle-master-agreement.html) | oracle-master-agreement | 2.1.0 | | | | |
@@ -1878,6 +1967,8 @@
 | [O'Reilly Code Sample Notice](https://scancode-licensedb.aboutcode.org/oreilly-notice.html) | oreilly-notice | 1.0.0 | | | | |
 | [Open Source Maintenance Fee EULA](https://scancode-licensedb.aboutcode.org/os-maintenance-fee-eula.html) | os-maintenance-fee-eula | 32.4.1 | | | | |
 | [OS4D-1.1-Apache-2.0](https://scancode-licensedb.aboutcode.org/os4d-1.1-apache-2.0.html) | os4d-1.1-apache-2.0 | 32.4.1 | | | | |
+| [O'Saasy License Agreement 2025](https://scancode-licensedb.aboutcode.org/osassy-2025.html) | osassy-2025 | 33.0.0 | | | | |
+| [OSC License 1.0](https://scancode-licensedb.aboutcode.org/osc-1.0.html) | osc-1.0 | 33.0.0 | | | | Yes |
 | [OSET-PL-2.1](https://scancode-licensedb.aboutcode.org/oset-pl-2.1.html) | oset-pl-2.1 | 2.1.0 | | | | Yes |
 | [OSET 2.1](https://scancode-licensedb.aboutcode.org/osetpl-2.1.html) | osetpl-2.1 | 2.0.0.rc3 | | Yes | | Yes |
 | [OSF 1990 License](https://scancode-licensedb.aboutcode.org/osf-1990.html) | osf-1990 | 1.0.0 | | | | Yes |
@@ -1888,6 +1979,7 @@
 | [OSL 2.1](https://scancode-licensedb.aboutcode.org/osl-2.1.html) | osl-2.1 | 1.0.0 | | | | Yes |
 | [OSL 3.0](https://scancode-licensedb.aboutcode.org/osl-3.0.html) | osl-3.0 | 1.0.0 | | | | Yes |
 | [OSSN-3.0](https://scancode-licensedb.aboutcode.org/ossn-3.0.html) | ossn-3.0 | 2.0.0.rc3 | | | | |
+| [OSSP License](https://scancode-licensedb.aboutcode.org/ossp.html) | ossp | 33.0.0 | | | | Yes |
 | [OSVDB License](https://scancode-licensedb.aboutcode.org/osvdb.html) | osvdb | 32.2.0 | | | | |
 | [Oswego Concurrent License](https://scancode-licensedb.aboutcode.org/oswego-concurrent.html) | oswego-concurrent | 1.0.0 | | | | |
 | [Other Copyleft Licenses](https://scancode-licensedb.aboutcode.org/other-copyleft.html) | other-copyleft | 2.0.0.rc3 | | | Yes | |
@@ -1915,6 +2007,7 @@
 | [PADL License](https://scancode-licensedb.aboutcode.org/padl.html) | padl | 32.1.0 | | | | Yes |
 | [Paint.NET License](https://scancode-licensedb.aboutcode.org/paint-net.html) | paint-net | 2.1.0 | | | | |
 | [Paolo Messina 2000](https://scancode-licensedb.aboutcode.org/paolo-messina-2000.html) | paolo-messina-2000 | 1.0.0 | | | | |
+| [ParaType Free Font Licensing Agreement v1.3](https://scancode-licensedb.aboutcode.org/paratype-free-font-1.3.html) | paratype-free-font-1.3 | 33.0.0 | | | | Yes |
 | [ParaView License 1.2](https://scancode-licensedb.aboutcode.org/paraview-1.2.html) | paraview-1.2 | 2.1.0 | | | | |
 | [The Parity Public License 6.0.0](https://scancode-licensedb.aboutcode.org/parity-6.0.0.html) | parity-6.0.0 | 3.1.0 | | | | Yes |
 | [The Parity Public License 7.0.0](https://scancode-licensedb.aboutcode.org/parity-7.0.0.html) | parity-7.0.0 | 3.2.0rc1 | | | | Yes |
@@ -1929,6 +2022,7 @@
 | [Paulo Soares License](https://scancode-licensedb.aboutcode.org/paulo-soares.html) | paulo-soares | 1.0.0 | | | | |
 | [PayPal SDK License 2013-2016](https://scancode-licensedb.aboutcode.org/paypal-sdk-2013-2016.html) | paypal-sdk-2013-2016 | 21.6.7 | | | | |
 | [PBL-1.0](https://scancode-licensedb.aboutcode.org/pbl-1.0.html) | pbl-1.0 | 30.0.0 | | | | |
+| [PCGExElementsZoneGraph SAL 2026](https://scancode-licensedb.aboutcode.org/pcgexelementszonegraph-2026.html) | pcgexelementszonegraph-2026 | 33.0.0 | | | | |
 | [PCRE License](https://scancode-licensedb.aboutcode.org/pcre.html) | pcre | 1.0.0 | | | | |
 | [PCRE2 exception](https://scancode-licensedb.aboutcode.org/pcre2-exception.html) | pcre2-exception | 32.2.0 | Yes | | | Yes |
 | [Modified MIT License for Public Domain software](https://scancode-licensedb.aboutcode.org/pd-mit.html) | pd-mit | 2.0.0.rc3 | | | | |
@@ -1952,11 +2046,13 @@
 | [PHP License 2.0.2](https://scancode-licensedb.aboutcode.org/php-2.0.2.html) | php-2.0.2 | 2.0.0.rc2 | | | | |
 | [PHP License 3.0](https://scancode-licensedb.aboutcode.org/php-3.0.html) | php-3.0 | 1.0.0 | | | | Yes |
 | [PHP License 3.01](https://scancode-licensedb.aboutcode.org/php-3.01.html) | php-3.01 | 1.0.0 | | | | Yes |
+| [Pi-Lab License 1.0](https://scancode-licensedb.aboutcode.org/pi-lab-1.0.html) | pi-lab-1.0 | 33.0.0 | | | | |
 | [Pine License](https://scancode-licensedb.aboutcode.org/pine.html) | pine | 1.0.0 | | | | |
 | [Pipedream Source Available License 1.0](https://scancode-licensedb.aboutcode.org/pipedream-sal-1.0.html) | pipedream-sal-1.0 | 32.4.0 | | | | |
 | [Pivotal Software Terms of Use](https://scancode-licensedb.aboutcode.org/pivotal-tou.html) | pivotal-tou | 2.1.0 | | | | |
 | [Pixabay Content License](https://scancode-licensedb.aboutcode.org/pixabay-content.html) | pixabay-content | 30.0.0 | | | | |
 | [Pixar License](https://scancode-licensedb.aboutcode.org/pixar.html) | pixar | 32.1.0 | | | | Yes |
+| [PLaMo Community License Agreement 2024](https://scancode-licensedb.aboutcode.org/plamo-cla-2024.html) | plamo-cla-2024 | 33.0.0 | | | | |
 | [Planet Source Code License](https://scancode-licensedb.aboutcode.org/planet-source-code.html) | planet-source-code | 1.0.0 | | | | |
 | [Plastimatch 1.0](https://scancode-licensedb.aboutcode.org/plastimatch-1.0.html) | plastimatch-1.0 | 32.4.1 | | | | |
 | [Playground v2 Community License](https://scancode-licensedb.aboutcode.org/playground-v2-community.html) | playground-v2-community | 32.4.1 | | | | |
@@ -1964,6 +2060,7 @@
 | [Amazon PML 2020](https://scancode-licensedb.aboutcode.org/pml-2020.html) | pml-2020 | 31.0.0b1 | | | | |
 | [PngSuite License](https://scancode-licensedb.aboutcode.org/pngsuite.html) | pngsuite | 1.0.0 | | | | |
 | [pnmstitch License](https://scancode-licensedb.aboutcode.org/pnmstitch.html) | pnmstitch | 32.1.0 | | | | Yes |
+| [Poke & Wiggle Proprietary License 2026](https://scancode-licensedb.aboutcode.org/poke-wiggle-proprietary-2026.html) | poke-wiggle-proprietary-2026 | 33.0.0 | | | | |
 | [Politepix Public License 1.0](https://scancode-licensedb.aboutcode.org/politepix-pl-1.0.html) | politepix-pl-1.0 | 2.1.0 | | | | |
 | [PolyForm Defensive License 1.0.0](https://scancode-licensedb.aboutcode.org/polyform-defensive-1.0.0.html) | polyform-defensive-1.0.0 | 3.2.0rc1 | | Yes | | Yes |
 | [Polyform Free Trial License 1.0.0](https://scancode-licensedb.aboutcode.org/polyform-free-trial-1.0.0.html) | polyform-free-trial-1.0.0 | 3.1.0 | | | | |
@@ -2032,6 +2129,7 @@
 | [Qualcomm ISO/IEC MPEG-B DASH License](https://scancode-licensedb.aboutcode.org/qualcomm-iso.html) | qualcomm-iso | 2.1.0 | | | | |
 | [Qualcomm Turing License](https://scancode-licensedb.aboutcode.org/qualcomm-turing.html) | qualcomm-turing | 1.0.0 | | | | |
 | [QuickFix 1.0](https://scancode-licensedb.aboutcode.org/quickfix-1.0.html) | quickfix-1.0 | 31.0.0b1 | | | | |
+| [Quicknet Document License 1999](https://scancode-licensedb.aboutcode.org/quicknet-document-1999.html) | quicknet-document-1999 | 33.0.0 | | | | |
 | [Apple Quicktime License](https://scancode-licensedb.aboutcode.org/quicktime.html) | quicktime | 1.0.0 | | | | |
 | [QuinStreet License](https://scancode-licensedb.aboutcode.org/quin-street.html) | quin-street | 1.0.0 | | | | |
 | [Quirksmode Copyright Notice](https://scancode-licensedb.aboutcode.org/quirksmode.html) | quirksmode | 1.0.0 | | | | |
@@ -2063,8 +2161,10 @@
 | [Research Software Disclaimer](https://scancode-licensedb.aboutcode.org/research-disclaimer.html) | research-disclaimer | 32.1.0 | | | | |
 | [Reponsible AI Source Code License v1.0](https://scancode-licensedb.aboutcode.org/responsible-ai-source-1.0.html) | responsible-ai-source-1.0 | 32.1.0 | | | | |
 | [Reponsible AI Source Code License v1.1](https://scancode-licensedb.aboutcode.org/responsible-ai-source-1.1.html) | responsible-ai-source-1.1 | 32.1.0 | | | | |
+| [resume-summarization-dataset license 2025](https://scancode-licensedb.aboutcode.org/resume-summarization-2025.html) | resume-summarization-2025 | 33.0.0 | | | | |
 | [Retentioneering License 2023](https://scancode-licensedb.aboutcode.org/retentioneering-2023.html) | retentioneering-2023 | 32.4.1 | | | | |
 | [Retype Software License Agreement v3.7.0](https://scancode-licensedb.aboutcode.org/retype-3.7.0.html) | retype-3.7.0 | 32.4.1 | | | | |
+| [ReXGradient-160K Non-Commercial Data Access](https://scancode-licensedb.aboutcode.org/rexgradient-nc.html) | rexgradient-nc | 33.0.0 | | | | |
 | [Red Hat Apache-Based EULA](https://scancode-licensedb.aboutcode.org/rh-eula-apache2.html) | rh-eula-apache2 | 32.2.0 | | | | |
 | [Red Hat GPLv2-Based EULA](https://scancode-licensedb.aboutcode.org/rh-eula-gpl2.html) | rh-eula-gpl2 | 32.2.0 | | | | |
 | [Red Hat LGPL-Based EULA](https://scancode-licensedb.aboutcode.org/rh-eula-lgpl.html) | rh-eula-lgpl | 2.1.0 | | | | |
@@ -2082,7 +2182,9 @@
 | [Rockchip Proprietary 2023](https://scancode-licensedb.aboutcode.org/rockchip-proprietary-2023.html) | rockchip-proprietary-2023 | 32.4.1 | | | | |
 | [Rocket Software Master Terms 2022](https://scancode-licensedb.aboutcode.org/rocket-master-terms-2022.html) | rocket-master-terms-2022 | 32.3.1 | | | | |
 | [Rogue Wave Software License](https://scancode-licensedb.aboutcode.org/rogue-wave.html) | rogue-wave | 1.0.0 | | | | |
+| [Roofsuit License 2025](https://scancode-licensedb.aboutcode.org/roofsuit-2025.html) | roofsuit-2025 | 33.0.0 | | | | |
 | [Root Certificate License Agreement v3.0](https://scancode-licensedb.aboutcode.org/root-cert-3.0.html) | root-cert-3.0 | 32.4.0 | | | | |
+| [Rosetta Software Non-Commercial License 2026](https://scancode-licensedb.aboutcode.org/rosetta-software-nc-2026.html) | rosetta-software-nc-2026 | 33.0.0 | | | | |
 | [RPL 1.1](https://scancode-licensedb.aboutcode.org/rpl-1.1.html) | rpl-1.1 | 1.0.0 | | | | Yes |
 | [RPL 1.5](https://scancode-licensedb.aboutcode.org/rpl-1.5.html) | rpl-1.5 | 1.0.0 | | | | Yes |
 | [RealNetworks Public Source License 1.0](https://scancode-licensedb.aboutcode.org/rpsl-1.0.html) | rpsl-1.0 | 1.0.0 | | | | Yes |
@@ -2095,6 +2197,7 @@
 | [RSA-MD5 License](https://scancode-licensedb.aboutcode.org/rsa-md5.html) | rsa-md5 | 1.0.0 | | | | Yes |
 | [RSA Proprietary](https://scancode-licensedb.aboutcode.org/rsa-proprietary.html) | rsa-proprietary | 2.1.0 | | | | |
 | [RSALv2](https://scancode-licensedb.aboutcode.org/rsalv2.html) | rsalv2 | 32.0.7 | | | | |
+| [rsync Linking Exception](https://scancode-licensedb.aboutcode.org/rsync-linking-exception.html) | rsync-linking-exception | 33.0.0 | Yes | | | Yes |
 | [RTEMS exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/rtems-exception-2.0.html) | rtems-exception-2.0 | 32.4.1 | Yes | | | |
 | [RTools.Util License](https://scancode-licensedb.aboutcode.org/rtools-util.html) | rtools-util | 1.0.0 | | | | |
 | [Ruby pty extension license](https://scancode-licensedb.aboutcode.org/ruby-pty.html) | ruby-pty | 32.3.0 | | | | Yes |
@@ -2113,16 +2216,19 @@
 | [Salesforce AI Ethics Disclaimer 2025](https://scancode-licensedb.aboutcode.org/salesforce-ai-ethics-2025.html) | salesforce-ai-ethics-2025 | 32.5.0 | | | | |
 | [Salesforce AU External-Facing Services Policy 2025](https://scancode-licensedb.aboutcode.org/salesforce-au-external-2025.html) | salesforce-au-external-2025 | 32.5.0 | | | | |
 | [SalesforceSans Font License](https://scancode-licensedb.aboutcode.org/salesforcesans-font.html) | salesforcesans-font | 32.3.1 | | | | |
+| [SAM License 2025-11-19](https://scancode-licensedb.aboutcode.org/sam-2025-11-19.html) | sam-2025-11-19 | 33.0.0 | | | | |
 | [Samba DC 1.0](https://scancode-licensedb.aboutcode.org/samba-dc-1.0.html) | samba-dc-1.0 | 32.4.0 | | | | |
 | [San Francisco Font License](https://scancode-licensedb.aboutcode.org/san-francisco-font.html) | san-francisco-font | 2.9.2 | | | | |
 | [Sandeep License](https://scancode-licensedb.aboutcode.org/sandeep.html) | sandeep | 1.0.0 | | | | |
 | [SANE exception to GPL 2.0 or later](https://scancode-licensedb.aboutcode.org/sane-exception-2.0-plus.html) | sane-exception-2.0-plus | 2.9.2 | Yes | | | Yes |
 | [Sash Notice](https://scancode-licensedb.aboutcode.org/sash.html) | sash | 1.0.0 | | | | |
+| [SAT UK Choral AI 1.0](https://scancode-licensedb.aboutcode.org/sat-uk-choral-ai-1.0.html) | sat-uk-choral-ai-1.0 | 33.0.0 | | | | |
 | [SATA License](https://scancode-licensedb.aboutcode.org/sata.html) | sata | 3.2.0rc1 | | | | |
 | [Sax Public Domain Notice 2.0](https://scancode-licensedb.aboutcode.org/sax-pd-2.0.html) | sax-pd-2.0 | 32.1.0 | | | | Yes |
 | [SAX-PD](https://scancode-licensedb.aboutcode.org/sax-pd.html) | sax-pd | 1.0.0 | | | | Yes |
 | [Stefano Apostolico MIT License](https://scancode-licensedb.aboutcode.org/saxix-mit.html) | saxix-mit | 32.1.0 | | | | |
 | [Saxpath License](https://scancode-licensedb.aboutcode.org/saxpath.html) | saxpath | 1.0.0 | | | | Yes |
+| [SAXS Synthetic Dataset Commercial License 1.0](https://scancode-licensedb.aboutcode.org/saxs-synthetic-commercial-1.0.html) | saxs-synthetic-commercial-1.0 | 33.0.0 | | | | |
 | [SBIA Part B](https://scancode-licensedb.aboutcode.org/sbia-b.html) | sbia-b | 2.0.0.rc2 | | | | |
 | [ScanCode acknowledgment](https://scancode-licensedb.aboutcode.org/scancode-acknowledgment.html) | scancode-acknowledgment | 1.0.0 | | | | |
 | [scanlogd License](https://scancode-licensedb.aboutcode.org/scanlogd-license.html) | scanlogd-license | 1.0.0 | | | | |
@@ -2141,6 +2247,7 @@
 | [Sun Community Source License 2.8](https://scancode-licensedb.aboutcode.org/scsl-2.8.html) | scsl-2.8 | 32.5.0 | | | | |
 | [Sun Community Source License 3.0](https://scancode-licensedb.aboutcode.org/scsl-3.0.html) | scsl-3.0 | 1.0.0 | | | | |
 | [ScyllaDB SLA 1.0](https://scancode-licensedb.aboutcode.org/scylladb-sla-1.0.html) | scylladb-sla-1.0 | 32.4.0 | | | | |
+| [Seamless Licensing Agreement 2023](https://scancode-licensedb.aboutcode.org/seamless-2023.html) | seamless-2023 | 33.0.0 | | | | |
 | [Secret Labs License 2011](https://scancode-licensedb.aboutcode.org/secret-labs-2011.html) | secret-labs-2011 | 3.2.0rc1 | | | | |
 | [See License mention](https://scancode-licensedb.aboutcode.org/see-license.html) | see-license | 2.0.0.rc3 | | Yes | | Yes |
 | [selinux-nsa-declaration-1.0](https://scancode-licensedb.aboutcode.org/selinux-nsa-declaration-1.0.html) | selinux-nsa-declaration-1.0 | 3.2.0rc1 | | | | Yes |
@@ -2164,7 +2271,7 @@
 | [SGI Free Software License B 1.0](https://scancode-licensedb.aboutcode.org/sgi-fslb-1.0.html) | sgi-fslb-1.0 | 1.0.0 | | | | Yes |
 | [SGI GLX Public License 1.0](https://scancode-licensedb.aboutcode.org/sgi-glx-1.0.html) | sgi-glx-1.0 | 1.0.0 | | | | |
 | [Sglib License](https://scancode-licensedb.aboutcode.org/sglib.html) | sglib | 1.0.0 | | | | |
-| [SGMLUG](https://scancode-licensedb.aboutcode.org/sgmlug.html) | sgmlug | 32.4.0 | | | | |
+| [SGMLUG](https://scancode-licensedb.aboutcode.org/sgmlug.html) | sgmlug | 32.4.0 | | | | Yes |
 | [SGP4 Permission Notice](https://scancode-licensedb.aboutcode.org/sgp4.html) | sgp4 | 32.0.6 | | | | Yes |
 | [Software Heritage CLA 1.1](https://scancode-licensedb.aboutcode.org/sh-cla-1.1.html) | sh-cla-1.1 | 32.0.7 | | | | |
 | [Shavlik Technologies EULA](https://scancode-licensedb.aboutcode.org/shavlik-eula.html) | shavlik-eula | 1.0.0 | | | | |
@@ -2180,27 +2287,33 @@
 | [Silicon Image Proprietary License 2007](https://scancode-licensedb.aboutcode.org/silicon-image-2007.html) | silicon-image-2007 | 32.0.2 | | | | |
 | [SimPL 1.1](https://scancode-licensedb.aboutcode.org/simpl-1.1.html) | simpl-1.1 | 1.0.0 | | | | |
 | [SimPL 2.0](https://scancode-licensedb.aboutcode.org/simpl-2.0.html) | simpl-2.0 | 1.0.0 | | | | Yes |
+| [Simple Library Usage Exception](https://scancode-licensedb.aboutcode.org/simple-library-usage-exception.html) | simple-library-usage-exception | 33.0.0 | Yes | | | Yes |
 | [Six Labors Split License 1.0](https://scancode-licensedb.aboutcode.org/six-labors-split-1.0.html) | six-labors-split-1.0 | 32.0.0rc1 | | | | |
 | [SKIP License 2014](https://scancode-licensedb.aboutcode.org/skip-2014.html) | skip-2014 | 32.0.0rc1 | | | | |
+| [SkunkWorks Modified MIT License](https://scancode-licensedb.aboutcode.org/skunkworks-varuna-stt.html) | skunkworks-varuna-stt | 33.0.0 | | | | |
 | [SL License](https://scancode-licensedb.aboutcode.org/sl.html) | sl | 32.1.0 | | | | Yes |
 | [Sleepycat License](https://scancode-licensedb.aboutcode.org/sleepycat.html) | sleepycat | 1.0.0 | | | | Yes |
 | [SLF4J License 2005](https://scancode-licensedb.aboutcode.org/slf4j-2005.html) | slf4j-2005 | 1.0.0 | | Yes | | Yes |
 | [SLF4J License 2008](https://scancode-licensedb.aboutcode.org/slf4j-2008.html) | slf4j-2008 | 1.0.0 | | Yes | | Yes |
 | [Slint Commercial License 2.0](https://scancode-licensedb.aboutcode.org/slint-commercial-2.0.html) | slint-commercial-2.0 | 32.0.7 | | | | |
 | [Slint Royalty-free License 1.0.1](https://scancode-licensedb.aboutcode.org/slint-royalty-free-1.0.html) | slint-royalty-free-1.0 | 32.0.7 | | | | |
+| [SlipNet Source-Available License 2026](https://scancode-licensedb.aboutcode.org/slipnet-sal-2026.html) | slipnet-sal-2026 | 33.0.0 | | | | |
 | [SlySoft EULA](https://scancode-licensedb.aboutcode.org/slysoft-eula.html) | slysoft-eula | 1.0.0 | | | | |
 | [SMAIL GPL](https://scancode-licensedb.aboutcode.org/smail-gpl.html) | smail-gpl | 2.9.0b1 | | | | Yes |
 | [SmartLabs Freeware License](https://scancode-licensedb.aboutcode.org/smartlabs-freeware.html) | smartlabs-freeware | 1.0.0 | | | | |
 | [SMPPL](https://scancode-licensedb.aboutcode.org/smppl.html) | smppl | 2.1.0 | | | | Yes |
 | [SMSC Non-Commercial 2012](https://scancode-licensedb.aboutcode.org/smsc-non-commercial-2012.html) | smsc-non-commercial-2012 | 31.2.0 | | | | |
+| [Snap Non-Commercial License 2025](https://scancode-licensedb.aboutcode.org/snap-nc-2025.html) | snap-nc-2025 | 33.0.0 | | | | |
 | [SnapEDA Design Exception 1.0](https://scancode-licensedb.aboutcode.org/snapeda-design-exception-1.0.html) | snapeda-design-exception-1.0 | 31.0.0b1 | Yes | | | |
 | [SNIA Public License 1.1](https://scancode-licensedb.aboutcode.org/snia.html) | snia | 1.0.0 | | | | Yes |
 | [SNMP4J-SMI License](https://scancode-licensedb.aboutcode.org/snmp4j-smi.html) | snmp4j-smi | 2.9.2 | | | | |
+| [SNOFS License v1.1](https://scancode-licensedb.aboutcode.org/snofs-1.1.html) | snofs-1.1 | 33.0.0 | | | | |
 | [SNORT Subscriber Rules v3.1](https://scancode-licensedb.aboutcode.org/snort-subscriber-rules-3.1.html) | snort-subscriber-rules-3.1 | 32.4.1 | | | | |
 | [Snowplow Community License Agreement 1.0](https://scancode-licensedb.aboutcode.org/snowplow-cla-1.0.html) | snowplow-cla-1.0 | 32.3.1 | | | | |
 | [Snowplow Limited Use License 1.0](https://scancode-licensedb.aboutcode.org/snowplow-lula-1.0.html) | snowplow-lula-1.0 | 32.3.1 | | | | |
 | [Snowplow Personal-Academic License 1.0](https://scancode-licensedb.aboutcode.org/snowplow-person-academic-1.0.html) | snowplow-person-academic-1.0 | 32.3.1 | | | | |
 | [snprintf License](https://scancode-licensedb.aboutcode.org/snprintf.html) | snprintf | 1.0.0 | | | | Yes |
+| [Socigy Non-Commercial Database License 2026](https://scancode-licensedb.aboutcode.org/socigy-nc-2026.html) | socigy-nc-2026 | 33.0.0 | | | | |
 | [Socketxx License 2003](https://scancode-licensedb.aboutcode.org/socketxx-2003.html) | socketxx-2003 | 32.3.2 | | | | |
 | [SOFA Software License](https://scancode-licensedb.aboutcode.org/sofa.html) | sofa | 32.4.1 | | | | Yes |
 | [Softerra LDAP Browser EULA](https://scancode-licensedb.aboutcode.org/softerra-ldap-browser-eula.html) | softerra-ldap-browser-eula | 2.1.0 | | | | |
@@ -2210,6 +2323,7 @@
 | [softSurfer License](https://scancode-licensedb.aboutcode.org/softsurfer.html) | softsurfer | 1.0.0 | | | | Yes |
 | [Solace-Software-EULA-2020](https://scancode-licensedb.aboutcode.org/solace-software-eula-2020.html) | solace-software-eula-2020 | 21.6.7 | | | | |
 | [SOML-1.0](https://scancode-licensedb.aboutcode.org/soml-1.0.html) | soml-1.0 | 32.2.0 | | | | |
+| [Sonar Source-Available License v1.0.1](https://scancode-licensedb.aboutcode.org/sonar-sal-1.0.1.html) | sonar-sal-1.0.1 | 33.0.0 | | | | |
 | [Sonar Source-Available License v1.0](https://scancode-licensedb.aboutcode.org/sonar-sal-1.0.html) | sonar-sal-1.0 | 32.4.0 | | | | |
 | [Soundex](https://scancode-licensedb.aboutcode.org/soundex.html) | soundex | 32.0.7 | | | | Yes |
 | [Sourcegraph Enterprise License 2018](https://scancode-licensedb.aboutcode.org/sourcegraph-enterprise-2018.html) | sourcegraph-enterprise-2018 | 32.0.7 | | | | |
@@ -2217,10 +2331,12 @@
 | [Sparky License](https://scancode-licensedb.aboutcode.org/sparky.html) | sparky | 1.0.0 | | | | |
 | [SpeechWorks Public License 1.1](https://scancode-licensedb.aboutcode.org/speechworks-1.1.html) | speechworks-1.1 | 1.0.0 | | | | |
 | [Spell-Checker exception to LGPL 2.1 or later](https://scancode-licensedb.aboutcode.org/spell-checker-exception-lgpl-2.1-plus.html) | spell-checker-exception-lgpl-2.1-plus | 2.9.2 | Yes | | | |
+| [Spelling Provider LGPL exception](https://scancode-licensedb.aboutcode.org/spelling-provider-lgpl-exception.html) | spelling-provider-lgpl-exception | 33.0.0 | Yes | | | Yes |
 | [SPL 1.0](https://scancode-licensedb.aboutcode.org/spl-1.0.html) | spl-1.0 | 1.0.0 | | | | Yes |
 | [Splunk EULA for Third-Party Content](https://scancode-licensedb.aboutcode.org/splunk-3pp-eula.html) | splunk-3pp-eula | 3.1.0 | | | | |
 | [Splunk MINT TOS 2018](https://scancode-licensedb.aboutcode.org/splunk-mint-tos-2018.html) | splunk-mint-tos-2018 | 2.9.8 | | | | |
 | [Splunk SLA](https://scancode-licensedb.aboutcode.org/splunk-sla.html) | splunk-sla | 3.0.0 | | | | |
+| [sqlitestudio OpenSSL exception](https://scancode-licensedb.aboutcode.org/sqlitestudio-openssl-exception.html) | sqlitestudio-openssl-exception | 33.0.0 | Yes | | | Yes |
 | [Square CLA](https://scancode-licensedb.aboutcode.org/square-cla.html) | square-cla | 31.0.2 | | | | |
 | [Apple Squeak License](https://scancode-licensedb.aboutcode.org/squeak.html) | squeak | 1.0.0 | | | | |
 | [sRGB Profile Licensing Agreement](https://scancode-licensedb.aboutcode.org/srgb.html) | srgb | 1.0.0 | | | | |
@@ -2231,7 +2347,7 @@
 | [STMicro Liberty License v2](https://scancode-licensedb.aboutcode.org/st-mcd-2.0.html) | st-mcd-2.0 | 3.1.0 | | | | |
 | [Stability AI Community License Agreement 2024](https://scancode-licensedb.aboutcode.org/stability-ai-community-2024.html) | stability-ai-community-2024 | 32.4.1 | | | | |
 | [Stability AI Non-Commercial Research 2023-12-06](https://scancode-licensedb.aboutcode.org/stability-ai-nc-2023-12-06.html) | stability-ai-nc-2023-12-06 | 32.4.1 | | | | |
-| [Stable Diffusion License 2022-08-22](https://scancode-licensedb.aboutcode.org/stable-diffusion-2022-08-22.html) | stable-diffusion-2022-08-22 | 32.0.0rc1 | | | | |
+| [CreativeML Open RAIL-M 2022-08-22](https://scancode-licensedb.aboutcode.org/stable-diffusion-2022-08-22.html) | stable-diffusion-2022-08-22 | 32.0.0rc1 | | | | |
 | [Standard ML of New Jersey](https://scancode-licensedb.aboutcode.org/standard-ml-nj.html) | standard-ml-nj | 1.0.0 | | | | Yes |
 | [Stanford mrouted License](https://scancode-licensedb.aboutcode.org/stanford-mrouted.html) | stanford-mrouted | 1.0.0 | | | | |
 | [Stanford PVRG License](https://scancode-licensedb.aboutcode.org/stanford-pvrg.html) | stanford-pvrg | 1.0.0 | | | | |
@@ -2313,7 +2429,7 @@
 | [Synopsys Attribution License](https://scancode-licensedb.aboutcode.org/synopsys-attribution.html) | synopsys-attribution | 1.0.0 | | | | |
 | [Synopsys MIT License](https://scancode-licensedb.aboutcode.org/synopsys-mit.html) | synopsys-mit | 2.9.2 | | | | |
 | [Syntext Serna exception to GPL 2.0 or GPL 3.0](https://scancode-licensedb.aboutcode.org/syntext-serna-exception-1.0.html) | syntext-serna-exception-1.0 | 2.9.2 | Yes | | | |
-| [Synthesis Toolkit License](https://scancode-licensedb.aboutcode.org/synthesis-toolkit.html) | synthesis-toolkit | 21.6.7 | | | | |
+| [Synthesis Toolkit License](https://scancode-licensedb.aboutcode.org/synthesis-toolkit.html) | synthesis-toolkit | 21.6.7 | | | | Yes |
 | [T-Engine Public License](https://scancode-licensedb.aboutcode.org/t-engine-public.html) | t-engine-public | 32.0.2 | | | | |
 | [T-License 1.0](https://scancode-licensedb.aboutcode.org/t-license-1.0.html) | t-license-1.0 | 32.0.2 | | | | |
 | [T-License 2.0](https://scancode-licensedb.aboutcode.org/t-license-2.0.html) | t-license-2.0 | 32.0.2 | | | | |
@@ -2324,6 +2440,7 @@
 | [T-License for SMP T-Kernel](https://scancode-licensedb.aboutcode.org/t-license-smp-t-kernel.html) | t-license-smp-t-kernel | 32.0.2 | | | | |
 | [T-License for SMP TKSE](https://scancode-licensedb.aboutcode.org/t-license-smp-tkse.html) | t-license-smp-tkse | 32.0.2 | | | | |
 | [T-License for TKSE](https://scancode-licensedb.aboutcode.org/t-license-tkse.html) | t-license-tkse | 32.0.2 | | | | |
+| [TABPFN-2.6 License v1.0](https://scancode-licensedb.aboutcode.org/tabpfn-2.6-v1.0.html) | tabpfn-2.6-v1.0 | 33.0.0 | | | | |
 | [Takao Abe License](https://scancode-licensedb.aboutcode.org/takao-abe.html) | takao-abe | 1.0.0 | | | | |
 | [Takuya OOURA License](https://scancode-licensedb.aboutcode.org/takuya-ooura.html) | takuya-ooura | 1.0.0 | | | | |
 | [Taligent JDK Proprietary Notice](https://scancode-licensedb.aboutcode.org/taligent-jdk.html) | taligent-jdk | 3.0.0 | | | | |
@@ -2339,11 +2456,12 @@
 | [TCL/TK License](https://scancode-licensedb.aboutcode.org/tcl.html) | tcl | 1.0.0 | | | | Yes |
 | [TCP Wrappers License](https://scancode-licensedb.aboutcode.org/tcp-wrappers.html) | tcp-wrappers | 1.0.0 | | | | Yes |
 | [TeamDev Services License](https://scancode-licensedb.aboutcode.org/teamdev-services.html) | teamdev-services | 2.1.0 | | | | |
-| [TekHVC License](https://scancode-licensedb.aboutcode.org/tekhvc.html) | tekhvc | 30.0.0 | | | | |
+| [TekHVC License](https://scancode-licensedb.aboutcode.org/tekhvc.html) | tekhvc | 30.0.0 | | | | Yes |
 | [Teleport Community Edition License 2024](https://scancode-licensedb.aboutcode.org/teleport-ce-2024.html) | teleport-ce-2024 | 32.3.2 | | | | |
 | [Telerik EULA](https://scancode-licensedb.aboutcode.org/telerik-eula.html) | telerik-eula | 2.1.0 | | | | |
 | [Tenable Nessus License](https://scancode-licensedb.aboutcode.org/tenable-nessus.html) | tenable-nessus | 2.1.0 | | | | |
 | [Tencent Hunyuan 3D 2.0 Community License Agreement](https://scancode-licensedb.aboutcode.org/tencent-hunyuan-3d-2.0-cla.html) | tencent-hunyuan-3d-2.0-cla | 32.4.1 | | | | |
+| [Tencent Hunyuan Image 3.0 CLA](https://scancode-licensedb.aboutcode.org/tencent-hunyuan-image-3.0-cla.html) | tencent-hunyuan-image-3.0-cla | 33.0.0 | | | | |
 | [Term Readkey License](https://scancode-licensedb.aboutcode.org/term-readkey.html) | term-readkey | 1.0.0 | | | | Yes |
 | [Tested Software License](https://scancode-licensedb.aboutcode.org/tested-software.html) | tested-software | 2.1.0 | | | | |
 | [TeX exception to GPL 3.0](https://scancode-licensedb.aboutcode.org/tex-exception.html) | tex-exception | 2.9.3 | Yes | | | Yes |
@@ -2360,8 +2478,10 @@
 | [TI Broadband Applications License](https://scancode-licensedb.aboutcode.org/ti-broadband-apps.html) | ti-broadband-apps | 1.0.0 | | | | |
 | [TI Linux Firmware License](https://scancode-licensedb.aboutcode.org/ti-linux-firmware.html) | ti-linux-firmware | 30.0.0 | | | | |
 | [TI Restricted Use License](https://scancode-licensedb.aboutcode.org/ti-restricted.html) | ti-restricted | 1.0.0 | | | | |
+| [Texas Instruments Text File License](https://scancode-licensedb.aboutcode.org/ti-text-file.html) | ti-text-file | 33.0.0 | | | | |
 | [Tidy License](https://scancode-licensedb.aboutcode.org/tidy.html) | tidy | 1.0.0 | | | | Yes |
 | [Tiger Cryptography License](https://scancode-licensedb.aboutcode.org/tiger-crypto.html) | tiger-crypto | 1.0.0 | | | | |
+| [tigerdataset non-commercial license 2025](https://scancode-licensedb.aboutcode.org/tigerdataset-nc-2025.html) | tigerdataset-nc-2025 | 33.0.0 | | | | |
 | [Tigra Calendar 3.2 License](https://scancode-licensedb.aboutcode.org/tigra-calendar-3.2.html) | tigra-calendar-3.2 | 1.0.0 | | | | |
 | [Tigra Calendar 4.0 License](https://scancode-licensedb.aboutcode.org/tigra-calendar-4.0.html) | tigra-calendar-4.0 | 1.0.0 | | | | |
 | [Tim Janik License 2003](https://scancode-licensedb.aboutcode.org/tim-janik-2003.html) | tim-janik-2003 | 30.0.0 | | | | |
@@ -2439,12 +2559,13 @@
 | [UNIX Network Programming Book License](https://scancode-licensedb.aboutcode.org/unpbook.html) | unpbook | 2.1.0 | | | | |
 | [Unpublished Source License](https://scancode-licensedb.aboutcode.org/unpublished-source.html) | unpublished-source | 2.9.9 | | | Yes | |
 | [UnRar License v3](https://scancode-licensedb.aboutcode.org/unrar-v3.html) | unrar-v3 | 32.0.2 | | | | |
-| [UnRar License](https://scancode-licensedb.aboutcode.org/unrar.html) | unrar | 1.0.0 | | | | |
+| [UnRar License](https://scancode-licensedb.aboutcode.org/unrar.html) | unrar | 1.0.0 | | | | Yes |
 | [Unsplash License](https://scancode-licensedb.aboutcode.org/unsplash.html) | unsplash | 31.0.0b1 | | | | |
 | [Unstated License](https://scancode-licensedb.aboutcode.org/unstated.html) | unstated | 32.2.0 | | | | |
 | [UURF Public License](https://scancode-licensedb.aboutcode.org/uofu-rfpl.html) | uofu-rfpl | 1.0.0 | | | | |
 | [NCSA Open Source License](https://scancode-licensedb.aboutcode.org/uoi-ncsa.html) | uoi-ncsa | 1.0.0 | | | | Yes |
 | [UPL 1.0](https://scancode-licensedb.aboutcode.org/upl-1.0.html) | upl-1.0 | 1.0.0 | | | | Yes |
+| [Upstage Solar License 2026-01-16](https://scancode-licensedb.aboutcode.org/upstage-solar-2026-01-16.html) | upstage-solar-2026-01-16 | 33.0.0 | | | | |
 | [UPX exception to GPL 2.0 or later](https://scancode-licensedb.aboutcode.org/upx-exception-2.0-plus.html) | upx-exception-2.0-plus | 2.9.2 | Yes | | | |
 | [Utah Raster Toolkit Run Length Encoded License](https://scancode-licensedb.aboutcode.org/urt-rle.html) | urt-rle | 32.1.0 | | | | Yes |
 | [US Government GeoTransform](https://scancode-licensedb.aboutcode.org/us-govt-geotranform.html) | us-govt-geotranform | 32.0.7 | | | | |
@@ -2470,7 +2591,7 @@
 | [Visual Numerics License](https://scancode-licensedb.aboutcode.org/visual-numerics.html) | visual-numerics | 2.1.0 | | | | |
 | [Vita Nuova Liberal Source License](https://scancode-licensedb.aboutcode.org/vita-nuova-liberal.html) | vita-nuova-liberal | 31.0.0b1 | | | | |
 | [Vitesse Proprietary Notice](https://scancode-licensedb.aboutcode.org/vitesse-prop.html) | vitesse-prop | 1.0.0 | | | | |
-| [Vixie Cron License](https://scancode-licensedb.aboutcode.org/vixie-cron.html) | vixie-cron | 1.0.0 | | | | |
+| [Vixie Cron License](https://scancode-licensedb.aboutcode.org/vixie-cron.html) | vixie-cron | 1.0.0 | | | | Yes |
 | [VNCViewer iOS EULA](https://scancode-licensedb.aboutcode.org/vnc-viewer-ios.html) | vnc-viewer-ios | 1.0.0 | | | | |
 | [Volatility Software License Version 1.0](https://scancode-licensedb.aboutcode.org/volatility-vsl-v1.0.html) | volatility-vsl-v1.0 | 3.2.0rc1 | | | | |
 | [Volla Licence 1.0](https://scancode-licensedb.aboutcode.org/volla-1.0.html) | volla-1.0 | 32.4.0 | | | | |
@@ -2499,9 +2620,12 @@
 | [Wadalab Font License](https://scancode-licensedb.aboutcode.org/wadalab.html) | wadalab | 32.4.0 | | | | |
 | [Generic Bare Warranty Disclaimer](https://scancode-licensedb.aboutcode.org/warranty-disclaimer.html) | warranty-disclaimer | 2.0.0.rc3 | | | Yes | |
 | [Waterfall Feed Parser License](https://scancode-licensedb.aboutcode.org/waterfall-feed-parser.html) | waterfall-feed-parser | 1.0.0 | | | | |
+| [Weinbach Forking Attribution Non-Commercial 1.0](https://scancode-licensedb.aboutcode.org/weinbach-non-commercial-1.0.html) | weinbach-non-commercial-1.0 | 33.0.0 | | | | |
+| [Wender Media Source License v1.0](https://scancode-licensedb.aboutcode.org/wender-media-sal-1.0.html) | wender-media-sal-1.0 | 33.0.0 | | | | |
 | [Westhawk License](https://scancode-licensedb.aboutcode.org/westhawk.html) | westhawk | 1.0.0 | | | | |
 | [Whistle Communications License](https://scancode-licensedb.aboutcode.org/whistle.html) | whistle | 1.0.0 | | | | |
 | [Whitecat License](https://scancode-licensedb.aboutcode.org/whitecat.html) | whitecat | 30.0.0 | | | | |
+| [WhiteDNS Source-Available Proprietary 2026](https://scancode-licensedb.aboutcode.org/whitedns-sal-nc-2026.html) | whitedns-sal-nc-2026 | 33.0.0 | | | | |
 | [whosonfirst license](https://scancode-licensedb.aboutcode.org/whosonfirst-license.html) | whosonfirst-license | 32.2.0 | | | | |
 | [WIDE License](https://scancode-licensedb.aboutcode.org/wide-license.html) | wide-license | 1.0.0 | | | | |
 | [Widget Workshop License](https://scancode-licensedb.aboutcode.org/widget-workshop.html) | widget-workshop | 32.0.6 | | | | Yes |
@@ -2516,14 +2640,15 @@
 | [WinZip Self-Extractor License](https://scancode-licensedb.aboutcode.org/winzip-self-extractor.html) | winzip-self-extractor | 1.0.0 | | | | |
 | [Wide Open License](https://scancode-licensedb.aboutcode.org/wol.html) | wol | 3.1.0 | | | | |
 | [Woodruff Restricted MIT 2002](https://scancode-licensedb.aboutcode.org/woodruff-2002.html) | woodruff-2002 | 31.2.0 | | | | |
-| [Wordnet License](https://scancode-licensedb.aboutcode.org/wordnet.html) | wordnet | 3.1.0 | | | | |
+| [Wordnet License](https://scancode-licensedb.aboutcode.org/wordnet.html) | wordnet | 3.1.0 | | | | Yes |
+| [Writer Open Model License 2024-05-31](https://scancode-licensedb.aboutcode.org/writer-open-model-2024-05-31.html) | writer-open-model-2024-05-31 | 33.0.0 | | | | |
 | [Wrox Download Terms and Conditions](https://scancode-licensedb.aboutcode.org/wrox-download.html) | wrox-download | 2.1.0 | | | | |
 | [Wrox Press License](https://scancode-licensedb.aboutcode.org/wrox.html) | wrox | 1.0.0 | | | | |
 | [WS-Addressing Specification License](https://scancode-licensedb.aboutcode.org/ws-addressing-spec.html) | ws-addressing-spec | 1.0.0 | | | | |
 | [WS-Policy Specification](https://scancode-licensedb.aboutcode.org/ws-policy-specification.html) | ws-policy-specification | 2.9.8 | | | | |
 | [WS-Trust Specification](https://scancode-licensedb.aboutcode.org/ws-trust-specification.html) | ws-trust-specification | 2.9.8 | | | | |
 | [Wsuipa License](https://scancode-licensedb.aboutcode.org/wsuipa.html) | wsuipa | 1.0.0 | | | | Yes |
-| [WTFNMFPL-1.0](https://scancode-licensedb.aboutcode.org/wtfnmfpl-1.0.html) | wtfnmfpl-1.0 | 1.4.0 | | | | |
+| [WTFNMFPL-1.0](https://scancode-licensedb.aboutcode.org/wtfnmfpl-1.0.html) | wtfnmfpl-1.0 | 1.4.0 | | | | Yes |
 | [WTFPL 1.0](https://scancode-licensedb.aboutcode.org/wtfpl-1.0.html) | wtfpl-1.0 | 1.0.0 | | | | |
 | [WTFPL 2.0](https://scancode-licensedb.aboutcode.org/wtfpl-2.0.html) | wtfpl-2.0 | 1.0.0 | | | | Yes |
 | [WTHPL 1.0](https://scancode-licensedb.aboutcode.org/wthpl-1.0.html) | wthpl-1.0 | 2.9.3 | | | | |
@@ -2548,6 +2673,7 @@
 | [X11-Style (Keith Packard)](https://scancode-licensedb.aboutcode.org/x11-keith-packard.html) | x11-keith-packard | 1.0.0 | | | | Yes |
 | [X11-Style (Lucent-variant)](https://scancode-licensedb.aboutcode.org/x11-lucent-variant.html) | x11-lucent-variant | 30.0.0 | | | | |
 | [X11-Style (Lucent)](https://scancode-licensedb.aboutcode.org/x11-lucent.html) | x11-lucent | 1.0.0 | | | | Yes |
+| [X11 no permit persons clause](https://scancode-licensedb.aboutcode.org/x11-no-permit-persons.html) | x11-no-permit-persons | 33.0.0 | | | | Yes |
 | [X11-Style (OAR)](https://scancode-licensedb.aboutcode.org/x11-oar.html) | x11-oar | 1.0.0 | | | | Yes |
 | [X11-Style (OpenGL)](https://scancode-licensedb.aboutcode.org/x11-opengl.html) | x11-opengl | 1.0.0 | | | | Yes |
 | [X11-Style (Open Group)](https://scancode-licensedb.aboutcode.org/x11-opengroup.html) | x11-opengroup | 1.0.0 | | | | Yes |
@@ -2565,6 +2691,7 @@
 | [X11-Style (X Consortium Veillard) - Deprecated](https://scancode-licensedb.aboutcode.org/x11-xconsortium_veillard.html) | x11-xconsortium_veillard | 3.2.0rc1 | | Yes | | Yes |
 | [X11 License](https://scancode-licensedb.aboutcode.org/x11.html) | x11 | 1.0.0 | | | | Yes |
 | [X11-R5 Authors](https://scancode-licensedb.aboutcode.org/x11r5-authors.html) | x11r5-authors | 1.0.0 | | Yes | | Yes |
+| [xAI Community License Agreement 2025](https://scancode-licensedb.aboutcode.org/xai-cla-2025.html) | xai-cla-2025 | 33.0.0 | | | | |
 | [Xceed Community License 2021](https://scancode-licensedb.aboutcode.org/xceed-community-2021.html) | xceed-community-2021 | 31.0.0b1 | | | | |
 | [Xdebug License v 1.03](https://scancode-licensedb.aboutcode.org/xdebug-1.03.html) | xdebug-1.03 | 32.0.6 | | | | Yes |
 | [Xenomai GPL Exception](https://scancode-licensedb.aboutcode.org/xenomai-gpl-exception.html) | xenomai-gpl-exception | 30.0.0 | Yes | | | |
@@ -2585,6 +2712,7 @@
 | [Yahoo BrowserPlus EULA](https://scancode-licensedb.aboutcode.org/yahoo-browserplus-eula.html) | yahoo-browserplus-eula | 2.1.0 | | | | |
 | [Yahoo Messenger EULA](https://scancode-licensedb.aboutcode.org/yahoo-messenger-eula.html) | yahoo-messenger-eula | 2.1.0 | | | | |
 | [Yale CAS License](https://scancode-licensedb.aboutcode.org/yale-cas.html) | yale-cas | 30.0.0 | | | | |
+| [YandexGPT-5-Lite-8B License 2025](https://scancode-licensedb.aboutcode.org/yandexgpt-5-lite-8b-2025.html) | yandexgpt-5-lite-8b-2025 | 33.0.0 | | | | |
 | [Yensdesign License](https://scancode-licensedb.aboutcode.org/yensdesign.html) | yensdesign | 1.0.0 | | | | |
 | [YOLO License v1](https://scancode-licensedb.aboutcode.org/yolo-1.0.html) | yolo-1.0 | 3.2.0rc1 | | | | |
 | [YOLO License v2](https://scancode-licensedb.aboutcode.org/yolo-2.0.html) | yolo-2.0 | 3.2.0rc1 | | | | |

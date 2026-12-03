@@ -46,10 +46,12 @@
 | [INRIA Linking Exception to QPL 1.0](https://scancode-licensedb.aboutcode.org/inria-linking-exception.html) | inria-linking-exception | [QPL-1.0-INRIA-2004-exception](https://spdx.org/licenses/QPL-1.0-INRIA-2004-exception.html) | | |
 | [GNU IO Library exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/iolib-exception-2.0.html) | iolib-exception-2.0 | [GNU-compiler-exception](https://spdx.org/licenses/GNU-compiler-exception.html) | | |
 | [KiCad Libraries Exception to CC-BY-SA-4.0](https://scancode-licensedb.aboutcode.org/kicad-libraries-exception.html) | kicad-libraries-exception | [KiCad-libraries-exception](https://spdx.org/licenses/KiCad-libraries-exception.html) | | |
+| [kvirc OpenSSL Exception](https://scancode-licensedb.aboutcode.org/kvirc-openssl-exception.html) | kvirc-openssl-exception | [kvirc-openssl-exception](https://spdx.org/licenses/kvirc-openssl-exception.html) | | |
 | [LGPL-3.0 Linking Exception](https://scancode-licensedb.aboutcode.org/lgpl-3.0-linking-exception.html) | lgpl-3.0-linking-exception | [LGPL-3.0-linking-exception](https://spdx.org/licenses/LGPL-3.0-linking-exception.html) | | |
 | [libpri OpenH323 exception](https://scancode-licensedb.aboutcode.org/libpri-openh323-exception.html) | libpri-openh323-exception | [libpri-OpenH323-exception](https://spdx.org/licenses/libpri-OpenH323-exception.html) | | |
 | [GNU Libtool exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/libtool-exception-2.0.html) | libtool-exception-2.0 | [Libtool-exception](https://spdx.org/licenses/Libtool-exception.html) | | |
 | [Linking exception to AGPL 3.0](https://scancode-licensedb.aboutcode.org/linking-exception-agpl-3.0.html) | linking-exception-agpl-3.0 | [romic-exception](https://spdx.org/licenses/romic-exception.html) | | |
+| [Linking exception to LGPL 2.0 or later](https://scancode-licensedb.aboutcode.org/linking-exception-lgpl-2.0-plus.html) | linking-exception-lgpl-2.0-plus | [Classpath-exception-2.0-short](https://spdx.org/licenses/Classpath-exception-2.0-short.html) | | |
 | [Linux Syscall Exception to GPL](https://scancode-licensedb.aboutcode.org/linux-syscall-exception-gpl.html) | linux-syscall-exception-gpl | [Linux-syscall-note](https://spdx.org/licenses/Linux-syscall-note.html) | copyrights, holders | |
 | [LLGPL](https://scancode-licensedb.aboutcode.org/llgpl.html) | llgpl | [LLGPL](https://spdx.org/licenses/LLGPL.html) | | |
 | [LLVM Exception to Apache 2.0](https://scancode-licensedb.aboutcode.org/llvm-exception.html) | llvm-exception | [LLVM-exception](https://spdx.org/licenses/LLVM-exception.html) | | |
@@ -69,9 +71,13 @@
 | [Qt LGPL exception 1.1](https://scancode-licensedb.aboutcode.org/qt-lgpl-exception-1.1.html) | qt-lgpl-exception-1.1 | [Qt-LGPL-exception-1.1](https://spdx.org/licenses/Qt-LGPL-exception-1.1.html) | | |
 | [Qwt exception to LGPL 2.1](https://scancode-licensedb.aboutcode.org/qwt-exception-1.0.html) | qwt-exception-1.0 | [Qwt-exception-1.0](https://spdx.org/licenses/Qwt-exception-1.0.html) | urls | |
 | [RRDtool FLOSS Exception to GPL 2.0](https://scancode-licensedb.aboutcode.org/rrdtool-floss-exception-2.0.html) | rrdtool-floss-exception-2.0 | [RRDtool-FLOSS-exception-2.0](https://spdx.org/licenses/RRDtool-FLOSS-exception-2.0.html) | urls | |
+| [rsync Linking Exception](https://scancode-licensedb.aboutcode.org/rsync-linking-exception.html) | rsync-linking-exception | [rsync-linking-exception](https://spdx.org/licenses/rsync-linking-exception.html) | | |
 | [SANE exception to GPL 2.0 or later](https://scancode-licensedb.aboutcode.org/sane-exception-2.0-plus.html) | sane-exception-2.0-plus | [SANE-exception](https://spdx.org/licenses/SANE-exception.html) | | |
 | [Solderpad Hardware License v2.0](https://scancode-licensedb.aboutcode.org/shl-2.0.html) | shl-2.0 | [SHL-2.0](https://spdx.org/licenses/SHL-2.0.html) | urls | |
 | [Solderpad Hardware License v2.1](https://scancode-licensedb.aboutcode.org/shl-2.1.html) | shl-2.1 | [SHL-2.1](https://spdx.org/licenses/SHL-2.1.html) | urls | |
+| [Simple Library Usage Exception](https://scancode-licensedb.aboutcode.org/simple-library-usage-exception.html) | simple-library-usage-exception | [Simple-Library-Usage-exception](https://spdx.org/licenses/Simple-Library-Usage-exception.html) | | |
+| [Spelling Provider LGPL exception](https://scancode-licensedb.aboutcode.org/spelling-provider-lgpl-exception.html) | spelling-provider-lgpl-exception | [Spelling-Provider-LGPL-exception](https://spdx.org/licenses/Spelling-Provider-LGPL-exception.html) | | |
+| [sqlitestudio OpenSSL exception](https://scancode-licensedb.aboutcode.org/sqlitestudio-openssl-exception.html) | sqlitestudio-openssl-exception | [sqlitestudio-OpenSSL-exception](https://spdx.org/licenses/sqlitestudio-OpenSSL-exception.html) | | |
 | [stunnel Exception](https://scancode-licensedb.aboutcode.org/stunnel-exception.html) | stunnel-exception | [stunnel-exception](https://spdx.org/licenses/stunnel-exception.html) | | |
 | [SWI exception to GPL 2.0 or later](https://scancode-licensedb.aboutcode.org/swi-exception.html) | swi-exception | [SWI-exception](https://spdx.org/licenses/SWI-exception.html) | | |
 | [TeX exception to GPL 3.0](https://scancode-licensedb.aboutcode.org/tex-exception.html) | tex-exception | [Texinfo-exception](https://spdx.org/licenses/Texinfo-exception.html) | | |
